@@ -8,5 +8,15 @@ Welcome to the Pyxel wiki! Feel free to edit and contribute!
 
 ## User Samples
 
-- [Snake game by timbledum](https://github.com/timbledum/snake)
-- [Air hockey by prashantgupta24](https://github.com/prashantgupta24/python-air-hockey)
+| Game                              | Creator           | Image                           |
+| --------------------------------- | ----------------- | ------------------------------- |
+| [Snake game][snake]               | timbledum         | ![Snake][snake-image]           |
+| [Air hockey][airhockey]           | prashantgupta24   | ![Air hockey][airhockey-image]  |
+| [Pong][pong]                      | timbledum         | ![Pong][pong-image]             |
+
+[snake]: https://github.com/timbledum/snake
+[snake-image]: https://github.com/timbledum/snake/blob/master/snake.png
+[airhockey]: https://github.com/prashantgupta24/python-air-hockey
+[airhockey-image]: https://github.com/prashantgupta24/python-air-hockey/blob/master/air-hockey.gif
+[pong]: https://github.com/timbledum/pong
+[pong-image]: https://github.com/timbledum/pong/blob/master/pong_screenshot.png
