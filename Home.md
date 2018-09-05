@@ -14,6 +14,7 @@ Welcome to the Pyxel wiki! Feel free to edit and contribute!
 | [Air hockey][airhockey]           | prashantgupta24   | ![Air hockey][airhockey-image]  |
 | [Pong][pong]                      | timbledum         | ![Pong][pong-image]             |
 | [Minesweeper][sweep]              | andrzej2298       | ![Sweep][sweep-image]           |
+| [Tetris][tetris]                  | shivanju          | ![Tetris][tetris-image]         |
 
 [snake]: https://github.com/timbledum/snake
 [snake-image]: https://github.com/timbledum/snake/blob/master/snake.png
@@ -23,3 +24,5 @@ Welcome to the Pyxel wiki! Feel free to edit and contribute!
 [pong-image]: https://github.com/timbledum/pong/blob/master/pong_screenshot.png
 [sweep]: https://github.com/andrzej2298/sweep
 [sweep-image]: https://github.com/andrzej2298/sweep/blob/master/assets/sweep.gif
+[tetris]: https://github.com/shivanju/tetris-clone
+[tetris-image]: https://github.com/shivanju/tetris-clone/blob/master/tetris_screenshot.png
