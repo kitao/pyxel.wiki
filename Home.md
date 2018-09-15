@@ -15,6 +15,7 @@ Welcome to the Pyxel wiki! Feel free to edit and contribute!
 | [Pong][pong]                      | timbledum         | ![Pong][pong-image]             |
 | [Minesweeper][sweep]              | andrzej2298       | ![Sweep][sweep-image]           |
 | [Tetris][tetris]                  | shivanju          | ![Tetris][tetris-image]         |
+| [Copter][copter]                  | shivanju          | ![Copter][copter-image]         |
 
 [snake]: https://github.com/timbledum/snake
 [snake-image]: https://github.com/timbledum/snake/blob/master/snake.png
@@ -26,3 +27,5 @@ Welcome to the Pyxel wiki! Feel free to edit and contribute!
 [sweep-image]: https://github.com/andrzej2298/sweep/blob/master/assets/sweep.gif
 [tetris]: https://github.com/shivanju/tetris-clone
 [tetris-image]: https://github.com/shivanju/tetris-clone/blob/master/tetris_screenshot.png
+[copter]: https://github.com/shivanju/pyxel-games/tree/master/Copter
+[copter-image]: https://github.com/shivanju/pyxel-games/blob/master/Copter/copter_screenshot.png
