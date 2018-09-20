@@ -25,7 +25,7 @@ Welcome to the Pyxel wiki! Feel free to edit and contribute!
 [pong-image]: https://github.com/timbledum/pong/blob/master/pong_screenshot.png
 [sweep]: https://github.com/andrzej2298/sweep
 [sweep-image]: https://github.com/andrzej2298/sweep/blob/master/assets/sweep.gif
-[tetris]: https://github.com/shivanju/tetris-clone
-[tetris-image]: https://github.com/shivanju/tetris-clone/blob/master/tetris_screenshot.png
+[tetris]: https://github.com/shivanju/pyxel-games/tree/master/Tetris
+[tetris-image]: https://github.com/shivanju/pyxel-games/blob/master/Tetris/tetris_screenshot.png
 [copter]: https://github.com/shivanju/pyxel-games/tree/master/Copter
 [copter-image]: https://github.com/shivanju/pyxel-games/blob/master/Copter/copter_screenshot.png
