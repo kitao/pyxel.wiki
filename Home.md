@@ -6,6 +6,7 @@ Welcome to the Pyxel wiki! Feel free to edit and contribute!
 - [日本語版マニュアル](https://github.com/kitao/pyxel/blob/master/README.ja.md)
 - [Manual em português](https://github.com/kitao/pyxel/wiki/README.ptbr)
 - [Georgian Manual](https://github.com/kitao/pyxel/wiki/README.ka)
+- [French Manual](https://github.com/kitao/pyxel/wiki/README.fr)
 
 ## User Samples
 
