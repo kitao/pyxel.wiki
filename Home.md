@@ -448,6 +448,7 @@ Pyxel is under [MIT license](http://en.wikipedia.org/wiki/MIT_License). It can b
 | [Tetris][tetris]                  | shivanju          | ![Tetris][tetris-image]         |
 | [Copter][copter]                  | shivanju          | ![Copter][copter-image]         |
 | [Pynasour][pynasour]              | dannyso16         | ![Pynasour][pyna-image]         |
+| [Asteroids][asteroids]            | timbledum         | ![Asteroids][asteroids-image]   |
 
 [snake]: https://github.com/timbledum/snake
 [snake-image]: https://github.com/timbledum/snake/blob/master/snake.png
@@ -463,3 +464,5 @@ Pyxel is under [MIT license](http://en.wikipedia.org/wiki/MIT_License). It can b
 [copter-image]: https://github.com/shivanju/pyxel-games/blob/master/Copter/copter_screenshot.png
 [pynasour]: https://github.com/dannyso16/pynasour
 [pyna-image]: https://github.com/dannyso16/pynasour/blob/master/media/readme.gif
+[asteroids]: https://github.com/timbledum/asteroids
+[asteroids-image]: https://github.com/timbledum/asteroids/blob/master/asteroids.gif
