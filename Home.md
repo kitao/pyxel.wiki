@@ -441,6 +441,7 @@ Pyxel is under [MIT license](http://en.wikipedia.org/wiki/MIT_License). It can b
 
 | Game                              | Creator           | Image                           |
 | --------------------------------- | ----------------- | ------------------------------- |
+| [Maze runner][maze]               | balloonio         | ![Maze][maze-image]             |
 | [Snake game][snake]               | timbledum         | ![Snake][snake-image]           |
 | [Air hockey][airhockey]           | prashantgupta24   | ![Air hockey][airhockey-image]  |
 | [Pong][pong]                      | timbledum         | ![Pong][pong-image]             |
@@ -450,6 +451,8 @@ Pyxel is under [MIT license](http://en.wikipedia.org/wiki/MIT_License). It can b
 | [Pynasour][pynasour]              | dannyso16         | ![Pynasour][pyna-image]         |
 | [Asteroids][asteroids]            | timbledum         | ![Asteroids][asteroids-image]   |
 
+[maze]: https://github.com/balloonio/maze-runner
+[maze-image]: https://github.com/balloonio/maze-runner/blob/master/DEMO.gif
 [snake]: https://github.com/timbledum/snake
 [snake-image]: https://github.com/timbledum/snake/blob/master/snake.png
 [airhockey]: https://github.com/prashantgupta24/python-air-hockey
