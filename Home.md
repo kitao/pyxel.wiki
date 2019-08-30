@@ -450,6 +450,7 @@ Pyxel is under [MIT license](http://en.wikipedia.org/wiki/MIT_License). It can b
 | [Copter][copter]                  | shivanju          | ![Copter][copter-image]         |
 | [Pynasour][pynasour]              | dannyso16         | ![Pynasour][pyna-image]         |
 | [Asteroids][asteroids]            | timbledum         | ![Asteroids][asteroids-image]   |
+| [Timberman][timberman]            | skvrahul          | ![Timberman][timberman-image]   |
 
 [maze]: https://github.com/balloonio/maze-runner
 [maze-image]: https://github.com/balloonio/maze-runner/blob/master/DEMO.gif
@@ -469,3 +470,5 @@ Pyxel is under [MIT license](http://en.wikipedia.org/wiki/MIT_License). It can b
 [pyna-image]: https://github.com/dannyso16/pynasour/blob/master/media/readme.gif
 [asteroids]: https://github.com/timbledum/asteroids
 [asteroids-image]: https://github.com/timbledum/asteroids/blob/master/asteroids.gif
+[timberman]: https://github.com/skvrahul/timberman_pyxel
+[timberman-image]: https://github.com/skvrahul/timberman_pyxel/blob/master/files/demo.gif
