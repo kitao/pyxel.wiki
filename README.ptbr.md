@@ -203,7 +203,7 @@ O arquivo resource criado pode ser carregado com a função `load`.
 
 Pyxel Editor tem os seguintes modos de edição.
 
-**Image Editor:**
+**Editor de Imagem:**
 
 O modo para editar bancos de imagem.
 
@@ -211,19 +211,19 @@ O modo para editar bancos de imagem.
 
 Ao clicar e arrastar outro arquivo png na tela do Image Editor, a imagem pode ser carregada no banco de imagens atualmente selecionado.
 
-**Tilemap Editor:**
+**Editor de Tilemap:**
 
 O modo para editar tilemaps em que imagens dos bancos de imagens são organizados em um padrão de tiles.
 
 <img src="https://raw.githubusercontent.com/kitao/pyxel/master/pyxel/editor/screenshots/tilemap_editor.gif">
 
-**Sound Editor:**
+**Editor de Som:**
 
 O modo para editar sons.
 
 <img src="https://raw.githubusercontent.com/kitao/pyxel/master/pyxel/editor/screenshots/sound_editor.gif">
 
-**Music Editor:**
+**Editor de Musica:**
 
 O modo para editar músicas nas quais os sons são organizados na ordem de execução.
 
@@ -353,7 +353,7 @@ Reproduz a música msc (0-7)
 - `stop([ch])`
 Interrompe a reprodução de todos os canais. Se `ch` (0-3) for especificado, somente este será interrompido
 
-### Classe Image
+### Classe de Imagem
 
 - `width`, `height`  
 Largura e altura da imagem
@@ -374,7 +374,7 @@ Lê a imagem png do diretório do script de execução ou o `dirname` em (`x`, `
 - `copy(x, y, img, sx, sy, width, height)`  
 Copia a região do tamanho (`width`, `height`) da posição (`sx`, `sy`) do banco de imagens `img`(0-2) para (`x`, `y`)
 
-### Tilemap Class
+### Classe de Tilemap
 
 - `width`, `height`  
 A largura e a altura do tilemap
@@ -395,7 +395,7 @@ e.g. `pyxel.tilemap(0).set(0, 0, ['000102', '202122', 'a0a1a2', 'b0b1b2'], 1)`
 - `copy(x, y, tm, u, v, w, h)`  
 Copia a região de tamanho (`w`, `h`) da posição (`u`, `v`) da tilemap `tm`(0-7) para (`x`, `y`)
 
-### Classe Sound
+### Classe de Som
 
 - `note`  
 Lista de notas (0-127) (33 = 'A2' = 440Hz)
@@ -431,7 +431,7 @@ e.g. `pyxel.sound(0).set_volume('7777 7531')`
 Define o efeito com uma string consistindo de 'NSVF'. Não diferencia maiúsculas e minúsculas e espaços são ignorados  
 e.g. `pyxel.sound(0).set_effect('NFNF NVVS')`
 
-### Classe Music
+### Classe de Musica
 
 - `ch0`  
 Lista de sound (0-63) a tocar no canal 0
