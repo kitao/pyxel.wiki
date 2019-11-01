@@ -293,7 +293,7 @@ Se `visible` for `True`, mostra o cursor do mouse. Se for `False`, esconde. Mesm
 ### Gráficos
 
 - `image(img, [system])`  
-Opera o banco de imagens `img`(0-2) (veja a classe Image). Se `system` for` True`, o banco de imagens 3 do sistema pode ser acessado  
+Opera o banco de imagens `img`(0-2) (veja a classe de Imagem). Se `system` for` True`, o banco de imagens 3 do sistema pode ser acessado  
 e.g. `pyxel.image(0).load(0, 0, 'title.png')`
 
 - `tilemap(tm)`<br>
@@ -338,11 +338,11 @@ Desenha uma string `s` de cor `col` em (`x`, `y`)
 ### Audio
 
 - `sound(snd)`  
-Opera o som `snd`(0-63) (ver a classe Sound). Se `system` é `True`, o som 64 para o sistema, pode ser acessado
+Opera o som `snd`(0-63) (ver a classe de Som). Se `system` é `True`, o som 64 para o sistema, pode ser acessado
 e.g. `pyxel.sound(0).speed = 60`
 
 - `music(msc)`  
-Opera a música msc (0-7) (ver a classe Music)
+Opera a música msc (0-7) (ver a classe de Musica)
 
 - `play(ch, snd, loop=False)`  
 Reproduz o banco de som `snd`(0-63) no canal `ch`(0-3). Tocar em ordem quando `snd` for uma lista
