@@ -297,7 +297,7 @@ Opera o banco de imagens `img`(0-2) (veja a classe Image). Se `system` for` True
 e.g. `pyxel.image(0).load(0, 0, 'title.png')`
 
 - `tilemap(tm)`<br>
-Opera o tilemap `tm`(0-7) (ver a classe Tilemap)
+Opera o tilemap `tm`(0-7) (ver a classe de Tilemap)
 
 - `clip(x1, y1, x2, y2)`  
 Define a área de desenho da tela para (`x1`, `y1`)-(`x2`, `y2`). Reseta a área de desenho com `clip()`
