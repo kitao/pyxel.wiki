@@ -1,6 +1,4 @@
-# User Examples
-
-| Game                              | Creator           | Image                           |
+| Title                             | Creator           | Image                           |
 | --------------------------------- | ----------------- | ------------------------------- |
 | [Maze runner][maze]               | balloonio         | ![Maze][maze-image]             |
 | [Snake game][snake]               | timbledum         | ![Snake][snake-image]           |
