@@ -1,4 +1,4 @@
-| Title                             | Creator           | Image                           |
+| Title                             | Creator           | Screenshot                      |
 | --------------------------------- | ----------------- | ------------------------------- |
 | [Maze runner][maze]               | balloonio         | ![Maze][maze-image]             |
 | [Snake game][snake]               | timbledum         | ![Snake][snake-image]           |
