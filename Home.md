@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/kitao/pyxel/master/pyxel/examples/assets/pyxel_logo_152x64.png">
 
-Welcome to the Pyxel wiki! Feel free to edit and contribute!
+Welcome to the Pyxel wiki! Feel free to edit and contribute.
 
 ## User Manuals
 
@@ -12,4 +12,4 @@ Welcome to the Pyxel wiki! Feel free to edit and contribute!
 
 ## Other Contents
 
-- [User Examples](https://github.com/kitao/pyxel/wiki/User-Examples)
+- [User Examples](User-Examples)
