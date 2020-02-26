@@ -1,1 +1,0 @@
-This is copyright of Cryptic8 Do not redistribute.
