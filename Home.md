@@ -12,4 +12,5 @@ Welcome to the Pyxel wiki! Feel free to edit and contribute.
 
 ## Other Contents
 
+- [FAQ](FAQ)
 - [User Examples](User-Examples)
