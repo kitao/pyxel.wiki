@@ -9,6 +9,7 @@ Welcome to the Pyxel wiki! Feel free to edit and contribute.
 - [中文](https://github.com/kitao/pyxel/blob/master/README.cn.md)
 - [한국어](https://github.com/kitao/pyxel/blob/master/README.ko.md) 
 - [Español](https://github.com/kitao/pyxel/blob/master/README.es.md)
+- [Português](https://github.com/kitao/pyxel/blob/master/README.pt.md)
 
 ## Other Contents
 
