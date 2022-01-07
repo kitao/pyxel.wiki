@@ -1,6 +1,6 @@
 | Title | Creator | Description | Screenshot |
 | --- | --- | --- | --- |
-| [Dungeon Witches - Girls Back Home -](https://1oogames.itch.io/dungeon-witches) | [doc1oo (1oo_Games)](https://twitter.com/1oo_games) | Rogue-"Lite" Game | ![](https://user-images.githubusercontent.com/99213/148519593-c246229b-e6cc-47f7-969f-0c4a6de6a50e.gif) |
+| [Dungeon Witches - Girls Back Home -](https://1oogames.itch.io/dungeon-witches) | [doc1oo (1oo_Games)](https://twitter.com/1oo_games) | Rogue-"Lite" Game | <img src="https://user-images.githubusercontent.com/99213/148519593-c246229b-e6cc-47f7-969f-0c4a6de6a50e.gif"> |
 
 <!--
 | Title                             | Creator           | Screenshot                      |
