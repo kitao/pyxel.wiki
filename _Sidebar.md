@@ -1,3 +1,1 @@
-* [User Manuals](Home)
-* [User Examples](User-Examples)
-* [FAQ](FAQ)
+* [Q&A](Pyxel-Q&A)
