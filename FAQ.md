@@ -1,1 +1,0 @@
-When a question is written, I'll write an answer.
