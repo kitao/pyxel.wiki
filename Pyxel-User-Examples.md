@@ -1,9 +1,11 @@
 | Title | Creator | Description | Screenshot |
 | --- | --- | --- | --- |
-| 30 Seconds of Daylight | [Adam](https://twitter.com/helpcomputer0) | Roguelike game, and 1st Pyxel Jam winner! | <img src="https://github.com/kitao/pyxel/blob/main/doc/images/30SecondsOfDaylight.gif?raw=true"> |
+| 30 Seconds of Daylight | [Adam](https://twitter.com/helpcomputer0) | Roguelike game | <img src="https://github.com/kitao/pyxel/blob/main/doc/images/30SecondsOfDaylight.gif?raw=true"> |
 | [Dungeon Witches - Girls Back Home -](https://1oogames.itch.io/dungeon-witches) | [doc1oo (1oo_Games)](https://twitter.com/1oo_games) | Rogue-"Lite" Game | <img src="https://user-images.githubusercontent.com/99213/148519593-c246229b-e6cc-47f7-969f-0c4a6de6a50e.gif"> |
-| [GRASLAY](https://www.freem.ne.jp/win/game/25159) | [Ontake44](https://twitter.com/Ontake441) | Horizontal shmup (横スクロールシューティングゲーム) | <img src="https://user-images.githubusercontent.com/68852250/148548678-f5a81ff3-35b6-42f4-8924-491f4883802b.gif"> |
+| [GRASLAY](https://www.freem.ne.jp/win/game/25159) | [Ontake44](https://twitter.com/Ontake441) | Side-Scrolling Shoot 'Em Up | <img src="https://user-images.githubusercontent.com/68852250/148548678-f5a81ff3-35b6-42f4-8924-491f4883802b.gif"> |
 | [Lovely Composer](https://1oogames.itch.io/lovely-composer) | [doc1oo (1oo_Games)](https://twitter.com/1oo_games) | Chiptune music editor | <img src="https://user-images.githubusercontent.com/99213/148552422-9b653d26-b151-4bfd-a86f-73decafa8d08.gif"> |
+| [Diddi and the Bugs](https://diddileija.itch.io/diddi-and-the-bugs) | [Diego Ramirez](https://github.com/DiddiLeija) | A simple shooter game | <img src="https://user-images.githubusercontent.com/83621221/148559050-d2973549-ad19-44f7-b918-a4ab50304434.gif"> |
+| THE TOWER OF DRUAGA | [二天一流ore](https://twitter.com/ore57436902?lang=vi) | Port of THE [TOWER OF DRUAGA](https://en.wikipedia.org/wiki/The_Tower_of_Druaga) for Pyxel | <img src="https://user-images.githubusercontent.com/11720898/148625770-4303f64c-65a8-42d8-94ae-1121ed7900c7.gif"> |
 
 <!--
 | Title                             | Creator           | Screenshot                      |
