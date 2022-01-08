@@ -1,3 +1,5 @@
+Pyxel is gathering user examples. If you have your own work with Pyxel. Please post it [here](https://github.com/kitao/pyxel/issues/361).
+
 | Title | Creator | Description | Screenshot |
 | --- | --- | --- | --- |
 | 30 Seconds of Daylight | [Adam](https://twitter.com/helpcomputer0) | Roguelike game | <img src="https://github.com/kitao/pyxel/blob/main/doc/images/30SecondsOfDaylight.gif?raw=true"> |
