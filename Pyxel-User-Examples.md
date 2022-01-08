@@ -1,6 +1,6 @@
 Pyxel is gathering user examples. If you have your own work with Pyxel. Please post it [here](https://github.com/kitao/pyxel/issues/361).
 
-| Title | Creator | Description | 　　　　　　　　Screenshot　　　　　　　　 |
+| Title | Creator | Description | 　　　　Screenshot　　　　 |
 | --- | --- | --- | --- |
 | 30 Seconds of Daylight | [Adam](https://twitter.com/helpcomputer0) | Roguelike game, and 1st Pyxel Jam winner | <img src="https://github.com/kitao/pyxel/blob/main/doc/images/30SecondsOfDaylight.gif?raw=true"> |
 | [Dungeon Witches - Girls Back Home -](https://1oogames.itch.io/dungeon-witches) | [doc1oo (1oo_Games)](https://twitter.com/1oo_games) | Rogue-"Lite" Game | <img src="https://user-images.githubusercontent.com/99213/148519593-c246229b-e6cc-47f7-969f-0c4a6de6a50e.gif"> |
