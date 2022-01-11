@@ -31,3 +31,24 @@ From version 1.5, Pyxel's tools are integrated into the `pyxel` command. You can
 
 Pyxel calls the update function every frame, but the draw function may be skipped if the processing grace time is not sufficient. By doing this, Pyxel achieves smooth animation regardless of the rendering load and interrupt handling.
 </details>
+
+## Future Development Plans
+
+<details>
+<summary>What features do you plan to add to Pyxel in the future?</summary>
+
+For now, I am planning to add the following features:
+- Web browser version support
+- Official support for ARM Linux, including Raspberry Pi
+- Additional expandability of tone and number of simultaneous sounds
+- Enhancements to the resource editor, especially the sound editor
+- Python and Pyxel tutorials for kids
+</details>
+
+## About Licensing
+
+<details>
+<summary>Can I use Pyxel for commercial purposes without asking for permission?</summary>
+
+Yes, you can use it without the developer's permission, as long as you follow the MIT Lisence and indicate the copyright somewhere. However, I would be grateful if you would consider sponsoring Pyxel!
+</details>
