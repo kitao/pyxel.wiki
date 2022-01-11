@@ -47,7 +47,7 @@ For now, I am planning to add the following features:
 - Python and Pyxel tutorials for kids
 </details>
 
-## About Licensing
+## Licensing and Sponsorship
 
 <details>
 <summary>Can I use Pyxel for commercial purposes without asking for permission?</summary>
