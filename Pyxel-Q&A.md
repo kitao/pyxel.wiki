@@ -6,6 +6,18 @@
 
 ## How to Install
 
+<details>
+<summary>Which version should I install, the packaged version or the standalone version?</summary>
+
+If you already have Python installed and have used the pip command to install Python packages, then the packaged version is recommended. If you have never installed Python before, I recommend that you start with the standalone version.
+</details>
+
+<details>
+<summary>Is it possible to import the standalone version as an extension module from Python?</summary>
+
+You can do this by setting the environment variable PYTHONPATH to the path output by `pyxel module_search_path`. If you don't know what this means, I recommend that you uninstall the standalone version and install the packaged version.
+</details>
+
 ## How to Immigrate to a New Version
 
 <details>
@@ -66,5 +78,5 @@ For now, I am planning to add the following features:
 <details>
 <summary>Can I use Pyxel for commercial purposes without asking for permission?</summary>
 
-Yes, you can use it without the developer's permission, as long as you follow the MIT Lisence and indicate the copyright somewhere. However, I would be grateful if you would consider sponsoring Pyxel!
+Yes, you can use it without the developer's permission, as long as you follow the MIT License and indicate the copyright somewhere. However, I would be grateful if you would consider sponsoring Pyxel!
 </details>
