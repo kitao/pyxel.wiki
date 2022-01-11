@@ -4,6 +4,8 @@
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/H2H27VDKD)
 
+## How to Immigrate to a New Version
+
 <details>
 <summary>What should I change to make my previous Pyxel code compatible with version 1.5+?</summary>
 
@@ -21,6 +23,8 @@ Please make the following changes:
 
 From version 1.5, Pyxel's tools are integrated into the `pyxel` command. You can use the resource editor with `pyxel edit [PYXEL_RESOURCE_FILE]`.
 </details>
+
+## How to Use the APIs
 
 <details>
 <summary>What is the difference between the update and draw functions?</summary>
