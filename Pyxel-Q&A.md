@@ -5,17 +5,25 @@
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/H2H27VDKD)
 
 <details>
-<summary>What is the difference between the update and draw functions?</summary>
+<summary>What should I change to make my previous Pyxel code compatible with version 1.5+?</summary>
 
-Pyxel calls the `update` function every frame, but the `draw` function may be skipped when the load is high. By doing this, Pyxel achieves smooth animation regardless of load.
+Please make the following changes:
+- Rename the `caption` option of `init` to `title`
+- Remove the `scale` option of `init`. The scale of the screen will be adjusted automatically.
+- Rename the key name according to [this](https://github.com/kitao/pyxel/blob/main/pyxel/__init__.pyi) if an undefined error occurs
+- Rename the `get` and `set` of the `Image` and `Tilemap` classes to `pget` and `pset`, respectively
+- Multiply the `u`, `v`, `w`, and `h` of `bltm` by 8. Because `bltm` can operate in pixel units now.
+- Renamed the members and methods of the `Sound` and `Music` classes according to the new names
 </details>
 
 <details>
-<summary>What should I change to make my previous Pyxel code compatible with version 1.5?</summary>
+<summary>I can't use the pyxeleditor command in version 1.5+.</summary>
 
-- Rename the `caption` option of `init` to `title`
-- Remove the `scale` option of `init`
-- Rename the key name according to [this](https://github.com/kitao/pyxel/blob/main/pyxel/__init__.pyi) if an undefined error occurs
-- Rename the `get` and `set` of the `Image` and `Tilemap` to `pget` and `pset`
-- Multiply the `u`, `v`, `w`, and `h` of `bltm` by 8. Because `bltm` can operate in pixel units now.
+From version 1.5, Pyxel's tools are integrated into the `pyxel` command. You can use the resource editor with `pyxel edit [PYXEL_RESOURCE_FILE]`.
+</details>
+
+<details>
+<summary>What is the difference between the update and draw functions?</summary>
+
+Pyxel calls the update function every frame, but the draw function may be skipped if the processing grace time is not sufficient. By doing this, Pyxel achieves smooth animation regardless of the rendering load and interrupt handling.
 </details>
