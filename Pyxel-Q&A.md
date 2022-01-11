@@ -26,7 +26,21 @@ Please make the following changes:
 From version 1.5, Pyxel's tools are integrated into the `pyxel` command. You can use the resource editor with `pyxel edit [PYXEL_RESOURCE_FILE]`.
 </details>
 
-## How to Use the APIs
+## How to Learn Pyxel
+
+<details>
+<summary>Where do I start to learn Pyxel?</summary>
+
+I suggest you try to understand it by playing around with Pyxel's example code. Try 01, 05, 03, 04, 02 in that order.
+</details>
+
+<details>
+<summary>Are there any books on Pyxel?</summary>
+
+There are two books in Japanese, though not written by the developer of Pyxel. There is no English version. I'm sure there will be more Pyxel books in the future, including English versions!
+</details>
+
+## API Specifications
 
 <details>
 <summary>What is the difference between the update and draw functions?</summary>
