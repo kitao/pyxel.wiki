@@ -18,7 +18,7 @@ If you already have Python installed and have used the pip command to install Py
 You can do this by setting the environment variable PYTHONPATH to the path output by `pyxel module_search_path`. If you don't know what this means, I recommend that you uninstall the standalone version and install the packaged version.
 </details>
 
-## How to Immigrate to a New Version
+## How to Migrate to a New Version
 
 <details>
 <summary>What should I change to make my previous Pyxel code compatible with version 1.5+?</summary>
