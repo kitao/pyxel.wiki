@@ -33,3 +33,4 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 | [Bansoko](https://github.com/kfurtak1024/bansoko) | [Krzysztof Furtak](https://github.com/kfurtak1024) | <img src="https://user-images.githubusercontent.com/678802/148881172-688dde7c-824c-4e98-8706-a2e6cbf2e145.gif"><br>Space-themed Soko-Ban clone |
 | Quick shoot! | [miso](https://twitter.com/miso_2324) | <img src="https://user-images.githubusercontent.com/678802/148893155-c8799161-7c48-4c27-bf40-302bc637701e.gif"><br>360 degree shooter |
 | World of Trout | Provo | <img src="https://user-images.githubusercontent.com/678802/149652193-ae8a382f-d94c-4d07-936a-a10e9edc02c1.gif"><br>Business simulation game |
+| Pyxel Golf | [Adam](https://twitter.com/helpcomputer0) | <img src="https://user-images.githubusercontent.com/678802/149659443-d1f4db29-8c26-4c32-bab0-2aa7ee3a2a4c.gif"><br>Golf game with course editing function |
