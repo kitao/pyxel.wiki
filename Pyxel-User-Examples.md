@@ -35,3 +35,4 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 | World of Trout | Provo | <img src="https://user-images.githubusercontent.com/678802/149652193-ae8a382f-d94c-4d07-936a-a10e9edc02c1.gif"><br>Business simulation game |
 | Pyxel Golf | [Adam](https://twitter.com/helpcomputer0) | <img src="https://user-images.githubusercontent.com/678802/149659443-d1f4db29-8c26-4c32-bab0-2aa7ee3a2a4c.gif"><br>Golf game with course editing function |
 | Valkyrie | [Adam](https://twitter.com/helpcomputer0) | <img src="https://user-images.githubusercontent.com/678802/149660024-3666c845-87cc-414f-b698-0e99bd31845d.gif"><br>Shoot-em-up game |
+| [Mineral Planets](https://gamedev.ru/flame/forum/?id=246559) | aliskda | <img src="https://user-images.githubusercontent.com/98146255/150479007-c4f8df60-c8ef-4414-a319-69d8c84adb64.gif"><br>Space RTS |
