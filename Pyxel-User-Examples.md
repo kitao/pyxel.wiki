@@ -37,3 +37,4 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 | Valkyrie | [Adam](https://twitter.com/helpcomputer0) | <img src="https://user-images.githubusercontent.com/678802/149660024-3666c845-87cc-414f-b698-0e99bd31845d.gif"><br>Shoot-em-up game |
 | [Mineral Planets](https://gamedev.ru/flame/forum/?id=246559) | aliskda | <img src="https://user-images.githubusercontent.com/98146255/150479007-c4f8df60-c8ef-4414-a319-69d8c84adb64.gif"><br>Space RTS |
 | [Orange Juice Invasion](https://zoltek-s.itch.io/oji) | [Arthus](arthus@meuret.net) | <img src="https://user-images.githubusercontent.com/96941840/150663268-fb13b0da-1332-4780-a596-e26a32e193b7.gif"><br>Vertical shoot'em up |
+| Chip 8 Pyxelized | [Deckarep](https://twitter.com/deckarep) | <img src="https://user-images.githubusercontent.com/678802/151324556-14c7cdb2-0635-42a6-b4ae-c18b1a19c9e3.gif"><br>Chip8 emulator |
