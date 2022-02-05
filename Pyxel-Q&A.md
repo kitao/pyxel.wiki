@@ -53,6 +53,26 @@ I suggest you try to understand it by playing around with Pyxel's example code. 
 There are two books in Japanese, though not written by the developer of Pyxel. There is no English version. I'm sure there will be more Pyxel books in the future, including English versions!
 </details>
 
+## How to Distribute Pyxel Apps
+
+<details>
+<summary>Is it possible to convert a Pyxel app into a standalone exe file?</summary>
+
+You can do it with [Nuitka](https://nuitka.net/).
+
+First, install required tools:
+```
+pip install nuitka zstandard
+```
+
+Then, make an exe file with nuitka command:
+```
+nuitka --standalone --onefile --include-data-dir=path/to/assets=assets --windows-disable-console application.py
+```
+
+See the [Nuitka manual](https://nuitka.net/doc/user-manual.html) for more details.
+</details>
+
 ## API Specifications
 
 <details>
