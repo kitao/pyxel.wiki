@@ -67,7 +67,7 @@ pip install nuitka zstandard
 
 Then, make an exe file with nuitka command:
 ```
-nuitka --standalone --onefile --follow-imports --include-data-dir=path/to/assets=assets --windows-disable-console application.py
+nuitka --standalone --onefile --include-data-dir=path/to/assets=assets --windows-disable-console application.py
 ```
 
 See the [Nuitka manual](https://nuitka.net/doc/user-manual.html) for more details.
