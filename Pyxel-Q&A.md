@@ -58,7 +58,7 @@ There are two books in Japanese, though not written by the developer of Pyxel. T
 <details>
 <summary>Is it possible to convert a Pyxel app into a standalone exe file?</summary>
 
-You can do it with [Nuitka](https://nuitka.net/).
+For Windows, you can do it with [Nuitka](https://nuitka.net/).
 
 First, install required tools:
 ```
@@ -67,7 +67,7 @@ pip install nuitka zstandard
 
 Then, make an exe file with nuitka command:
 ```
-nuitka --standalone --onefile --include-data-dir=path/to/assets=assets --windows-disable-console application.py
+nuitka --standalone --onefile --windows-disable-console --include-data-dir=path/to/assets=assets pyxel_app.py
 ```
 
 See the [Nuitka manual](https://nuitka.net/doc/user-manual.html) for more details.
