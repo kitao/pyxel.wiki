@@ -42,3 +42,4 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 | [Snow Planet](https://gamedev.ru/flame/forum/?id=248258) | aliskda | <img src="https://user-images.githubusercontent.com/98146255/152333799-9ddb270b-af48-4418-8661-cde0758602ba.gif"><br>Tower defense / RTS |
 | [Ostrov](https://gamedev.ru/flame/forum/?id=245207) | aliskda | <img src="https://user-images.githubusercontent.com/98146255/152334991-2f202cb3-9289-4c33-b7c0-1a0c695992f6.gif"><br>Survival |
 | [Censor](https://gamedev.ru/flame/forum/?id=252482) | aliskda | <img src="https://user-images.githubusercontent.com/678802/152476672-04f3599d-223b-46ed-b37d-b4f53287ff56.gif"><br>Papers, Please alike |
+| [pyLodeRunner](https://github.com/tako2/pyLodeRunner) | [tako2](https://twitter.com/tako2) | <img src="https://user-images.githubusercontent.com/2503369/153734159-b6b18523-5a91-4327-b60c-73ab1fd84351.gif"><br>Classic Lode Runner clone |
