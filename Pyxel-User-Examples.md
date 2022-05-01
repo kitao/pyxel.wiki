@@ -44,3 +44,6 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 | [Censor](https://gamedev.ru/flame/forum/?id=252482) | aliskda | <img src="https://user-images.githubusercontent.com/678802/152476672-04f3599d-223b-46ed-b37d-b4f53287ff56.gif"><br>Papers, Please alike |
 | [pyLodeRunner](https://github.com/tako2/pyLodeRunner) | [tako2](https://twitter.com/tako2) | <img src="https://user-images.githubusercontent.com/2503369/153734159-b6b18523-5a91-4327-b60c-73ab1fd84351.gif"><br>Classic Lode Runner clone |
 | [Typo](https://github.com/gediminasz/games) | [gediminasz](https://github.com/gediminasz) | <img src="https://user-images.githubusercontent.com/678802/166131041-05b69c0d-90db-4cbf-b33d-7d0e937b21e9.gif"><br>A typing game |
+| [Onset](https://github.com/gediminasz/games) | [gediminasz](https://github.com/gediminasz) | <img src="https://user-images.githubusercontent.com/678802/166131073-671df17f-a33a-411e-8c22-f7663e9a06cb.gif"><br>Guitar Hero clone, but you can play any song |
+| [Hybrid](https://github.com/gediminasz/games) | [gediminasz](https://github.com/gediminasz) | <img src="https://user-images.githubusercontent.com/678802/166131105-c9bb8f4c-012a-4417-9c16-7fe8354d524d.gif"><br>A game about splicing DNA |
+
