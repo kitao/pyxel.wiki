@@ -46,4 +46,4 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 | [Typo](https://github.com/gediminasz/games) | [gediminasz](https://github.com/gediminasz) | <img src="https://user-images.githubusercontent.com/678802/166131041-05b69c0d-90db-4cbf-b33d-7d0e937b21e9.gif"><br>A typing game |
 | [Onset](https://github.com/gediminasz/games) | [gediminasz](https://github.com/gediminasz) | <img src="https://user-images.githubusercontent.com/678802/166131073-671df17f-a33a-411e-8c22-f7663e9a06cb.gif"><br>Guitar Hero clone, but you can play any song |
 | [Hybrid](https://github.com/gediminasz/games) | [gediminasz](https://github.com/gediminasz) | <img src="https://user-images.githubusercontent.com/678802/166131105-c9bb8f4c-012a-4417-9c16-7fe8354d524d.gif"><br>A game about splicing DNA |
-
+| [Sudoku Solver](https://github.com/timfi/pyxel_games) | [timfi](https://github.com/timfi) | <img src="https://user-images.githubusercontent.com/678802/166131199-7f31fb0e-ac79-4c0b-ac13-5d2312246249.gif"><br>Sudoku solver |
