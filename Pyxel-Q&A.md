@@ -26,7 +26,7 @@ You can do this by setting the environment variable PYTHONPATH to the path outpu
 
 Please make the following changes:
 - Rename the `caption` option of `init` to `title`
-- Remove the `scale` option of `init`. The scale of the screen will be adjusted automatically.
+- Rename the `scale` option of `init` to `display_scale`
 - Remove the `palette` option of `init`. You can modify the palette colors with the `colors` array after initialization.
 - Remove the `fullscreen` option of `init`. You can toggle fullscreen with the `fullscreen` function after initialization.
 - Rename the key name according to [this](https://github.com/kitao/pyxel/blob/main/pyxel/__init__.pyi) if an undefined error occurs
