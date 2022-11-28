@@ -9,6 +9,7 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 
 | Description | Screen Image |
 | --- | --- |
+| [Tu-tu-tuweeeeep](https://cereale.itch.io/tu-tu-tuweeeep) by [Antoine-bdc](https://github.com/Antoine-bdc)<br>A fixed screen platformer with a 30 second time limit | <img src="https://user-images.githubusercontent.com/57483351/203975911-533bf71e-db2e-4fa6-b4c2-d3107d29443c.gif"> |
 | [Bit Maze](https://github.com/takaneichinose/pyxel_bit_maze) by [Takane](https://twitter.com/takane_ichi)<br>A puzzle-platformer game | <img src="https://user-images.githubusercontent.com/11864841/200264714-0c47dfbf-0908-47f5-896f-fab47bdfd9c5.gif"> |
 | Interceptor by [Adam](https://twitter.com/helpcomputer0)<br>Action side-scroller | <img src="https://user-images.githubusercontent.com/1068868/183715138-66ac3bd3-b784-4603-82dd-c1694a3e4101.gif"> |
 | [The last space fighter](https://github.com/yuiio/last-space-fighter) by [Yuiio](mailto:yuiio@sotodesign.org)<br>A space shooter game | <img src="https://user-images.githubusercontent.com/678802/197375400-87364e33-995a-40b8-a2a8-d245df3d0f2d.gif"> |
