@@ -9,6 +9,7 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 
 | Description | Screen Image |
 | --- | --- |
+| [Moscow Nights](https://aliskda.itch.io/moscownights) by [s1tf](https://github.com/s1tf)<br>Tower defense game | <img src="https://user-images.githubusercontent.com/119539022/209537781-edde4a2a-f886-4f2d-95eb-961be7b502b7.gif" width="320"> |
 | [SEKISAI](https://store.steampowered.com/app/2154790/SEKISAI_puzzle_action/) by [sewohayami](https://twitter.com/hayami_sewo)<br>Side-scrolling puzzle action game | <img src="https://user-images.githubusercontent.com/118401267/209445506-74c4d6af-c624-4f72-99f8-25fcb048bdb2.gif" width="320"> |
 | [Tetris Pyxel](https://github.com/mehrdad-mixtape/Tetris_Pyxel/) by [mehrdad-mixtape](https://github.com/mehrdad-mixtape)<br>Classic Tetris based on Tetris DX on Gameboy-Color | <img src="https://user-images.githubusercontent.com/71973800/204769607-769f4e74-a141-42b5-8fb2-55b3a2d87093.gif" width="320"> |
 | [Pyxel Rogue](https://cereale.itch.io/pyxel-rogue) by [Antoine-bdc](https://github.com/Antoine-bdc)<br>A rogue-like shooter with randomly generated rooms | <img src="https://user-images.githubusercontent.com/57483351/203977123-6444dfe1-a469-4133-9f0b-a31dd8b1d2ea.gif" width="320"> |
