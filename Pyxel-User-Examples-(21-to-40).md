@@ -7,6 +7,8 @@
 
 Pyxel is gathering user examples. If you have your own work with Pyxel. Please post it [here](https://github.com/kitao/pyxel/issues/430).
 
+[41-](Pyxel-User-Examples)&emsp;21-40&emsp;[1-20](Pyxel-User-Examples-(1-to-20))
+
 | Description | Screen Image |
 | --- | --- |
 | [PyxelSand2](https://github.com/HarryPeach/PyxelSand2) by [HarryPeach](https://github.com/HarryPeach)<br>A "falling sand" style game | <img src="https://user-images.githubusercontent.com/678802/166131417-9a9a2525-7363-409d-9c31-d6f7ec3847b6.gif" width="320"> |
@@ -29,3 +31,5 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 | Quick shoot! by [miso](https://twitter.com/miso_2324)<br>360 degree shooter | <img src="https://user-images.githubusercontent.com/678802/148893155-c8799161-7c48-4c27-bf40-302bc637701e.gif" width="320"> |
 | [Bansoko](https://github.com/kfurtak1024/bansoko) by [Krzysztof Furtak](https://github.com/kfurtak1024)<br>Space-themed Soko-Ban clone | <img src="https://user-images.githubusercontent.com/678802/148881172-688dde7c-824c-4e98-8706-a2e6cbf2e145.gif" width="320"> |
 | [Keikogyugo](https://koidemizu.itch.io/keikogyugo) by [koidemizu](https://github.com/koidemizu)<br>Simulation game based on Japan's "Sengoku Jidai" | <img src="https://user-images.githubusercontent.com/64349872/148876970-24bb6dcf-94d3-4896-a5ca-79e174af62dc.gif" width="320"> |
+
+[41-](Pyxel-User-Examples)&emsp;21-40&emsp;[1-20](Pyxel-User-Examples-(1-to-20))
