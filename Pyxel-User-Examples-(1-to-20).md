@@ -7,6 +7,8 @@
 
 Pyxel is gathering user examples. If you have your own work with Pyxel. Please post it [here](https://github.com/kitao/pyxel/issues/430).
 
+[41-](Pyxel-User-Examples)&emsp;[21-40](Pyxel-User-Examples-(21-to-40))&emsp;1-20
+
 | Description | Screen Image |
 | --- | --- |
 | [Pyxel Raycast](https://github.com/danmacnaughtan/pyxel-raycast) by [Dan MacNaughtan](https://github.com/danmacnaughtan)<br>A basic raycast example | <img src="https://user-images.githubusercontent.com/678802/148865204-3a2dfd8b-4db9-439a-b356-f4409f165a9c.gif" width="320"> |
@@ -29,3 +31,5 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 | [GRASLAY](https://www.freem.ne.jp/win/game/25159) by [Ontake44](https://twitter.com/Ontake441)<br>Side-Scrolling Shoot 'Em Up | <img src="https://user-images.githubusercontent.com/68852250/148548678-f5a81ff3-35b6-42f4-8924-491f4883802b.gif" width="320"> |
 | [Dungeon Witches](https://1oogames.itch.io/dungeon-witches) by [doc1oo (1oo_Games)](https://twitter.com/1oo_games)<br>Rogue-"Lite" Game | <img src="https://user-images.githubusercontent.com/99213/148519593-c246229b-e6cc-47f7-969f-0c4a6de6a50e.gif" width="320"> |
 | [30 Seconds of Daylight](https://github.com/kitao/30SecondsOfDaylight) by [Adam](https://twitter.com/helpcomputer0)<br>Roguelike game, and 1st Pyxel Jam winner | <img src="https://user-images.githubusercontent.com/678802/148864388-af1b8cdc-dba4-4076-b689-68ec45d64f87.gif" > |
+
+[41-](Pyxel-User-Examples)&emsp;[21-40](Pyxel-User-Examples-(21-to-40))&emsp;1-20
