@@ -7,6 +7,8 @@
 
 Pyxel is gathering user examples. If you have your own work with Pyxel. Please post it [here](https://github.com/kitao/pyxel/issues/430).
 
+41-&emsp;[21-40](Pyxel-User-Examples-(21-to-40))&emsp;[1-20](Pyxel-User-Examples-(1-to-20))
+
 | Description | Screen Image |
 | --- | --- |
 | [Moscow Nights](https://aliskda.itch.io/moscownights) by [s1tf](https://github.com/s1tf)<br>Tower defense game | <img src="https://user-images.githubusercontent.com/119539022/209537781-edde4a2a-f886-4f2d-95eb-961be7b502b7.gif" width="320"> |
@@ -26,3 +28,5 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 | [Screen Melt](https://github.com/ameuret/screenMeltDoom) by [ameuret](https://github.com/ameuret)<br>Screen melting effect | <img src="https://user-images.githubusercontent.com/678802/166133399-52e4b3ab-23a4-4188-ad87-5dcf8964a55f.gif" width="320"> |
 | [Tetris](https://github.com/3w36zj6/Tetris) by [3w36zj6](https://github.com/3w36zj6)<br>Tetris | <img src="https://user-images.githubusercontent.com/678802/166133323-25a38ef0-0bcc-4eb8-a755-b764cab81410.gif" width="320"> |
 | [pyxelDigitRecognition](https://github.com/dannyso16/pyxelDigitRecognition) by [dannyso16](https://github.com/dannyso16)<br>Handwriting digit recognition | <img src="https://user-images.githubusercontent.com/678802/166131525-89f5620f-9c4a-458c-b091-b7312ecd7829.gif" width="320"> |
+
+41-&emsp;[21-40](Pyxel-User-Examples-(21-to-40))&emsp;[1-20](Pyxel-User-Examples-(1-to-20))
