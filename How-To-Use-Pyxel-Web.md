@@ -1,7 +1,7 @@
 
 # How to use Pyxel Web
 
-Pyxel Web is a web version of Pyxel that doesn't require any Python or Pyxel installation and runs on smartphones and tablets with supported web browsers.
+Pyxel Web is a web version of Pyxel that does not require Python or Pyxel installation and runs on PCs as well as smartphones and tablets with supported web browsers.
 
 There are three ways to use Pyxel Web:
 
