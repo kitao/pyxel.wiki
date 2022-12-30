@@ -1,65 +1,66 @@
-# Web版Pyxelの使用方法
+# Pyxel Webの使用方法
 
-Web版Pyxelは事前のインストール作業なしにPyxelアプリの制作や配布が可能です。
+Pyxel Webは、事前のインストール作業が必要なく、対応ブラウザ上であれば、PCだけでなくスマートフォンやタブレットでも動作するWeb版のPyxelです。
 
-また作成したアプリは対応ブラウザ上であればPCだけでなくスマートフォンやタブレット上でも動作させることができます。
-
-Pyxel Web向けのアプリケーション実行方法は３種類あります。
+Pyxel Webの利用方法には次の３種類があります。
 
 - Pyxel Web LauncherにGitHubリポジトリを指定する<br>
-ssss作成したアプリがGitHub上で公開されている場合は、URLでリポジトリを指定するだけでWeb版として動かすことができます。
+Pyxel Web LauncherページのURLにGitHubのリポジトリを指定すると、Webブラウザ上でアプリを動かすことができます。<BR>
+アプリをGitHubで公開している場合は最も簡単な実行方法です。
 
 - PyxelアプリをHTMLファイルに変換する<br>
-作成したアプリがPyxelアプリ形式（.pyxapp)になっている場合は、Pyxelのapp2htmlコマンドで単体で動作するHTMLファイルに変換することができます。
+アプリがPyxelアプリケーション形式 (.pyxapp) になっている場合は、Pyxelの`app2html`コマンドでHTMLファイルに変換できます。<BR>
+作成したHTMLファイルはサーバーを必要とせず、単体で動作させることができます。
 
-- Pyxelカスタム要素を使ってHTMLファイルを記述する<br>
-Pyxel向けのカスタムタグを使用することで、既存のHTMLページへのアプリの組み込み等、細かいカスタマイズが可能です。
+- PyxelカスタムタグでHTMLファイルを記述する<br>
+Pyxel向けのカスタムタグを使用して、アプリを実行するHTMLファイルを記述します。<BR>
+作成したHTMLファイルはサーバーでホスティングする必要がありますが、既存のHTMLページへのアプリの組み込み等、細かいカスタマイズが可能です。
 
-それぞれの使用方法について説明します。
+それぞれの利用方法について説明します。
 
-## Pyxel Web Launcherを利用する
+## Pyxel Web LauncherにGitHubリポジトリを指定する
 
-PythonコードのファイルやPyxelアプリ(.pyxapp)がGitHubに置いてある場合は、[Pyxel Web Launcher](https://kitao.github.io/pyxel/wasm/launcher/)で直接起動することができます。
+PythonコードのファイルやPyxelアプリ (.pyxapp) がGitHub上で公開されている場合は、Pyxel Web Launcherで直接実行することができます。
 
-Pyxel Web LauncherでPyxelアプリを起動する場合の書式は以下の通りです。
-
-```html
-https://kitao.github.io/pyxel/wasm/launcher/?run=<githubのユーザー名>.<リポジトリ名>.<アプリのディレクトリ>.<拡張子を取ったアプリ名>
-```
-
-例えば、ユーザー名がtaro、リポジトリ名がtaro_repo、アプリのディレクトリがdist/games、アプリ名がshooter.pyxappだった場合は、
+Pyxel Web LauncherのURLの書式は以下の通りです。
 
 ```html
-https://kitao.github.io/pyxel/wasm/launcher/?run=taro.taro_repo.dist.games.shooter
+https://kitao.github.io/pyxel/wasm/launcher/?<コマンド>=<githubのユーザー名>.<リポジトリ名>.<アプリのディレクトリ>.<拡張子を取ったファイル名>
 ```
 
-がURLになります。
+コマンドには、Pythonスクリプトを実行する`run`、Pyxelアプリを実行する`play`、Pyxelエディターを起動する`edit`が指定できます。
 
-Launcher tool for the WebAssembly version of [Pyxel](https://github.com/kitao/pyxel), a retro game engine for Python.
+例えば、ユーザー名がtaro、リポジトリ名がmy_repo、アプリのディレクトリがsrc/scenes、Pythonスクリプトファイルがアプリ名がtitle.pyの場合は、URLは次のようになります。
 
-If your Pyxel program is on GitHub, you can use this tool to run it directly in a web browser.
+```html
+https://kitao.github.io/pyxel/wasm/launcher/?run=taro.my_repo.src.scenes.title
+```
 
-If you want to run a Pyxel program that is not on GitHub, please refer to [Pyxel Web Examples](https://kitao.github.io/pyxel/wasm/examples/index.html).
+同様に、dist/gamesにあるshooter.pyxappを実行する場合のURLは次のようになります。
 
-Usage
-Run a Python script using Pyxel
-https://kitao.github.io/pyxel/wasm/launcher/?run=user_name.repo_name.dir_name.script_without_extension
+```html
+https://kitao.github.io/pyxel/wasm/launcher/?play=taro.my_repo.dist.games.shooter
+```
 
-Add &packages=package1,package2,... to install [packages builtin in Pyodide](https://pyodide.org/en/stable/usage/packages-in-pyodide.html).
+また、`run`コマンドと`play`コマンドには、バーチャルゲームパッドを有効にする`gamepad`属性と、追加パッケージのインストールを指定する`packages`属性を指定することができます。
 
-Add &gamepad=enabled to enable the virtual gamepad.
+たとえば、バーチャルゲームパッドを有効にして、追加パッケージとしてNumPyとPandasをインストールする場合は、URLは次のようになります。
 
-Play a Pyxel Application (.pyxapp)
-https://kitao.github.io/pyxel/wasm/launcher/?play=user_name.repo_name.dir_name.pyxapp_without_extension
+```html
+https://kitao.github.io/pyxel/wasm/launcher/?run=taro.my_repo.src.scenes.title&gamepad=enabled&packages=numpy,pandas
+```
 
-As well as running a Python script, packages and gamepad queries can be used.
+追加可能なパッケージは、[Pyodide対応済みパッケージ](https://pyodide.org/en/stable/usage/packages-in-pyodide.html)のみになります。
 
-Edit a Pyxel Resource File (.pyxres)
-https://kitao.github.io/pyxel/wasm/launcher/?edit=user_name.repo_name.dir_name.pyxres_without_extension
+`edit`コマンドでは、`editor`属性で起動ページを指定することができます。
 
-Add &editor=image/tilemap/sound/music to change the starting editor.
+たとえば、`assets`ディレクトリにある`shooter.pyxres`ファイルをTilemapエディタ画面を起点に編集したい場合のURLは次のようになります。
 
-## PyxelアプリからHTMLファイルに変換する
+```html
+https://kitao.github.io/pyxel/wasm/launcher/?run=taro.my_repo.assets.shooter&editor=tilemap
+```
+
+## PyxelアプリをHTMLファイルに変換する
 
 ## Pyxelカスタム要素を使ってHTMLファイルを記述する
 
