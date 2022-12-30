@@ -83,15 +83,13 @@ Pyxel カスタムタグは HTML ファイルに以下のスクリプトタグ�
 Python コードを直接実行したい場合は、以下のように`pyxel-run`タグの`script`属性に実行したいコードを記述します。
 
 ```html
-<pyxel-run
-  script="
+<pyxel-run script="
 import pyxel
 pyxel.init(200, 150)
 pyxel.cls(8)
 pyxel.line(20, 20, 180, 130, 7)
 pyxel.show()
-"
-></pyxel-run>
+"></pyxel-run>
 ```
 
 HTML ファイルの中に Python コードを直接書かずに、別ファイルを読み込んで実行したい場合は、`pyxel-run`タグに`root`属性と`name`属性を追加します。
@@ -120,9 +118,7 @@ python -m http.server
 同様に Pyxel アプリ(.pyxapp)も`pyxel-play`タグで実行できます。
 
 ```html
-<pyxel-play
-  root="https://cdn.jsdelivr.net/gh/kitao/pyxel/python/pyxel/examples"
-  name="megaball.pyxapp"
+<pyxel-play root="https://cdn.jsdelivr.net/gh/kitao/pyxel/python/pyxel/examples" name="megaball.pyxapp"
 ></pyxel-play>
 ```
 
