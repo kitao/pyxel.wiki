@@ -1,3 +1,4 @@
+
 # How to use Pyxel Web
 
 Pyxel Web is a web version of Pyxel that doesn't require any Python or Pyxel installation and runs on smartphones and tablets with supported web browsers.
@@ -5,16 +6,16 @@ Pyxel Web is a web version of Pyxel that doesn't require any Python or Pyxel ins
 There are three ways to use Pyxel Web:
 
 - **Use Pyxel Web Launcher by specifying a GitHub repository**<br>
-   By specifying a GitHub repository in the Pyxel Web Launcher URL, you can run the application on a web browser without any prior preparation. <BR>
-   This is the easiest way to do it if you publish your app on GitHub.
+  By specifying a GitHub repository in the Pyxel Web Launcher URL, you can run the application on a web browser without any prior preparation. <BR>
+  This is the easiest way to do it if you publish your app on GitHub.
 
 - **Convert a Pyxel app to an HTML file**<br>
-   If your app is in Pyxel application format (.pyxapp), you can convert it to an HTML file with Pyxel's `app2html` command. <BR>
-   The created HTML file does not require a server and can be run independently.
+  If your app is in Pyxel application format (.pyxapp), you can convert it to an HTML file with Pyxel's `app2html` command. <BR>
+  The created HTML file does not require a server and can be run independently.
 
 - **Write an HTML file with Pyxel custom tags**<br>
-   Write an HTML file that runs your app using custom tags for Pyxel. <BR>
-   The created HTML file needs to be hosted on a server, but detailed customization is possible, such as embedding it in an existing HTML page.
+  Write an HTML file that runs your app using custom tags for Pyxel. <BR>
+  The created HTML file needs to be hosted on a server, but detailed customization is possible, such as embedding it in an existing HTML page.
 
 In the following sections, each way will be explained.
 
@@ -64,7 +65,7 @@ https://kitao.github.io/pyxel/wasm/launcher/?run=taro.my_repo.assets.shooter&edi
 
 A Pyxel application file (.pyxapp) can be converted into a stand-alone HTML file with the following command:
 
-``` sh
+```sh
 pyxel app2html your_app.pyxapp
 ```
 
@@ -72,33 +73,31 @@ The generated HTML file has the virtual gamepad enabled by default, but you can 
 
 ## Write an HTML file with Pyxel custom tags
 
-You can run a Pyxel app by writing a Pyxel-specific custom tag in your HTML file.
+You can run a Pyxel app by writing custom tags for Pyxel in your HTML file.
 
-Pyxel custom tags can be used by adding the following script tag to your HTML file.
+Pyxel custom tags can be used by adding the following script tag to your HTML file:
 
 ```html
 <script src="https://cdn.jsdelivr.net/gh/kitao/pyxel/wasm/pyxel.js"></script>
 ```
 
-If you want to run Python code directly, write the code you want to run in the `script` attribute of the `pyxel-run` tag as follows.
+If you want to run Python code directly, write the code you want to run in the `script` attribute of the `pyxel-run` tag as follows:
 
 ```html
-<pyxel-run
-   script="
+<pyxel-run script="
 import pyxel
 pyxel.init(200, 150)
 pyxel.cls(8)
 pyxel.line(20, 20, 180, 130, 7)
 pyxel.show()
-"
-></pyxel-run>
+"></pyxel-run>
 ```
 
-If you want to read and run a separate file instead of writing Python code directly in the HTML file, add the `root` and `name` attributes to the `pyxel-run` tag.
+If you want to load and run a separate file instead of writing Python code directly in the HTML file, add the `root` and `name` attributes to the `pyxel-run` tag.
 
 `root` is the starting directory to search for files, and `name` is the file path. Write the file name with a relative path from the starting point.
 
-For example, if the previous Python code is named test.py and placed in the same directory as the HTML file, write it as follows.
+For example, if the previous Python code is named test.py and placed in the same directory as the HTML file, write it as follows:
 
 ```html
 <pyxel-run root="." name="test.py"></pyxel-run>
@@ -108,21 +107,19 @@ If the starting point is the current directory ('.'), the `root` attribute can b
 
 This file requires hosting on a server in order to run, as it is forbidden to load another local file directly from a local HTML file.
 
-If you can use Python, you can start the simple server by executing the following command in the directory where the file is placed.
+If you can use Python, you can start the simple server by executing the following command in the directory where the file is placed:
 
 ```python
 python -m http.server
 # use python3 instead of python for mac and linux
 ```
 
-After starting the server, you can access it like `http://localhost:8000/test.html` from your browser.
+After starting the server, you can access it like `http://localhost:8000/test.html` from your web browser.
 
 Similarly, Pyxel apps (.pyxapp) can be run with the `pyxel-play` tag.
 
 ```html
-<pyxel-play
-   root="https://cdn.jsdelivr.net/gh/kitao/pyxel/python/pyxel/examples"
-   name="megaball.pyxapp"
+<pyxel-play root="https://cdn.jsdelivr.net/gh/kitao/pyxel/python/pyxel/examples" name="megaball.pyxapp"
 ></pyxel-play>
 ```
 
