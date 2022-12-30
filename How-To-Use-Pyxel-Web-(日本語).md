@@ -1,20 +1,20 @@
 # Pyxel Webの使用方法
 
-Pyxel Webは、事前のインストール作業が必要なく、対応ブラウザ上であれば、PCだけでなくスマートフォンやタブレットでも動作するWeb版のPyxelです。
+Pyxel Webは、事前のインストール作業が必要なく、対応ブラウザ上であればスマートフォンやタブレットでも動作する、Web版のPyxelです。
 
-Pyxel Webの利用方法には次の３種類があります。
+Pyxel Webの利用方法には、次の3種類があります。
 
-- Pyxel Web LauncherにGitHubリポジトリを指定する<br>
+- **Pyxel Web LauncherにGitHubリポジトリを指定する**<br>
 Pyxel Web LauncherページのURLにGitHubのリポジトリを指定すると、Webブラウザ上でアプリを動かすことができます。<BR>
 アプリをGitHubで公開している場合は最も簡単な実行方法です。
 
-- PyxelアプリをHTMLファイルに変換する<br>
+- **PyxelアプリをHTMLファイルに変換する**<br>
 アプリがPyxelアプリケーション形式 (.pyxapp) になっている場合は、Pyxelの`app2html`コマンドでHTMLファイルに変換できます。<BR>
 作成したHTMLファイルはサーバーを必要とせず、単体で動作させることができます。
 
-- PyxelカスタムタグでHTMLファイルを記述する<br>
+- **PyxelカスタムタグでHTMLファイルを記述する**<br>
 Pyxel向けのカスタムタグを使用して、アプリを実行するHTMLファイルを記述します。<BR>
-作成したHTMLファイルはサーバーでホスティングする必要がありますが、既存のHTMLページへのアプリの組み込み等、細かいカスタマイズが可能です。
+作成したHTMLファイルはサーバーでホスティングする必要がありますが、既存のHTMLページへの組み込み等、細かいカスタマイズが可能です。
 
 それぞれの利用方法について説明します。
 
@@ -24,37 +24,37 @@ PythonコードのファイルやPyxelアプリ (.pyxapp) がGitHub上で公開�
 
 Pyxel Web LauncherのURLの書式は以下の通りです。
 
-```html
+```
 https://kitao.github.io/pyxel/wasm/launcher/?<コマンド>=<githubのユーザー名>.<リポジトリ名>.<アプリのディレクトリ>.<拡張子を取ったファイル名>
 ```
 
 コマンドには、Pythonスクリプトを実行する`run`、Pyxelアプリを実行する`play`、Pyxelエディターを起動する`edit`が指定できます。
 
-例えば、ユーザー名がtaro、リポジトリ名がmy_repo、アプリのディレクトリがsrc/scenes、Pythonスクリプトファイルがアプリ名がtitle.pyの場合は、URLは次のようになります。
+例えば、ユーザー名がtaro、リポジトリ名がmy_repo、アプリのディレクトリがsrc/scenes、Pythonスクリプトファイルがtitle.pyの場合は、URLは次のようになります。
 
-```html
+```
 https://kitao.github.io/pyxel/wasm/launcher/?run=taro.my_repo.src.scenes.title
 ```
 
 同様に、dist/gamesにあるshooter.pyxappを実行する場合のURLは次のようになります。
 
-```html
+```
 https://kitao.github.io/pyxel/wasm/launcher/?play=taro.my_repo.dist.games.shooter
 ```
 
-また、`run`コマンドと`play`コマンドには、バーチャルゲームパッドを有効にする`gamepad`属性と、追加パッケージのインストールを指定する`packages`属性を指定することができます。
+また、`run`コマンドと`play`コマンドには、バーチャルゲームパッドを有効にする`gamepad`属性と、追加パッケージを指定する`packages`属性を指定することができます。
 
-たとえば、バーチャルゲームパッドを有効にして、追加パッケージとしてNumPyとPandasをインストールする場合は、URLは次のようになります。
+たとえば、バーチャルゲームパッドを有効にして、追加パッケージとしてNumPyとPandasを使用する場合は、URLは次のようになります。
 
-```html
+```
 https://kitao.github.io/pyxel/wasm/launcher/?run=taro.my_repo.src.scenes.title&gamepad=enabled&packages=numpy,pandas
 ```
 
-追加可能なパッケージは、[Pyodide対応済みパッケージ](https://pyodide.org/en/stable/usage/packages-in-pyodide.html)のみになります。
+追加可能なパッケージは、[Pyodide対応済みパッケージ](https://pyodide.org/en/stable/usage/packages-in-pyodide.html)のみになるので注意してください。
 
-`edit`コマンドでは、`editor`属性で起動ページを指定することができます。
+`edit`コマンドでは、`editor`属性でPyxelエディターの起動画面を指定することができます。
 
-たとえば、`assets`ディレクトリにある`shooter.pyxres`ファイルをTilemapエディタ画面を起点に編集したい場合のURLは次のようになります。
+たとえば、`assets`ディレクトリにある`shooter.pyxres`ファイルを、Tilemapエディタ画面を起動画面にして編集する場合のURLは次のようになります。
 
 ```html
 https://kitao.github.io/pyxel/wasm/launcher/?run=taro.my_repo.assets.shooter&editor=tilemap
@@ -62,9 +62,15 @@ https://kitao.github.io/pyxel/wasm/launcher/?run=taro.my_repo.assets.shooter&edi
 
 ## PyxelアプリをHTMLファイルに変換する
 
-## Pyxelカスタム要素を使ってHTMLファイルを記述する
+Pyxelアプリケーションファイル (.pyxapp) は以下のコマンドで単体動作するHTMLファイルに変換することができます。
 
-一方、Web版Pyxelでは、HTMLファイルに次の１行を追加するだけで準備完了です。
+```sh
+pyxel app2html your_app.pyxapp
+```
+
+作成されたHTMLファイルはバーチャルゲームパッドがデフォルトで有効になっていますが、HTMLファイル内のカスタムタグを編集することで無効にすることも可能です。
+
+## PyxelカスタムタグでHTMLファイルを記述する
 
 ```html
 <script src="https://cdn.jsdelivr.net/gh/kitao/pyxel/wasm/pyxel.js"></script>
@@ -132,16 +138,6 @@ python -m http.server
 
 と入力すれば現在ディレクトリを起点にサーバーが起動しますので、ブラウザから`http://localhost:8000/pyxel.html`のようにアクセスできます。
 
-また、次のように起点となるディレクトリにURLを指定することもできます。
-
-<p class="codepen" data-height="300" data-default-tab="html,result" data-slug-hash="LYmOLMg" data-user="kitao" style="height: 300px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; border: 2px solid; margin: 1em 0; padding: 1em;">
-  <span>See the Pen <a href="https://codepen.io/kitao/pen/LYmOLMg">
-  pyxel-triangle</a> by Takashi Kitao (<a href="https://codepen.io/kitao">@kitao</a>)
-  on <a href="https://codepen.io">CodePen</a>.</span>
-</p>
-<script async src="https://cpwebassets.codepen.io/assets/embed/ei.js"></script>
-
-こちらの場合は読み込み先のファイルがローカルではないので、サーバーを立てなくてもブラウザで直接閲覧可能です。
 
 # Pyxelアプリを実行する
 
