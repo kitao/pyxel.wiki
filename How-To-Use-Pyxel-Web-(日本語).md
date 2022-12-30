@@ -1,6 +1,6 @@
 # Pyxel Web の使用方法
 
-Pyxel Web は、Python や Pyxel のインストールが不必要で、対応ブラウザ上であればスマートフォンやタブレットでも動作する、Web 版の Pyxel です。
+Pyxel Web は、Python や Pyxel のインストールを必要とせず、PC だけではなく、対応する Web ブラウザーを持つスマートフォンやタブレット端末でも動作する、Web 版の Pyxel です。
 
 Pyxel Web の利用方法には、次の 3 種類があります。
 
