@@ -52,7 +52,7 @@ https://kitao.github.io/pyxel/wasm/launcher/?run=taro.my_repo.src.scenes.title&g
 
 `edit`コマンドでは、`editor`属性で Pyxel エディターの起動画面を指定することができます。
 
-たとえば、`assets`ディレクトリにある`shooter.pyxres`ファイルを、Tilemap エディタ画面を起動画面にして編集する場合の URL は次のようになります。
+たとえば、assets ディレクトリにある shooter.pyxres ファイルを、Tilemap エディタ画面を起動画面にして編集する場合の URL は次のようになります。
 
 ```html
 https://kitao.github.io/pyxel/wasm/launcher/?run=taro.my_repo.assets.shooter&editor=tilemap
@@ -132,7 +132,7 @@ Pyxel Web Launcher と同様に、`pyxel-run`タグと`pyxel-play`タグには�
 
 追加可能なパッケージは[Pyodide 対応済みパッケージ](https://pyodide.org/en/stable/usage/packages-in-pyodide.html)のみになります。
 
-`pyxel-edit`タグで、Pyxel エディターを起動することもできます。Pyxel Web Laucnher 同様に、`editor`タグで次のように起動画面を指定することも可能です。
+`pyxel-edit`タグで、Pyxel エディターを起動することもできます。Pyxel Web Laucnher 同様に、`editor`属性で次のように起動画面を指定することも可能です。
 
 ```html
 <pyxel-edit root="assets" name="sample.pyxres" editor="image"></pyxel-edit>
