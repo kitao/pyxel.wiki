@@ -52,7 +52,7 @@ Packages that can be added are only [packages built in Pyodide](https://pyodide.
 
 The `edit` command allows you to specify the startup screen of Pyxel Editor with the `editor` attribute.
 
-For example, the URL for editing the `shooter.pyxres` file in the `assets` directory with the Tilemap editor as the startup screen is as follows:
+For example, the URL for editing the shooter.pyxres file in the assets directory with the tilemap editor as the startup screen is as follows:
 
 ```html
 https://kitao.github.io/pyxel/wasm/launcher/?run=taro.my_repo.assets.shooter&editor=tilemap
@@ -132,7 +132,7 @@ For example, to enable the virtual gamepad and use NumPy and Pandas as additiona
 
 Packages that can be added are only [packages built in Pyodide](https://pyodide.org/en/stable/usage/packages-in-pyodide.html).
 
-You can also launch Pyxel Editor with the `pyxel-edit` tag. Similarly to Pyxel Web Laucnher, it is also possible to specify the launch screen in the `editor` tag as follows:
+You can also launch Pyxel Editor with the `pyxel-edit` tag. Similarly to Pyxel Web Laucnher, it is also possible to specify the launch screen in the `editor` attribute as follows:
 
 ```html
 <pyxel-edit root="assets" name="sample.pyxres" editor="image"></pyxel-edit>
