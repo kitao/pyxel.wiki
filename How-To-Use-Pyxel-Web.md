@@ -132,7 +132,7 @@ For example, to enable the virtual gamepad and use NumPy and Pandas as additiona
 
 Packages that can be added are only [packages built in Pyodide](https://pyodide.org/en/stable/usage/packages-in-pyodide.html).
 
-You can also launch Pyxel Editor with the `pyxel-edit` tag. Similarly to Pyxel Web Laucnher, it is also possible to specify the launch screen in the `editor` attribute as follows:
+You can also launch Pyxel Editor with the `pyxel-edit` tag. Similarly to Pyxel Web Laucnher, it is also possible to specify the launch screen with the `editor` attribute as follows:
 
 ```html
 <pyxel-edit root="assets" name="sample.pyxres" editor="image"></pyxel-edit>
