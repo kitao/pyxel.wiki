@@ -11,6 +11,7 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 
 | Description | Screen Image |
 | --- | --- |
+| [Pie, Robot](https://github.com/jonnyroutley/robot-game) by [Jonathan Routley](https://github.com/jonnyroutley)<br>A pizza-ingredient stacking game | <img src="https://user-images.githubusercontent.com/24865444/206712068-acb21111-e4ef-49a7-96f7-a433b8d3aac1.gif" width="320"> |
 | [Moscow Nights](https://aliskda.itch.io/moscownights) by [s1tf](https://github.com/s1tf)<br>Tower defense game | <img src="https://user-images.githubusercontent.com/119539022/209537781-edde4a2a-f886-4f2d-95eb-961be7b502b7.gif" width="320"> |
 | [SEKISAI](https://store.steampowered.com/app/2154790/SEKISAI_puzzle_action/) by [sewohayami](https://twitter.com/hayami_sewo)<br>Side-scrolling puzzle action game | <img src="https://user-images.githubusercontent.com/118401267/209445506-74c4d6af-c624-4f72-99f8-25fcb048bdb2.gif" width="320"> |
 | [Tetris Pyxel](https://github.com/mehrdad-mixtape/Tetris_Pyxel/) by [mehrdad-mixtape](https://github.com/mehrdad-mixtape)<br>Classic Tetris based on Tetris DX on Gameboy-Color | <img src="https://user-images.githubusercontent.com/71973800/204769607-769f4e74-a141-42b5-8fb2-55b3a2d87093.gif" width="320"> |
@@ -27,6 +28,5 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 | [Mini-Solitaire](https://github.com/SteelWool32/mini-solitaire) by [SteelWool32](https://github.com/SteelWool32)<br>"Demake" of the card game Klondlike Solitaire | <img src="https://user-images.githubusercontent.com/104710774/166135658-1d9e867e-cd65-47dc-8f60-152d7fe59830.gif" width="320"> |
 | [Screen Melt](https://github.com/ameuret/screenMeltDoom) by [ameuret](https://github.com/ameuret)<br>Screen melting effect | <img src="https://user-images.githubusercontent.com/678802/166133399-52e4b3ab-23a4-4188-ad87-5dcf8964a55f.gif" width="320"> |
 | [Tetris](https://github.com/3w36zj6/Tetris) by [3w36zj6](https://github.com/3w36zj6)<br>Tetris | <img src="https://user-images.githubusercontent.com/678802/166133323-25a38ef0-0bcc-4eb8-a755-b764cab81410.gif" width="320"> |
-| [pyxelDigitRecognition](https://github.com/dannyso16/pyxelDigitRecognition) by [dannyso16](https://github.com/dannyso16)<br>Handwriting digit recognition | <img src="https://user-images.githubusercontent.com/678802/166131525-89f5620f-9c4a-458c-b091-b7312ecd7829.gif" width="320"> |
 
 41-&emsp;[21-40](Pyxel-User-Examples-(21-to-40))&emsp;[1-20](Pyxel-User-Examples-(1-to-20))
