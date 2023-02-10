@@ -11,6 +11,7 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 
 | Description | Screen Image |
 | --- | --- |
+| [Floppy Dog](https://github.com/badrain-games/fancon/) by [Ricky](https://github.com/Z0mbt) and [Joseph](https://github.com/JosephFerano)<br>Flappy Bird clone | <img src="https://github.com/badrain-games/fancon/blob/master/release/FloppyDog_WebDemo.gif?raw=true" width="320"> |
 | [Pie, Robot](https://github.com/jonnyroutley/robot-game) by [Jonathan Routley](https://github.com/jonnyroutley)<br>A pizza-ingredient stacking game | <img src="https://user-images.githubusercontent.com/24865444/206712068-acb21111-e4ef-49a7-96f7-a433b8d3aac1.gif" width="320"> |
 | [Moscow Nights](https://aliskda.itch.io/moscownights) by [s1tf](https://github.com/s1tf)<br>Tower defense game | <img src="https://user-images.githubusercontent.com/119539022/209537781-edde4a2a-f886-4f2d-95eb-961be7b502b7.gif" width="320"> |
 | [SEKISAI](https://store.steampowered.com/app/2154790/SEKISAI_puzzle_action/) by [sewohayami](https://twitter.com/hayami_sewo)<br>Side-scrolling puzzle action game | <img src="https://user-images.githubusercontent.com/118401267/209445506-74c4d6af-c624-4f72-99f8-25fcb048bdb2.gif" width="320"> |
