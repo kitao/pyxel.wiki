@@ -11,6 +11,7 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 
 | Description | Screen Image |
 | --- | --- |
+| [Emergency Button](https://emergency-button.com/) by [Tokoroteen](https://twitter.com/Tokoroteen__)<br>a clone of the emergency stop button at a train station | <img src="https://user-images.githubusercontent.com/678802/218293093-2b5a4f9b-84d6-4229-ae35-3b667f30a924.gif" width="320"> |
 | [SUSHI SHOOTER](https://kitao.github.io/pyxel/wasm/launcher/?play=sejiseji.pyxel-sushi.sushishooter&gamepad=enabled&packages=numpy) by [sejiseji](https://twitter.com/sejiijes)<br>Sushi shooting game | <img src="https://user-images.githubusercontent.com/47272134/217995440-a64aea8e-6426-47e5-b83a-4f2786751e38.gif" width="320"> |
 | [Floppy Dog](https://github.com/badrain-games/fancon/) by [Ricky](https://github.com/Z0mbt) and [Joseph](https://github.com/JosephFerano)<br>Flappy Bird clone | <img src="https://user-images.githubusercontent.com/678802/217980501-0c14240b-990a-4483-b7ce-29d877e26bcb.gif" width="320"> |
 | [Pie, Robot](https://github.com/jonnyroutley/robot-game) by [Jonathan Routley](https://github.com/jonnyroutley)<br>A pizza-ingredient stacking game | <img src="https://user-images.githubusercontent.com/24865444/206712068-acb21111-e4ef-49a7-96f7-a433b8d3aac1.gif" width="320"> |
