@@ -58,6 +58,8 @@ https://kitao.github.io/pyxel/wasm/launcher/?run=taro.my_repo.src.scenes.title&g
 https://kitao.github.io/pyxel/wasm/launcher/?run=taro.my_repo.assets.shooter&editor=tilemap
 ```
 
+アプリの起動 URL は[Pyxel Web Launcher ページ](https://kitao.github.io/pyxel/wasm/launcher/)に必要な情報を入力することで自動作成することもできます。
+
 ## Pyxel アプリを HTML ファイルに変換する
 
 Pyxel アプリケーションファイル (.pyxapp) は以下のコマンドで単体で動作する HTML ファイルに変換することができます。
