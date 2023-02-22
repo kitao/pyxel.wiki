@@ -58,6 +58,8 @@ For example, the URL for editing the shooter.pyxres file in the assets directory
 https://kitao.github.io/pyxel/wasm/launcher/?run=taro.my_repo.assets.shooter&editor=tilemap
 ```
 
+The app launch URL can also be created automatically by entering the required information on the [Pyxel Web Launcher page](https://kitao.github.io/pyxel/wasm/launcher/).
+
 ## Convert a Pyxel app to an HTML file
 
 A Pyxel application file (.pyxapp) can be converted into a stand-alone HTML file with the following command:
