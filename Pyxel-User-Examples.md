@@ -11,6 +11,7 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 
 | Description | Screen Image |
 | --- | --- |
+| [Hopping Hiyoko](https://github.com/rococomico/Pyxel_games) by [rococomico](https://twitter.com/rococomico)<br>A game that takes chicks to higher places | <img src="https://user-images.githubusercontent.com/109841232/229280112-b829378c-dd02-460a-9f57-7dadc06a1fbd.gif" width="320"> |
 | [Baba Is You](https://github.com/Fraser-Greenlee/baba-is-you) by [Fraser Greenlee](https://twitter.com/FraserGreenlee)<br>Baba Is You demake | <img src="https://raw.githubusercontent.com/kitao/pyxel-vault/main/apps/baba_is_you.gif" width="320"> |
 | [Dragon Quest 1 for Pyxel](https://pyxel-dq1.web.app/?gamepad=enabled) by [frenchbread](https://twitter.com/frenchbread1222)<br>A port of the NES software of the same name | <img src="https://user-images.githubusercontent.com/678802/223601078-53600804-76e9-4ef1-8693-fb001dcb96b0.gif" width="320"> |
 
