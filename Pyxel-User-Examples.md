@@ -11,6 +11,7 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 
 | Description | Screen Image |
 | --- | --- |
+| [Target_shooting](https://koidemizu.github.io/post/action-shooting/) by [koidemizu](https://github.com/koidemizu)<br>Simple action shooting game | <img src="https://user-images.githubusercontent.com/64349872/235561037-42b49c4f-2d21-438c-ab32-8274ee6e2ed2.gif" width="320"> |
 | [Unnamed RPG](https://github.com/helpcomputer) by [Adam](https://twitter.com/helpcomputer0)<br>Simple RPG with 1v1 combat and party shuffling | <img src="https://user-images.githubusercontent.com/1068868/230606977-6e8bd774-a7fb-4f12-92aa-4f916eb9985c.gif" width="320"> |
 | [Hopping Hiyoko](https://github.com/rococomico/Pyxel_games) by [rococomico](https://twitter.com/rococomico)<br>A game that takes chicks to higher places | <img src="https://user-images.githubusercontent.com/109841232/229280112-b829378c-dd02-460a-9f57-7dadc06a1fbd.gif" width="320"> |
 | [Baba Is You](https://github.com/Fraser-Greenlee/baba-is-you) by [Fraser Greenlee](https://twitter.com/FraserGreenlee)<br>Baba Is You demake | <img src="https://raw.githubusercontent.com/kitao/pyxel-vault/main/apps/baba_is_you.gif" width="320"> |
