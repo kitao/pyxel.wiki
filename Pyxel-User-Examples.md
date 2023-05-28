@@ -11,6 +11,7 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 
 | Description | Screen Image |
 | --- | --- |
+| [kektris](https://github.com/KonstantinKlepikov/kektris) by [KonstantinKlepikov](https://github.com/KonstantinKlepikov)<br>4-quarter tetris | <img src="https://user-images.githubusercontent.com/678802/241496169-0f029ef4-cb2c-4eb9-a827-7a21c2c2970f.gif" width="320"> |
 | [Target_shooting](https://koidemizu.github.io/post/action-shooting/) by [koidemizu](https://github.com/koidemizu)<br>Simple action shooting game | <img src="https://user-images.githubusercontent.com/64349872/235561037-42b49c4f-2d21-438c-ab32-8274ee6e2ed2.gif" width="320"> |
 | [Unnamed RPG](https://github.com/helpcomputer) by [Adam](https://twitter.com/helpcomputer0)<br>Simple RPG with 1v1 combat and party shuffling | <img src="https://user-images.githubusercontent.com/1068868/230606977-6e8bd774-a7fb-4f12-92aa-4f916eb9985c.gif" width="320"> |
 | [Hopping Hiyoko](https://github.com/rococomico/Pyxel_games) by [rococomico](https://twitter.com/rococomico)<br>A game that takes chicks to higher places | <img src="https://user-images.githubusercontent.com/109841232/229280112-b829378c-dd02-460a-9f57-7dadc06a1fbd.gif" width="320"> |
