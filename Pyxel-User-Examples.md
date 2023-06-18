@@ -11,6 +11,10 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 
 | Description | Screen Image |
 | --- | --- |
+| [Mini Mario](https://aged99oow.github.io/mario/) by [aged99oow](https://twitter.com/aged99)<br>Reduced version of NES Super Mario Bros | <img src="https://user-images.githubusercontent.com/132247014/246555437-cd6f872b-8217-414b-885d-2d3aecf013ac.gif" width="320"> |
+| [Mini Mahjong](https://aged99oow.github.io/mahjong/) by [aged99oow](https://twitter.com/aged99)<br>Mahjong with reduced tiles | <img src="https://user-images.githubusercontent.com/132247014/246555268-74dde179-3d59-41ec-8edc-e17c40b3c1ca.gif" width="320"> |
+| [Mini Shogi](https://aged99oow.github.io/shogi/) by [aged99oow](https://twitter.com/aged99)<br>Shogi with reduced pieces on 5×5 board | <img src="https://user-images.githubusercontent.com/132247014/246554991-274d1f25-21cb-4ee3-a21e-6a7144881967.gif" width="320"> |
+| [Tiny Tale](https://retro-bgm-generator.web.app/) by [Fbrzd](https://twitter.com/dungeon__world)<br>Minimalist RPG with online ranking | <img src="https://user-images.githubusercontent.com/50089089/245637052-5e255cd5-271a-4020-97fb-a597502be8fb.gif" width="320"> |
 | [8bit BGM generator](https://retro-bgm-generator.web.app/) by [frenchbread](https://twitter.com/frenchbread1222)<br>Tool to automatically generate 3-channel Pyxel sounds | <img src="https://user-images.githubusercontent.com/53714664/239653592-5880ab74-4c19-4206-9c93-0e0e5749f0d1.gif" width="320"> |
 | [kektris](https://github.com/KonstantinKlepikov/kektris) by [KonstantinKlepikov](https://github.com/KonstantinKlepikov)<br>4-quarter tetris | <img src="https://user-images.githubusercontent.com/678802/241496169-0f029ef4-cb2c-4eb9-a827-7a21c2c2970f.gif" width="320"> |
 | [Target_shooting](https://koidemizu.github.io/post/action-shooting/) by [koidemizu](https://github.com/koidemizu)<br>Simple action shooting game | <img src="https://user-images.githubusercontent.com/64349872/235561037-42b49c4f-2d21-438c-ab32-8274ee6e2ed2.gif" width="320"> |
