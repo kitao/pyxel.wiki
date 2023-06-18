@@ -5,7 +5,7 @@
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/H2H27VDKD)
 
-Pyxel is gathering user examples. If you have your own work with Pyxel. Please post it [here](https://github.com/kitao/pyxel/issues/430).
+Pyxel is gathering user examples. If you have your own work with Pyxel. Please post it [here](https://github.com/kitao/pyxel/issues/478).
 
 [61-](Pyxel-User-Examples)&emsp;41-60&emsp;[21-40](Pyxel-User-Examples-(21-to-40))&emsp;[1-20](Pyxel-User-Examples-(1-to-20))
 
