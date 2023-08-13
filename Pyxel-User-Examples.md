@@ -11,6 +11,7 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 
 | Description | Screen Image |
 | --- | --- |
+| [PyGmc4](https://github.com/jay-kumogata/PyGmc4) by [Jay Kumogata](https://twitter.com/jay_kumogata)<br>Gakken GMC-4 emulator in Python | <img src="https://user-images.githubusercontent.com/22855286/258740495-0e585001-dd97-42c0-8e00-cad4c28ed0cc.gif" width="320"> |
 | [mini-space](https://github.com/bhunao/minispace_pyxel) by [bhunao](https://github.com/bhunao)<br>Mini shooter with many projectiles | <img src="https://raw.githubusercontent.com/bhunao/minispace_pyxel/main/imgs/01.gif" width="320"> |
 | [Mini Mario](https://aged99oow.github.io/mario/) by [aged99oow](https://twitter.com/aged99)<br>Reduced version of NES Super Mario Bros | <img src="https://user-images.githubusercontent.com/132247014/246555437-cd6f872b-8217-414b-885d-2d3aecf013ac.gif" width="320"> |
 | [Mini Mahjong](https://aged99oow.github.io/mahjong/) by [aged99oow](https://twitter.com/aged99)<br>Mahjong with reduced tiles | <img src="https://user-images.githubusercontent.com/132247014/246555268-74dde179-3d59-41ec-8edc-e17c40b3c1ca.gif" width="320"> |
