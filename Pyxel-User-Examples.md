@@ -11,6 +11,7 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 
 | Description | Screen Image |
 | --- | --- |
+| [Pyxel Road Demo](https://github.com/ChazyChazZz/PyxelRoadDemo) by [Ilya](https://github.com/ChazyChazZz)<br>Outrun-like road with scalable sprites and parallax background | <img src="https://user-images.githubusercontent.com/21025379/260306676-63efcb0a-c99f-4dd2-b961-8688d85c678f.gif" width="320"> |
 | [Chip8Mini](https://github.com/jay-kumogata/Chip8Mini) by [Jay Kumogata](https://twitter.com/jay_kumogata)<br>CHIP-8 emulator that runs inside the game cabinet | <img src="https://user-images.githubusercontent.com/22855286/260263995-d28c9e13-f44e-4fd9-b55c-cbd5d5e0367a.gif" width="320"> |
 | [Panelund](https://aged99oow.github.io/panel/) by [aged99oow](https://twitter.com/aged99)<br>Surround and charge the enemy boss | <img src="https://user-images.githubusercontent.com/132247014/259145149-cb62d18c-81db-44a5-bf6b-0330b7edba08.gif" width="320"> |
 | [Othellomino](https://aged99oow.github.io/panel/) by [aged99oow](https://twitter.com/aged99)<br>Othello with polyominoes | <img src="https://user-images.githubusercontent.com/132247014/259144587-c11594ef-6f89-4089-ab06-12727a2dba89.gif" width="320"> |
