@@ -11,6 +11,7 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 
 | Description | Screen Image |
 | --- | --- |
+| [Chip8Mini](https://github.com/jay-kumogata/Chip8Mini) by [Jay Kumogata](https://twitter.com/jay_kumogata)<br>CHIP-8 emulator that runs inside the game cabinet | <img src="https://user-images.githubusercontent.com/22855286/260263995-d28c9e13-f44e-4fd9-b55c-cbd5d5e0367a.gif" width="320"> |
 | [Panelund](https://aged99oow.github.io/panel/) by [aged99oow](https://twitter.com/aged99)<br>Surround and charge the enemy boss | <img src="https://user-images.githubusercontent.com/132247014/259145149-cb62d18c-81db-44a5-bf6b-0330b7edba08.gif" width="320"> |
 | [Othellomino](https://aged99oow.github.io/panel/) by [aged99oow](https://twitter.com/aged99)<br>Othello with polyominoes | <img src="https://user-images.githubusercontent.com/132247014/259144587-c11594ef-6f89-4089-ab06-12727a2dba89.gif" width="320"> |
 | [PyGmc4](https://github.com/jay-kumogata/PyGmc4) by [Jay Kumogata](https://twitter.com/jay_kumogata)<br>Gakken GMC-4 emulator in Python | <img src="https://user-images.githubusercontent.com/22855286/258740495-0e585001-dd97-42c0-8e00-cad4c28ed0cc.gif" width="320"> |
