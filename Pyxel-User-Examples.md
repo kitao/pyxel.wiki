@@ -11,10 +11,12 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 
 | Description | Screen Image |
 | --- | --- |
+| [Mini RPG](https://aged99oow.github.io/rpg/) by [aged99oow](https://twitter.com/aged99)<br>No-save small RPG | <img src="https://user-images.githubusercontent.com/132247014/261640411-d529cb93-566d-43f3-931b-728c1ced160f.gif" width="320"> |
+| [Mini Pittan](https://aged99oow.github.io/pittan/) by [aged99oow](https://twitter.com/aged99)<br>Japanese word puzzle | <img src="https://user-images.githubusercontent.com/132247014/261638948-7fc69ec2-a7e4-41da-ab46-aa918bfb8ca0.gif" width="320"> |
 | [Pyxel Road Demo](https://github.com/ChazyChazZz/PyxelRoadDemo) by [Ilya](https://github.com/ChazyChazZz)<br>Outrun-like road with scalable sprites and parallax background | <img src="https://user-images.githubusercontent.com/21025379/260306676-63efcb0a-c99f-4dd2-b961-8688d85c678f.gif" width="320"> |
 | [Chip8Mini](https://github.com/jay-kumogata/Chip8Mini) by [Jay Kumogata](https://twitter.com/jay_kumogata)<br>CHIP-8 emulator that runs inside the game cabinet | <img src="https://user-images.githubusercontent.com/22855286/260263995-d28c9e13-f44e-4fd9-b55c-cbd5d5e0367a.gif" width="320"> |
 | [Panelund](https://aged99oow.github.io/panel/) by [aged99oow](https://twitter.com/aged99)<br>Surround and charge the enemy boss | <img src="https://user-images.githubusercontent.com/132247014/259145149-cb62d18c-81db-44a5-bf6b-0330b7edba08.gif" width="320"> |
-| [Othellomino](https://aged99oow.github.io/panel/) by [aged99oow](https://twitter.com/aged99)<br>Othello with polyominoes | <img src="https://user-images.githubusercontent.com/132247014/259144587-c11594ef-6f89-4089-ab06-12727a2dba89.gif" width="320"> |
+| [Othellomino](https://aged99oow.github.io/othello/) by [aged99oow](https://twitter.com/aged99)<br>Othello with polyominoes | <img src="https://user-images.githubusercontent.com/132247014/259144587-c11594ef-6f89-4089-ab06-12727a2dba89.gif" width="320"> |
 | [PyGmc4](https://github.com/jay-kumogata/PyGmc4) by [Jay Kumogata](https://twitter.com/jay_kumogata)<br>Gakken GMC-4 emulator in Python | <img src="https://user-images.githubusercontent.com/22855286/258740495-0e585001-dd97-42c0-8e00-cad4c28ed0cc.gif" width="320"> |
 | [mini-space](https://github.com/bhunao/minispace_pyxel) by [bhunao](https://github.com/bhunao)<br>Mini shooter with many projectiles | <img src="https://raw.githubusercontent.com/bhunao/minispace_pyxel/main/imgs/01.gif" width="320"> |
 | [Mini Mario](https://aged99oow.github.io/mario/) by [aged99oow](https://twitter.com/aged99)<br>Reduced version of NES Super Mario Bros | <img src="https://user-images.githubusercontent.com/132247014/246555437-cd6f872b-8217-414b-885d-2d3aecf013ac.gif" width="320"> |
