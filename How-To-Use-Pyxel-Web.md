@@ -77,7 +77,7 @@ You can run a Pyxel app by writing custom tags for Pyxel in your HTML file.
 Pyxel custom tags can be used by adding the following script tag to your HTML file:
 
 ```html
-<script src="https://cdn.jsdelivr.net/gh/kitao/pyxel/wasm/pyxel.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/kitao/pyxel@latest/wasm/pyxel.js"></script>
 ```
 
 If you want to run Python code directly, write the code you want to run in the `script` attribute of the `pyxel-run` tag as follows:
@@ -118,7 +118,7 @@ After starting the server, you can access it like `http://localhost:8000/test.ht
 Similarly, Pyxel apps (.pyxapp) can be run with the `pyxel-play` tag.
 
 ```html
-<pyxel-play root="https://cdn.jsdelivr.net/gh/kitao/pyxel/python/pyxel/examples" name="megaball.pyxapp"
+<pyxel-play root="https://cdn.jsdelivr.net/gh/kitao/pyxel@latest/python/pyxel/examples" name="megaball.pyxapp"
 ></pyxel-play>
 ```
 
