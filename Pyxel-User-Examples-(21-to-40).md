@@ -7,7 +7,7 @@
 
 Pyxel is gathering user examples. If you have your own work with Pyxel. Please post it [here](https://github.com/kitao/pyxel/issues/478).
 
-[61-](Pyxel-User-Examples)&emsp;[41-60](Pyxel-User-Examples-(41-to-60))&emsp;21-40&emsp;[1-20](Pyxel-User-Examples-(1-to-20))
+[81-](Pyxel-User-Examples)&emsp;[61-80](Pyxel-User-Examples-(61-to-80))&emsp;[41-60](Pyxel-User-Examples-(41-to-60))&emsp;21-40&emsp;[1-20](Pyxel-User-Examples-(1-to-20))
 
 | Description | Screen Image |
 | --- | --- |
@@ -32,4 +32,4 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 | [Bansoko](https://github.com/kfurtak1024/bansoko) by [Krzysztof Furtak](https://github.com/kfurtak1024)<br>Space-themed Soko-Ban clone | <img src="https://user-images.githubusercontent.com/678802/148881172-688dde7c-824c-4e98-8706-a2e6cbf2e145.gif" width="320"> |
 | [Keikogyugo](https://koidemizu.itch.io/keikogyugo) by [koidemizu](https://github.com/koidemizu)<br>Simulation game based on Japan's "Sengoku Jidai" | <img src="https://user-images.githubusercontent.com/64349872/148876970-24bb6dcf-94d3-4896-a5ca-79e174af62dc.gif" width="320"> |
 
-[61-](Pyxel-User-Examples)&emsp;[41-60](Pyxel-User-Examples-(41-to-60))&emsp;21-40&emsp;[1-20](Pyxel-User-Examples-(1-to-20))
+[81-](Pyxel-User-Examples)&emsp;[61-80](Pyxel-User-Examples-(61-to-80))&emsp;[41-60](Pyxel-User-Examples-(41-to-60))&emsp;21-40&emsp;[1-20](Pyxel-User-Examples-(1-to-20))
