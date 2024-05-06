@@ -11,6 +11,7 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 
 | Description | Screen Image |
 | --- | --- |
+| [Ostle](https://aged99oow.github.io/ostle/) by [aged99oow](https://twitter.com/aged99)<br>Abstract strategy game on 5x5 square grid | <img src="https://github.com/kitao/pyxel/assets/678802/5645713c-364d-4e19-a679-c26f0fbdbc9a" width="320"> |
 | [Dice Arithmetic](https://aged99oow.github.io/dice/) by [aged99oow](https://twitter.com/aged99)<br>Make the number closest to the target | <img src="https://github.com/kitao/pyxel/assets/678802/fa2b40cc-9de5-41e8-8c0a-4b24fe723ecc" width="320"> |
 | [Sangoku Historia](https://github.com/shiromofufactory/pyxel-sangokushi-guide) by [frenchbread](https://twitter.com/frenchbread1222)<br>Strategic simulation game set in the Three Kingdoms | <img src="https://github.com/kitao/pyxel/assets/678802/c5ce82eb-5e36-4ce8-b796-1012330f5692" width="320"> |
 | [Lode Runner Remake](https://dauet.github.io/ld/) by [dauet](https://x.com/rfsguhfgkohbf)<br>Lode Runner IREM + NES | <img src="https://github.com/kitao/pyxel/assets/678802/a94b68e8-6081-4456-afb9-ce38e44dc071" width="320"> |
