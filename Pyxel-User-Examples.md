@@ -11,6 +11,7 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 
 | Description | Screen Image |
 | --- | --- |
+| [MazeWalkGame](https://github.com/Hiekichi/MazeWalkGame) by Hiekichi<br>Dot eat game | <img src="https://github.com/kitao/pyxel/assets/678802/4a0012a1-c8ea-48dc-ae69-f0832c87c95a" width="320"> |
 | [obakeHunt](https://sirococoa.github.io/obakeHunt/) by [sirococoa](https://twitter.com/sirococoa1)<br>Shooting game with a finger gun | <img src="https://github.com/kitao/pyxel/assets/678802/1702bff2-b08a-46a9-a47b-5683b14f6ed9" width="320"> |
 | [Ostle](https://aged99oow.github.io/ostle/) by [aged99oow](https://twitter.com/aged99)<br>Abstract strategy game on 5x5 square grid | <img src="https://github.com/kitao/pyxel/assets/678802/5645713c-364d-4e19-a679-c26f0fbdbc9a" width="320"> |
 | [Dice Arithmetic](https://aged99oow.github.io/dice/) by [aged99oow](https://twitter.com/aged99)<br>Make the number closest to the target | <img src="https://github.com/kitao/pyxel/assets/678802/fa2b40cc-9de5-41e8-8c0a-4b24fe723ecc" width="320"> |
