@@ -11,6 +11,7 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 
 | Description | Screen Image |
 | --- | --- |
+| [Kanixian](https://github.com/Hiekichi/Kanixian) by Hiekichi<br>Shooting Game | <img src="https://github.com/kitao/pyxel/assets/678802/ee8e9774-e1a9-4a08-85ac-26127a211ae3" width="320"> |
 | [BakudanKun](https://github.com/Hiekichi/BakudanKunPy) by Hiekichi<br>Bomber Game | <img src="https://github.com/kitao/pyxel/assets/678802/297989a0-4cae-4499-8882-d2a0958d6c91" width="320"> |
 | [LF3DP](https://github.com/sichaozhang1112/LF3DP) by [GANAH](https://github.com/sichaozhang1112/PEANUX)<br>Draw a Closed-Loop Sketch of Dream | <img src="https://github.com/kitao/pyxel/assets/678802/89eb3802-0425-4aa4-9ff8-ab2f9b3bc1cd" width="320"> |
 | [MazeWalkGame](https://github.com/Hiekichi/MazeWalkGame) by Hiekichi<br>Dot eat game | <img src="https://github.com/kitao/pyxel/assets/678802/4a0012a1-c8ea-48dc-ae69-f0832c87c95a" width="320"> |
