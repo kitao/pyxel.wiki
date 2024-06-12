@@ -11,6 +11,7 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 
 | Description | Screen Image |
 | --- | --- |
+| [Stellar Blazer](https://github.com/Hiekichi/StellarBlazer) by Hiekichi<br>Shooting game | <img src="https://github.com/kitao/pyxel/assets/678802/321d6e16-e209-4036-88d9-09fb3af7cc5f" width="320"> |
 | [Vortexion](https://github.com/helpcomputer/vortexion) by [Adam](https://x.com/badcomputer0) <br>Shoot-em-up | <img src="https://github.com/kitao/pyxel/assets/678802/0fc00373-b4ee-4e3b-a31c-7d62118e1239" width="320"> |
 | [ChottoCopter](https://github.com/Hiekichi/ChottoCopter) by Hiekichi<br>Hostage rescue game | <img src="https://github.com/kitao/pyxel/assets/678802/532780c6-6230-48f9-933e-77471adfc0ce" width="320"> |
 | [CheaperDepth](https://github.com/Hiekichi/CheeperDepth) by Hiekichi<br>Depth charge game | <img src="https://github.com/kitao/pyxel/assets/678802/8cd77528-ab74-486f-af7a-9ac8146f143c" width="320"> |
