@@ -9,12 +9,9 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 
 81-&emsp;[61-80](Pyxel-User-Examples-(61-to-80))&emsp;[41-60](Pyxel-User-Examples-(41-to-60))&emsp;[21-40](Pyxel-User-Examples-(21-to-40))&emsp;[1-20](Pyxel-User-Examples-(1-to-20))
 
-![68747470733a2f2f63646e2d616b2e662e73742d686174656e612e636f6d2f696d616765732f666f746f6c6966652f482f48696573756b652f32303234303632332f32303234303632333132323131302e676966]()
-
-
-
 | Description | Screen Image |
 | --- | --- |
+| [Poker](https://github.com/Hiekichi/Poker) by Hiekichi<br>Table card game | <img src="https://github.com/kitao/pyxel/assets/678802/4d0ed46c-e7bf-4b04-9f47-995a34caa31b" width="320"> |
 | [Attacker](https://github.com/Hiekichi/Attacker) by Hiekichi<br>Retro shooting game | <img src="https://github.com/kitao/pyxel/assets/678802/5f43994b-066e-4aa8-b87f-a23883f3890b" width="320"> |
 | [Stellar Blazer](https://github.com/Hiekichi/StellarBlazer) by Hiekichi<br>Shooting game | <img src="https://github.com/kitao/pyxel/assets/678802/321d6e16-e209-4036-88d9-09fb3af7cc5f" width="320"> |
 | [Vortexion](https://github.com/helpcomputer/vortexion) by [Adam](https://x.com/badcomputer0) <br>Shoot-em-up | <img src="https://github.com/kitao/pyxel/assets/678802/0fc00373-b4ee-4e3b-a31c-7d62118e1239" width="320"> |
