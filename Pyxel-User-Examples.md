@@ -11,10 +11,11 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 
 | Description | Screen Image |
 | --- | --- |
+| [Mini Typing](https://aged99oow.github.io/typing/) by [aged99oow](https://x.com/aged99)<br>Japanese-English translation typing | <img src="https://github.com/user-attachments/assets/da7f9ff0-ce36-406d-bd63-fbe7fd870887" width="320"> |
 | [Poker](https://github.com/Hiekichi/Poker) by Hiekichi<br>Table card game | <img src="https://github.com/kitao/pyxel/assets/678802/4d0ed46c-e7bf-4b04-9f47-995a34caa31b" width="320"> |
 | [Attacker](https://github.com/Hiekichi/Attacker) by Hiekichi<br>Retro shooting game | <img src="https://github.com/kitao/pyxel/assets/678802/5f43994b-066e-4aa8-b87f-a23883f3890b" width="320"> |
 | [Stellar Blazer](https://github.com/Hiekichi/StellarBlazer) by Hiekichi<br>Shooting game | <img src="https://github.com/kitao/pyxel/assets/678802/321d6e16-e209-4036-88d9-09fb3af7cc5f" width="320"> |
-| [Vortexion](https://github.com/helpcomputer/vortexion) by [Adam](https://x.com/badcomputer0) <br>Shoot-em-up | <img src="https://github.com/kitao/pyxel/assets/678802/0fc00373-b4ee-4e3b-a31c-7d62118e1239" width="320"> |
+| [Vortexion](https://github.com/helpcomputer/vortexion) by [Adam](https://x.com/badcomputer0)<br>Shoot-em-up | <img src="https://github.com/kitao/pyxel/assets/678802/0fc00373-b4ee-4e3b-a31c-7d62118e1239" width="320"> |
 | [ChottoCopter](https://github.com/Hiekichi/ChottoCopter) by Hiekichi<br>Hostage rescue game | <img src="https://github.com/kitao/pyxel/assets/678802/532780c6-6230-48f9-933e-77471adfc0ce" width="320"> |
 | [CheaperDepth](https://github.com/Hiekichi/CheeperDepth) by Hiekichi<br>Depth charge game | <img src="https://github.com/kitao/pyxel/assets/678802/8cd77528-ab74-486f-af7a-9ac8146f143c" width="320"> |
 | [Kanixian](https://github.com/Hiekichi/Kanixian) by Hiekichi<br>Shooting game | <img src="https://github.com/kitao/pyxel/assets/678802/ee8e9774-e1a9-4a08-85ac-26127a211ae3" width="320"> |
