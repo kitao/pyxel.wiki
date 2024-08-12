@@ -11,6 +11,7 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 
 | Description | Screen Image |
 | --- | --- |
+| [Flick Tac Toe](https://aged99oow.github.io/flick/) by [aged99oow](https://x.com/aged99)<br>Flick to line up 3 in a row | <img src="https://github.com/user-attachments/assets/f890dc0b-4a6f-477f-b11d-434964acb851" width="320"> |
 | [MrColorHD](https://mrcolorhd.itch.io/carma-junino) by Carma Junino<br>A platformer game about a popular brazilian fest | <img src="https://github.com/user-attachments/assets/40e1c83b-d55a-4568-b827-50df984a5a5c" width="320"> |
 | [Mini Typing](https://aged99oow.github.io/typing/) by [aged99oow](https://x.com/aged99)<br>Japanese-English translation typing | <img src="https://github.com/user-attachments/assets/da7f9ff0-ce36-406d-bd63-fbe7fd870887" width="320"> |
 | [Poker](https://github.com/Hiekichi/Poker) by Hiekichi<br>Table card game | <img src="https://github.com/kitao/pyxel/assets/678802/4d0ed46c-e7bf-4b04-9f47-995a34caa31b" width="320"> |
