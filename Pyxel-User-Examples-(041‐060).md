@@ -7,7 +7,7 @@
 
 Pyxel is gathering user examples. If you have your own work with Pyxel. Please post it [here](https://github.com/kitao/pyxel/issues/532).
 
-[81-](Pyxel-User-Examples)&emsp;[61-80](Pyxel-User-Examples-(61-to-80))&emsp;41-60&emsp;[21-40](Pyxel-User-Examples-(21-to-40))&emsp;[1-20](Pyxel-User-Examples-(1-to-20))
+[081-](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples)&emsp;[061-080](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(061%E2%80%90080))&emsp;[041-060](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(041%E2%80%90060))&emsp;[021-040](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(021%E2%80%90040))&emsp;[001-020](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(001%E2%80%90020))
 
 | Description | Screen Image |
 | --- | --- |
@@ -32,4 +32,4 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 | [Screen Melt](https://github.com/ameuret/screenMeltDoom) by [ameuret](https://github.com/ameuret)<br>Screen melting effect | <img src="https://github.com/user-attachments/assets/38bfb5be-01fa-48fd-bcd1-24b6ada98e09" width="320"> |
 | [Tetris](https://github.com/3w36zj6/Tetris) by [3w36zj6](https://github.com/3w36zj6)<br>Tetris | <img src="https://github.com/user-attachments/assets/57098963-3684-43d4-87c6-e7d41dd71fcb" width="320"> |
 
-[81-](Pyxel-User-Examples)&emsp;[61-80](Pyxel-User-Examples-(61-to-80))&emsp;41-60&emsp;[21-40](Pyxel-User-Examples-(21-to-40))&emsp;[1-20](Pyxel-User-Examples-(1-to-20))
+[081-](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples)&emsp;[061-080](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(061%E2%80%90080))&emsp;[041-060](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(041%E2%80%90060))&emsp;[021-040](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(021%E2%80%90040))&emsp;[001-020](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(001%E2%80%90020))
