@@ -7,7 +7,7 @@
 
 Pyxel is gathering user examples. If you have your own work with Pyxel. Please post it [here](https://github.com/kitao/pyxel/issues/532).
 
-[81-](Pyxel-User-Examples)&emsp;[61-80](Pyxel-User-Examples-(61-to-80))&emsp;[41-60](Pyxel-User-Examples-(41-to-60))&emsp;[21-40](Pyxel-User-Examples-(21-to-40))&emsp;1-20
+[81-](Pyxel-User-Examples)&emsp;[061-080](Pyxel-User-Examples-(061-080))&emsp;[041-060](Pyxel-User-Examples-(041-060))&emsp;[021-040](Pyxel-User-Examples-(021-040))&emsp;001-020
 
 | Description | Screen Image |
 | --- | --- |
@@ -32,4 +32,4 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 | [Dungeon Witches](https://1oogames.itch.io/dungeon-witches) by [doc1oo (1oo_Games)](https://twitter.com/1oo_games)<br>Rogue-"Lite" Game | <img src="https://github.com/user-attachments/assets/05b63acc-345b-4184-82e5-1bd75714b157" width="320"> |
 | [30 Seconds of Daylight](https://github.com/kitao/30SecondsOfDaylight) by [Adam](https://twitter.com/helpcomputer0)<br>Roguelike game, and 1st Pyxel Jam winner | <img src="https://github.com/user-attachments/assets/281136e6-7da0-4a47-9603-a4a73607a417" > |
 
-[81-](Pyxel-User-Examples)&emsp;[61-80](Pyxel-User-Examples-(61-to-80))&emsp;[41-60](Pyxel-User-Examples-(41-to-60))&emsp;[21-40](Pyxel-User-Examples-(21-to-40))&emsp;1-20
+[81-](Pyxel-User-Examples)&emsp;[061-080](Pyxel-User-Examples-(061-080))&emsp;[041-060](Pyxel-User-Examples-(041-060))&emsp;[021-040](Pyxel-User-Examples-(021-040))&emsp;001-020
