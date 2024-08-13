@@ -7,8 +7,7 @@
 
 Pyxel is gathering user examples. If you have your own work with Pyxel. Please post it [here](https://github.com/kitao/pyxel/issues/532).
 
-81-&emsp;[61-80](Pyxel-User-Examples-(61-to-80))&emsp;[41-60](Pyxel-User-Examples-(41-to-60))&emsp;[21-40](Pyxel-User-Examples-(21-to-40))&emsp;[1-20](Pyxel-User-Examples-(1-to-20))
-
+[081-](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples)&emsp;[061-080](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(061%E2%80%90080))&emsp;[041-060](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(041%E2%80%90060))&emsp;[021-040](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(021%E2%80%90040))&emsp;[001-020](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(001%E2%80%90020))
 
 | Description | Screen Image |
 | --- | --- |
@@ -32,4 +31,4 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 | [Lode Runner Remake](https://dauet.github.io/ld/) by [dauet](https://x.com/rfsguhfgkohbf)<br>Lode Runner IREM + NES | <img src="https://github.com/kitao/pyxel/assets/678802/a94b68e8-6081-4456-afb9-ce38e44dc071" width="320"> |
 | [Scratch Lesson Port](https://edward.delaporte.us/pyxel/doodlebug/) by [EdTheDev](https://github.com/edthedev)<br>Pyxel version of MIT Scratch lessons | <img src="https://github.com/kitao/pyxel/assets/678802/3a7743a5-cbd7-4fe8-b4b1-e7c957cd170c" width="320"> |
 
-81-&emsp;[61-80](Pyxel-User-Examples-(61-to-80))&emsp;[41-60](Pyxel-User-Examples-(41-to-60))&emsp;[21-40](Pyxel-User-Examples-(21-to-40))&emsp;[1-20](Pyxel-User-Examples-(1-to-20))
+[081-](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples)&emsp;[061-080](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(061%E2%80%90080))&emsp;[041-060](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(041%E2%80%90060))&emsp;[021-040](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(021%E2%80%90040))&emsp;[001-020](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(001%E2%80%90020))
