@@ -9,9 +9,10 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 
 81-&emsp;[61-80](Pyxel-User-Examples-(61-to-80))&emsp;[41-60](Pyxel-User-Examples-(41-to-60))&emsp;[21-40](Pyxel-User-Examples-(21-to-40))&emsp;[1-20](Pyxel-User-Examples-(1-to-20))
 
+
 | Description | Screen Image |
 | --- | --- |
-| [Flick Tac Toe](https://aged99oow.github.io/flick/) by [aged99oow](https://x.com/aged99)<br>Flick to line up 3 in a row | <img src="https://github.com/user-attachments/assets/f890dc0b-4a6f-477f-b11d-434964acb851" width="320"> |
+| [Pyxel Invaders](https://github.com/sanbunno-ichi/pyxelinv) by [sanbunnoichi](sanbunnoichi1962@gmail.com)<br>Space Invader like Shooting Game | <img src="https://github.com/user-attachments/assets/c9904134-63f0-4a0b-b9db-c7850306e966" width="320"> |
 | [MrColorHD](https://mrcolorhd.itch.io/carma-junino) by Carma Junino<br>A platformer game about a popular brazilian fest | <img src="https://github.com/user-attachments/assets/40e1c83b-d55a-4568-b827-50df984a5a5c" width="320"> |
 | [Mini Typing](https://aged99oow.github.io/typing/) by [aged99oow](https://x.com/aged99)<br>Japanese-English translation typing | <img src="https://github.com/user-attachments/assets/da7f9ff0-ce36-406d-bd63-fbe7fd870887" width="320"> |
 | [Poker](https://github.com/Hiekichi/Poker) by Hiekichi<br>Table card game | <img src="https://github.com/kitao/pyxel/assets/678802/4d0ed46c-e7bf-4b04-9f47-995a34caa31b" width="320"> |
