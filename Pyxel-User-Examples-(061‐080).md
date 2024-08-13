@@ -7,7 +7,7 @@
 
 Pyxel is gathering user examples. If you have your own work with Pyxel. Please post it [here](https://github.com/kitao/pyxel/issues/532).
 
-[81-](Pyxel-User-Examples)&emsp;61-80&emsp;[41-60](Pyxel-User-Examples-(41-to-60))&emsp;[21-40](Pyxel-User-Examples-(21-to-40))&emsp;[1-20](Pyxel-User-Examples-(1-to-20))
+[081-](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples)&emsp;[061-080](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(061%E2%80%90080))&emsp;[041-060](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(041%E2%80%90060))&emsp;[021-040](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(021%E2%80%90040))&emsp;[001-020](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(001%E2%80%90020))
 
 | Description | Screen Image |
 | --- | --- |
@@ -32,4 +32,4 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 | [Baba Is You](https://github.com/Fraser-Greenlee/baba-is-you) by [Fraser Greenlee](https://twitter.com/FraserGreenlee)<br>Baba Is You demake | <img src="https://github.com/user-attachments/assets/f7116ab8-09b0-4968-8267-02b81f3d2d1a" width="320"> |
 | [Dragon Quest 1 for Pyxel](https://pyxel-dq1.web.app/?gamepad=enabled) by [frenchbread](https://twitter.com/frenchbread1222)<br>A port of the NES software of the same name | <img src="https://github.com/user-attachments/assets/1a175d78-1a41-421e-8225-68fb667c597a" width="320"> |
 
-[81-](Pyxel-User-Examples)&emsp;61-80&emsp;[41-60](Pyxel-User-Examples-(41-to-60))&emsp;[21-40](Pyxel-User-Examples-(21-to-40))&emsp;[1-20](Pyxel-User-Examples-(1-to-20))
+[081-](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples)&emsp;[061-080](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(061%E2%80%90080))&emsp;[041-060](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(041%E2%80%90060))&emsp;[021-040](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(021%E2%80%90040))&emsp;[001-020](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(001%E2%80%90020))
