@@ -7,7 +7,7 @@
 
 Pyxel is gathering user examples. If you have your own work with Pyxel. Please post it [here](https://github.com/kitao/pyxel/issues/532).
 
-[081-](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples)&emsp;[061-080](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(061%E2%80%90080))&emsp;[041-060](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(041%E2%80%90060))&emsp;[021-040](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(021%E2%80%90040))&emsp;[001-020](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(001%E2%80%90020))
+[081-](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples)&emsp;[061-080](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(061%E2%80%90080))&emsp;[041-060](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(041%E2%80%90060))&emsp;021-040&emsp;[001-020](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(001%E2%80%90020))
 
 | Description | Screen Image |
 | --- | --- |
@@ -32,4 +32,4 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 | [Bansoko](https://github.com/kfurtak1024/bansoko) by [Krzysztof Furtak](https://github.com/kfurtak1024)<br>Space-themed Soko-Ban clone | <img src="https://github.com/user-attachments/assets/0fa0a0a9-31fb-4269-a695-3d3061def18c" width="320"> |
 | [Keikogyugo](https://koidemizu.itch.io/keikogyugo) by [koidemizu](https://github.com/koidemizu)<br>Simulation game based on Japan's "Sengoku Jidai" | <img src="https://github.com/user-attachments/assets/e26fc67b-385e-44ba-a9f6-339821f14d8d" width="320"> |
 
-[081-](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples)&emsp;[061-080](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(061%E2%80%90080))&emsp;[041-060](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(041%E2%80%90060))&emsp;[021-040](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(021%E2%80%90040))&emsp;[001-020](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(001%E2%80%90020))
+[081-](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples)&emsp;[061-080](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(061%E2%80%90080))&emsp;[041-060](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(041%E2%80%90060))&emsp;021-040&emsp;[001-020](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(001%E2%80%90020))
