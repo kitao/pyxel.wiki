@@ -11,6 +11,7 @@ Pyxel is gathering user examples. If you have your own work with Pyxel. Please p
 
 | Description | Screen Image |
 | --- | --- |
+| [Hieroglyph_Editor](https://koidemizu.github.io/post/hieroglyph/) by koidemizu<br>A small editor that converts Japanese into hieroglyphs | <img src="https://github.com/user-attachments/assets/678bc5ca-70d6-4d9f-a18c-c299880e567c" width="320"> |
 | [Pyxel Invaders](https://github.com/sanbunno-ichi/pyxelinv) by [sanbunnoichi](sanbunnoichi1962@gmail.com)<br>Space Invader like Shooting Game | <img src="https://github.com/user-attachments/assets/c9904134-63f0-4a0b-b9db-c7850306e966" width="320"> |
 | [MrColorHD](https://mrcolorhd.itch.io/carma-junino) by Carma Junino<br>A platformer game about a popular brazilian fest | <img src="https://github.com/user-attachments/assets/40e1c83b-d55a-4568-b827-50df984a5a5c" width="320"> |
 | [Mini Typing](https://aged99oow.github.io/typing/) by [aged99oow](https://x.com/aged99)<br>Japanese-English translation typing | <img src="https://github.com/user-attachments/assets/da7f9ff0-ce36-406d-bd63-fbe7fd870887" width="320"> |
