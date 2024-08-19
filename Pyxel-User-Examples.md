@@ -9,9 +9,6 @@
 
 081-&emsp;[081-100](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(081%E2%80%90100))&emsp;[061-080](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(061%E2%80%90080))&emsp;[041-060](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(041%E2%80%90060))&emsp;[021-040](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(021%E2%80%90040))&emsp;[001-020](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(001%E2%80%90020))
 
-![358867552-d7a7c7b7-47a6-4e2f-9fa1-987b2426cd91]()
-
-
 | Description | Screen Image |
 | --- | --- |
 | [Pen Apple](https://www.youtube.com/watch?v=I1tEa5poHl0) by RuneBlaze<br>Roguelike deckbuilder powered by LLMs | <img src="https://github.com/user-attachments/assets/f3853a22-3288-49a0-8506-55c983fe0694" width="320"> |
