@@ -11,6 +11,7 @@
 
 | Description | Screen Image |
 | --- | --- |
+| [ACLM](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/aclm) by [Jay Kumogata](https://twitter.com/jay_kumogata)<br>Game where you pilot a plane and defeat an enemy | <img src="https://github.com/user-attachments/assets/0870d855-a590-44b8-b6b2-c558c94e1e94" width="320"> |
 | [Pinball](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/pinball) by [Jay Kumogata](https://twitter.com/jay_kumogata)<br>Pinball simulator | <img src="https://github.com/user-attachments/assets/970866ab-7000-4b82-86c1-07bcafabb945" width="320"> |
 | [Pen Apple](https://www.youtube.com/watch?v=I1tEa5poHl0) by RuneBlaze<br>Roguelike deckbuilder powered by LLMs | <img src="https://github.com/user-attachments/assets/f3853a22-3288-49a0-8506-55c983fe0694" width="320"> |
 | [Cellular Automata](https://juliangroen.github.io/cellular-automata/) by [Julian](https://github.com/juliangroen)<br>Implementation of Conway's Game of Life | <img src="https://github.com/user-attachments/assets/1c0d35c1-1600-4dd2-852c-caa4b1991f18" width="320"> |
