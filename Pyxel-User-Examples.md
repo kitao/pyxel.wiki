@@ -9,10 +9,6 @@
 
 081-&emsp;[081-100](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(081%E2%80%90100))&emsp;[061-080](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(061%E2%80%90080))&emsp;[041-060](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(041%E2%80%90060))&emsp;[021-040](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(021%E2%80%90040))&emsp;[001-020](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(001%E2%80%90020))
 
-
-
-![358877734-42f0f993-3504-424a-9289-8c76eabdf7c8]()
-
 | Description | Screen Image |
 | --- | --- |
 | [Pinball](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/pinball) by [Jay Kumogata](https://twitter.com/jay_kumogata)<br>Pinball simulator | <img src="https://github.com/user-attachments/assets/970866ab-7000-4b82-86c1-07bcafabb945" width="320"> |
