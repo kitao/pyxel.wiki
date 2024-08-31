@@ -11,6 +11,7 @@
 
 | Description | Screen Image |
 | --- | --- |
+| [Cellular Automata](https://juliangroen.github.io/cellular-automata/) by [Julian](https://github.com/juliangroen)<br>Implementation of Conway's Game of Life | <img src="https://github.com/user-attachments/assets/1c0d35c1-1600-4dd2-852c-caa4b1991f18" width="320"> |
 | [Hieroglyph_Editor](https://koidemizu.github.io/post/hieroglyph/) by koidemizu<br>A small editor that converts Japanese into hieroglyphs | <img src="https://github.com/user-attachments/assets/678bc5ca-70d6-4d9f-a18c-c299880e567c" width="320"> |
 | [Pyxel Invaders](https://github.com/sanbunno-ichi/pyxelinv) by [sanbunnoichi](sanbunnoichi1962@gmail.com)<br>Space Invader like Shooting Game | <img src="https://github.com/user-attachments/assets/c9904134-63f0-4a0b-b9db-c7850306e966" width="320"> |
 | [MrColorHD](https://mrcolorhd.itch.io/carma-junino) by Carma Junino<br>A platformer game about a popular brazilian fest | <img src="https://github.com/user-attachments/assets/40e1c83b-d55a-4568-b827-50df984a5a5c" width="320"> |
@@ -30,6 +31,5 @@
 | [Dice Arithmetic](https://aged99oow.github.io/dice/) by [aged99oow](https://twitter.com/aged99)<br>Make the number closest to the target | <img src="https://github.com/kitao/pyxel/assets/678802/fa2b40cc-9de5-41e8-8c0a-4b24fe723ecc" width="320"> |
 | [Sangoku Historia](https://github.com/shiromofufactory/pyxel-sangokushi-guide) by [frenchbread](https://twitter.com/frenchbread1222)<br>Strategic simulation game set in the Three Kingdoms | <img src="https://github.com/kitao/pyxel/assets/678802/c5ce82eb-5e36-4ce8-b796-1012330f5692" width="320"> |
 | [Lode Runner Remake](https://dauet.github.io/ld/) by [dauet](https://x.com/rfsguhfgkohbf)<br>Lode Runner IREM + NES | <img src="https://github.com/kitao/pyxel/assets/678802/a94b68e8-6081-4456-afb9-ce38e44dc071" width="320"> |
-| [Scratch Lesson Port](https://edward.delaporte.us/pyxel/doodlebug/) by [EdTheDev](https://github.com/edthedev)<br>Pyxel version of MIT Scratch lessons | <img src="https://github.com/kitao/pyxel/assets/678802/3a7743a5-cbd7-4fe8-b4b1-e7c957cd170c" width="320"> |
 
 [101-](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples)&emsp;081-100&emsp;[061-080](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(061%E2%80%90080))&emsp;[041-060](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(041%E2%80%90060))&emsp;[021-040](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(021%E2%80%90040))&emsp;[001-020](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(001%E2%80%90020))
