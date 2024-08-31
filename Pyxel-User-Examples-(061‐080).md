@@ -11,6 +11,7 @@
 
 | Description | Screen Image |
 | --- | --- |
+| [Scratch Lesson Port](https://edward.delaporte.us/pyxel/doodlebug/) by [EdTheDev](https://github.com/edthedev)<br>Pyxel version of MIT Scratch lessons | <img src="https://github.com/kitao/pyxel/assets/678802/3a7743a5-cbd7-4fe8-b4b1-e7c957cd170c" width="320"> |
 | [Shroomy Shroom](https://takaneichinose.itch.io/shroomy-shroom) by [Takane](https://twitter.com/takane_ichi)<br>Side scrolling survival game for [Remix It Jam 2023](https://itch.io/jam/remix-it-jam-2023) | <img src="https://github.com/user-attachments/assets/6c921e58-692d-4821-9256-1adc076f430f" width="320"> |
 | [Mini RPG](https://aged99oow.github.io/rpg/) by [aged99oow](https://twitter.com/aged99)<br>No-save small RPG | <img src="https://github.com/user-attachments/assets/62302ec7-4813-4a60-a61e-aee409cd4d24" width="320"> |
 | [Mini Pittan](https://aged99oow.github.io/pittan/) by [aged99oow](https://twitter.com/aged99)<br>Japanese word puzzle | <img src="https://github.com/user-attachments/assets/484b81a4-482f-4bec-90f0-1e9f0c97fdde" width="320"> |
@@ -30,6 +31,5 @@
 | [Unnamed RPG](https://github.com/helpcomputer) by [Adam](https://twitter.com/helpcomputer0)<br>Simple RPG with 1v1 combat and party shuffling | <img src="https://github.com/user-attachments/assets/c1204c94-1511-4ab4-ab0e-1611c2f8299a" width="320"> |
 | [Hopping Hiyoko](https://github.com/rococomico/Pyxel_games) by [rococomico](https://twitter.com/rococomico)<br>A game that takes chicks to higher places | <img src="https://github.com/user-attachments/assets/b0f6e2d6-4279-4cf9-bbf8-23004b680708" width="320"> |
 | [Baba Is You](https://github.com/Fraser-Greenlee/baba-is-you) by [Fraser Greenlee](https://twitter.com/FraserGreenlee)<br>Baba Is You demake | <img src="https://github.com/user-attachments/assets/f7116ab8-09b0-4968-8267-02b81f3d2d1a" width="320"> |
-| [Dragon Quest 1 for Pyxel](https://pyxel-dq1.web.app/?gamepad=enabled) by [frenchbread](https://twitter.com/frenchbread1222)<br>A port of the NES software of the same name | <img src="https://github.com/user-attachments/assets/1a175d78-1a41-421e-8225-68fb667c597a" width="320"> |
 
 [101-](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples)&emsp;[081-100](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(081%E2%80%90100))&emsp;061-080&emsp;[041-060](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(041%E2%80%90060))&emsp;[021-040](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(021%E2%80%90040))&emsp;[001-020](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(001%E2%80%90020))
