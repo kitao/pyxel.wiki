@@ -11,6 +11,7 @@
 
 | Description | Screen Image |
 | --- | --- |
+| [Dragon Quest 1 for Pyxel](https://pyxel-dq1.web.app/?gamepad=enabled) by [frenchbread](https://twitter.com/frenchbread1222)<br>A port of the NES software of the same name | <img src="https://github.com/user-attachments/assets/1a175d78-1a41-421e-8225-68fb667c597a" width="320"> |
 | [Emergency Button](https://emergency-button.com/) by [Tokoroteen](https://twitter.com/Tokoroteen__)<br>A clone of the emergency stop button at a train station | <img src="https://github.com/user-attachments/assets/986ec558-9c2a-4e78-9568-eb9df361ca97" width="320"> |
 | [SUSHI SHOOTER](https://kitao.github.io/pyxel/wasm/launcher/?play=sejiseji.pyxel-sushi.sushishooter&gamepad=enabled&packages=numpy) by [sejiseji](https://twitter.com/sejiijes)<br>Sushi shooting game | <img src="https://github.com/user-attachments/assets/1dc6b7b4-c831-48ea-815a-ee2f0f8b3555" width="320"> |
 | [Floppy Dog](https://github.com/badrain-games/fancon/) by [Ricky](https://github.com/Z0mbt) and [Joseph](https://github.com/JosephFerano)<br>Flappy Bird clone | <img src="https://github.com/user-attachments/assets/18230362-cfb3-4696-abbf-ece564ac03b7" width="320"> |
@@ -26,7 +27,6 @@
 | [pytouch](https://github.com/kra53n/pytouch) by [kra53n](https://github.com/kra53n)<br>Hyper-casual game | <img src="https://github.com/user-attachments/assets/2b4eb4e5-fd8b-4f1e-ae12-777dab7c9820" width="320"> |
 | [GrowyGardens](https://github.com/SuperZooper3/GrowyGardens) by [SuperZooper3](https://github.com/SuperZooper3)<br>High speed chaotic farming simulator | <img src="https://github.com/user-attachments/assets/8fd7d107-5349-4e65-a3b9-f6da64b0fb49" width="320"> |
 | [platformer: prototype](https://github.com/lemon24/platformer/blob/master/test.py) by [lemon24](https://github.com/lemon24)<br>2d platformer prototype with two layers | <img src="https://github.com/user-attachments/assets/e15d0224-1ab6-47ef-88aa-17f08a93a4ff" width="320"> |
-| [platformer: physics](https://github.com/lemon24/platformer/blob/master/physics.py) by [lemon24](https://github.com/lemon24)<br>Gravity and collision detection for a 2d platformer | <img src="https://github.com/user-attachments/assets/fa698480-4492-4530-9fc1-41a20f52c183" width="320"> |
 | [PyxelChip8](https://github.com/jay-kumogata/RetroGames) by [Jay Kumogata](https://twitter.com/jay_kumogata)<br>CHIP-8 emulator | <img src="https://github.com/user-attachments/assets/6c5dfa69-7af0-47ef-9723-c7e3c1a9f338" width="320"> |
 | [Mini-Solitaire](https://github.com/SteelWool32/mini-solitaire) by [SteelWool32](https://github.com/SteelWool32)<br>"Demake" of the card game Klondlike Solitaire | <img src="https://github.com/user-attachments/assets/41e274b2-e2f4-4490-bf92-3d453502a43c" width="320"> |
 | [Screen Melt](https://github.com/ameuret/screenMeltDoom) by [ameuret](https://github.com/ameuret)<br>Screen melting effect | <img src="https://github.com/user-attachments/assets/38bfb5be-01fa-48fd-bcd1-24b6ada98e09" width="320"> |
