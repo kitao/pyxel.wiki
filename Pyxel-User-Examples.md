@@ -11,6 +11,7 @@
 
 | Description | Screen Image |
 | --- | --- |
+| [mandelzoom](https://github.com/sanbunno-ichi/fracanim#mandelzoom) by [sanbunnoichi](sanbunnoichi1962@gmail.com)<br>Multicolor Mandelbrot drawing | <img src="https://github.com/user-attachments/assets/32b513c9-0e5d-46f8-87db-65b894a1749f" width="320"> |
 | [Sougwachi](https://dee-okinawa.com/game/sougachi/) by [Yoshinori Honda](https://twitter.com/dee_okinawa)<br>Distribute New Year's gifts to oncoming relatives | <img src="https://github.com/user-attachments/assets/6c2ac3d8-1aea-43ac-80b7-b469b20c8840" width="320"> |
 | [Mahjong](https://github.com/sanbunno-ichi/pyxelmj) by [sanbunnoichi](sanbunnoichi1962@gmail.com)<br>Two-person mahjong against computer | <img src="https://github.com/user-attachments/assets/b373a4a4-6180-4a6a-bbdf-9ce87df231eb" width="320"> |
 | [ACLM](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/aclm) by [Jay Kumogata](https://twitter.com/jay_kumogata)<br>Game where you pilot a plane and defeat an enemy | <img src="https://github.com/user-attachments/assets/0870d855-a590-44b8-b6b2-c558c94e1e94" width="320"> |
