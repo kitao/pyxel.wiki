@@ -11,6 +11,7 @@
 
 | Description | Screen Image |
 | --- | --- |
+| [Mini Zelda](https://aged99oow.github.io/zelda/) by [aged99oow](https://x.com/aged99)<br>Reduced version of NES Legend of Zelda | <img src="https://github.com/user-attachments/assets/56796715-96c9-423b-bd63-967d50a2af29" width="320"> |
 | [mandelzoom](https://github.com/sanbunno-ichi/fracanim#mandelzoom) by [sanbunnoichi](sanbunnoichi1962@gmail.com)<br>Multicolor Mandelbrot drawing | <img src="https://github.com/user-attachments/assets/32b513c9-0e5d-46f8-87db-65b894a1749f" width="320"> |
 | [Sougwachi](https://dee-okinawa.com/game/sougachi/) by [Yoshinori Honda](https://twitter.com/dee_okinawa)<br>Distribute New Year's gifts to oncoming relatives | <img src="https://github.com/user-attachments/assets/6c2ac3d8-1aea-43ac-80b7-b469b20c8840" width="320"> |
 | [Mahjong](https://github.com/sanbunno-ichi/pyxelmj) by [sanbunnoichi](sanbunnoichi1962@gmail.com)<br>Two-person mahjong against computer | <img src="https://github.com/user-attachments/assets/b373a4a4-6180-4a6a-bbdf-9ce87df231eb" width="320"> |
