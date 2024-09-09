@@ -11,6 +11,7 @@
 
 | Description | Screen Image |
 | --- | --- |
+| [Ticoban](https://github.com/son-link/ticoban-pyxel) by [Son Link](https://x.com/sonlink)<br>A Sokoban clone | <img src="https://github.com/user-attachments/assets/7ff35262-d86b-4927-937f-f823808bd4a4" width="320"> |
 | [Mini Zelda](https://aged99oow.github.io/zelda/) by [aged99oow](https://x.com/aged99)<br>Reduced version of NES Legend of Zelda | <img src="https://github.com/user-attachments/assets/56796715-96c9-423b-bd63-967d50a2af29" width="320"> |
 | [mandelzoom](https://github.com/sanbunno-ichi/fracanim#mandelzoom) by [sanbunnoichi](sanbunnoichi1962@gmail.com)<br>Multicolor Mandelbrot drawing | <img src="https://github.com/user-attachments/assets/32b513c9-0e5d-46f8-87db-65b894a1749f" width="320"> |
 | [Sougwachi](https://dee-okinawa.com/game/sougachi/) by [Yoshinori Honda](https://twitter.com/dee_okinawa)<br>Distribute New Year's gifts to oncoming relatives | <img src="https://github.com/user-attachments/assets/6c2ac3d8-1aea-43ac-80b7-b469b20c8840" width="320"> |
