@@ -11,6 +11,7 @@
 
 | Description | Screen Image |
 | --- | --- |
+| [Pyxel Block](https://github.com/sanbunno-ichi/pyxelblk) by [sanbunnoichi](mailto:sanbunnoichi1962@gmail.com)<br>Breaking blocks game | <img src="https://github.com/user-attachments/assets/1bded5f2-8983-4d95-8abb-4b37e70b35c9" width="320"> |
 | [Try Your Flash Memory](https://github.com/IgarashisanT/TryYourFlashMemory) by [IgarashisanT](https://x.com/IgarashisanT)<br>Test your short-term memory and visual acuity | <img src="https://github.com/user-attachments/assets/c6691719-9707-4ae5-8d4d-fbb81c97ebf7" width="320"> |
 | [Ticoban](https://github.com/son-link/ticoban-pyxel) by [Son Link](https://x.com/sonlink)<br>A Sokoban clone | <img src="https://github.com/user-attachments/assets/7ff35262-d86b-4927-937f-f823808bd4a4" width="320"> |
 | [Mini Zelda](https://aged99oow.github.io/zelda/) by [aged99oow](https://x.com/aged99)<br>Reduced version of NES Legend of Zelda | <img src="https://github.com/user-attachments/assets/56796715-96c9-423b-bd63-967d50a2af29" width="320"> |
