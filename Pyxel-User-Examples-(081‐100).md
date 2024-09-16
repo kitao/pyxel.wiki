@@ -13,7 +13,7 @@
 | --- | --- |
 | [Cellular Automata](https://juliangroen.github.io/cellular-automata/) by [Julian](https://github.com/juliangroen)<br>Implementation of Conway's Game of Life | <img src="https://github.com/user-attachments/assets/1c0d35c1-1600-4dd2-852c-caa4b1991f18" width="320"> |
 | [Hieroglyph_Editor](https://koidemizu.github.io/post/hieroglyph/) by koidemizu<br>A small editor that converts Japanese into hieroglyphs | <img src="https://github.com/user-attachments/assets/678bc5ca-70d6-4d9f-a18c-c299880e567c" width="320"> |
-| [Pyxel Invaders](https://github.com/sanbunno-ichi/pyxelinv) by [sanbunnoichi](sanbunnoichi1962@gmail.com)<br>Space Invader like Shooting Game | <img src="https://github.com/user-attachments/assets/c9904134-63f0-4a0b-b9db-c7850306e966" width="320"> |
+| [Pyxel Invaders](https://github.com/sanbunno-ichi/pyxelinv) by [sanbunnoichi](mailto:sanbunnoichi1962@gmail.com)<br>Space Invader like Shooting Game | <img src="https://github.com/user-attachments/assets/c9904134-63f0-4a0b-b9db-c7850306e966" width="320"> |
 | [MrColorHD](https://mrcolorhd.itch.io/carma-junino) by Carma Junino<br>A platformer game about a popular brazilian fest | <img src="https://github.com/user-attachments/assets/40e1c83b-d55a-4568-b827-50df984a5a5c" width="320"> |
 | [Mini Typing](https://aged99oow.github.io/typing/) by [aged99oow](https://x.com/aged99)<br>Japanese-English translation typing | <img src="https://github.com/user-attachments/assets/da7f9ff0-ce36-406d-bd63-fbe7fd870887" width="320"> |
 | [Poker](https://github.com/Hiekichi/Poker) by Hiekichi<br>Table card game | <img src="https://github.com/kitao/pyxel/assets/678802/4d0ed46c-e7bf-4b04-9f47-995a34caa31b" width="320"> |
