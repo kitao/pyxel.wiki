@@ -11,6 +11,7 @@
 
 | Description | Screen Image |
 | --- | --- |
+| [Seafish](https://s3bw.github.io/seafish) by [s3bw](https://github.com/s3bw)<br>A chess AI that you can play chess against | <img src="https://github.com/user-attachments/assets/dd943951-57b0-49e9-a122-c1a1e93c9943" width="320"> |
 | [Bubbles](https://github.com/helpcomputer/bubbles) by [Adam](https://x.com/badcomputer0)<br>Arcade action game | <img src="https://github.com/user-attachments/assets/5b72ad19-c34e-433b-82ab-4a71777eadfb" width="320"> |
 | [Sarananda](https://github.com/kadoyan/sarananda) by [KADOYAN](http://x.com/kadoyan)<br>Escape from the inside of the unidentified star | <img src="https://github.com/user-attachments/assets/de0c0fa7-b4a9-4eec-8c3f-d758e4cdad10" width="320"> |
 | [Pyxel Block](https://github.com/sanbunno-ichi/pyxelblk) by [sanbunnoichi](mailto:sanbunnoichi1962@gmail.com)<br>Breaking blocks game | <img src="https://github.com/user-attachments/assets/01200335-24d1-497c-a59c-1ced88794b4f" width="320"> |
