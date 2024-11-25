@@ -11,6 +11,7 @@
 
 | Description | Screen Image |
 | --- | --- |
+| [Second Best](https://aged99oow.github.io/second/) by [aged99oow](https://x.com/aged99)<br>Abstract strategy game to block opponent's best hand | <img src="https://github.com/user-attachments/assets/74469b68-ecd8-4f71-9be9-54f798ccf397" width="320"> |
 | [Pyxel Bobbles](https://github.com/sanbunno-ichi/pyxelpb) by [sanbunnoichi](sanbunnoichi1962@gmail.com)<br>Puzzle Bobble like game | <img src="https://github.com/user-attachments/assets/c2ed6530-c20a-4008-a454-072429f42b2e" width="320"> |
 | [Seafish](https://s3bw.github.io/seafish) by [s3bw](https://github.com/s3bw)<br>A chess AI that you can play chess against | <img src="https://github.com/user-attachments/assets/dd943951-57b0-49e9-a122-c1a1e93c9943" width="320"> |
 | [Bubbles](https://github.com/helpcomputer/bubbles) by [Adam](https://x.com/badcomputer0)<br>Arcade action game | <img src="https://github.com/user-attachments/assets/5b72ad19-c34e-433b-82ab-4a71777eadfb" width="320"> |
