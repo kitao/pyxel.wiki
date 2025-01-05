@@ -11,6 +11,7 @@
 
 | Description | Screen Image |
 | --- | --- |
+| [Tower of Ashura](https://ashura.tsapps.net/) by [Goldics](https://x.com/tsapps_goldics)<br>A simple dungeon-crawling RPG | <img src="https://github.com/user-attachments/assets/62b6e7ff-d133-4d35-9d66-29bc89b36f2a" width="320"> |
 | LLM Action (TBD) by [Kyukkyu](https://x.com/Synoyan)<br>An action game with a chatty LLM | <img src="https://github.com/user-attachments/assets/7ff9c8e8-9fbe-488a-bd5a-8194e724421e" width="320"> |
 | OMEGA CHRONICLE by [ToraMaru](https://x.com/7diY7MaRRUChIFE)<br>RPG | <img src="https://github.com/user-attachments/assets/b5a34b01-4f7f-4294-b6b0-4d121f6ecb1e" width="320"> |
 | [Push!](https://yyuta342.itch.io/push) by [yuta](https://x.com/yyuta342)<br>Action puzzle game | <img src="https://github.com/user-attachments/assets/7d0a6984-4a58-4c29-bfa5-75b83c310d51" width="320"> |
