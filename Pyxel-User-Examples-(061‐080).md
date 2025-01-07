@@ -7,7 +7,7 @@
 
 [Pyxel](https://github.com/kitao/pyxel), a retro game engine for Python, is gathering user examples. If you have your own work with Pyxel. Please post it [here](https://github.com/kitao/pyxel/issues/592).
 
-[121-](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples)&emsp;[101-120](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(101%E2%80%90120))&emsp;[081-100](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(081%E2%80%90100))&emsp;061-080&emsp;[041-060](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(041%E2%80%90060))&emsp;[021-040](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(021%E2%80%90040))&emsp;[001-020](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(001%E2%80%90020))
+[121-](Pyxel-User-Examples)&emsp;[101-120](Pyxel-User-Examples-(101%E2%80%90120))&emsp;[081-100](Pyxel-User-Examples-(081%E2%80%90100))&emsp;061-080&emsp;[041-060](Pyxel-User-Examples-(041%E2%80%90060))&emsp;[021-040](Pyxel-User-Examples-(021%E2%80%90040))&emsp;[001-020](Pyxel-User-Examples-(001%E2%80%90020))
 
 | Description | Screen Image |
 | --- | --- |
