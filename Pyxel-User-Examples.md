@@ -11,6 +11,6 @@
 
 | Description | Screen Image |
 | --- | --- |
-| [Second Best](https://aged99oow.github.io/second/) by [aged99oow](https://x.com/aged99)<br>Abstract strategy game to block opponent's best hand | <img src="https://github.com/user-attachments/assets/74469b68-ecd8-4f71-9be9-54f798ccf397" width="320"> |
+| [Falling is learning](https://sqddy.itch.io/falling-is-learning) by [squiddy](https://github.com/squiddy)<br>Memory puzzle | <img src="https://github.com/user-attachments/assets/649c2167-74be-4a26-a044-e11f540a77aa" width="320"> |
 
 101-&emsp;[081-100](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(081%E2%80%90100))&emsp;[061-080](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(061%E2%80%90080))&emsp;[041-060](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(041%E2%80%90060))&emsp;[021-040](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(021%E2%80%90040))&emsp;[001-020](https://github.com/kitao/pyxel/wiki/Pyxel-User-Examples-(001%E2%80%90020))
