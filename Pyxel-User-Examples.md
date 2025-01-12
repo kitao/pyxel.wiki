@@ -11,7 +11,7 @@
 
 | Description | Screen Image |
 | --- | --- |
-| [Pyxel2D](https://github.com/jay-kumogata/Pyxel2D) by [Jay Kumogata](https://github.com/jay-kumogata)<br>Simple physics engine | <img src="https://github.com/user-attachments/assets/b08846e2-14b7-49e2-a59f-f7f97e2bdc55" width="320"> |
+| [Pyxel2D](https://github.com/jay-kumogata/Pyxel2D) by [Jay Kumogata](https://x.com/jay_kumogata)<br>Simple physics engine | <img src="https://github.com/user-attachments/assets/b08846e2-14b7-49e2-a59f-f7f97e2bdc55" width="320"> |
 | [Columsme](https://kitao.github.io/pyxel/wasm/launcher/?play=qzk4078.columusume_public.columusume&gamepad=enabled&packages=numpy) by [QZK](https://x.com/qzakusega)<br>Falling block puzzle game | <img src="https://github.com/user-attachments/assets/96f94c6f-18a6-423a-b2d9-efd71393d540" width="320"> |
 | [pymunk_de_pinball](https://sanbunno-ichi.github.io/pymunk_de_pinball/) by [sanbunnoichi](mailto:sanbunnoichi1962@gmail.com)<br>Pinball simulator with pymunk library | <img src="https://github.com/user-attachments/assets/1fa943ec-7152-48c0-b9d6-ed829a22d98a" width="320"> |
 | [Falling is learning](https://sqddy.itch.io/falling-is-learning) by [squiddy](https://github.com/squiddy)<br>Memory puzzle | <img src="https://github.com/user-attachments/assets/649c2167-74be-4a26-a044-e11f540a77aa" width="320"> |
