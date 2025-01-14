@@ -11,6 +11,7 @@
 
 | Description | Screen Image |
 | --- | --- |
+| [PyxelRogue](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/pyxelrogue) by [Jay Kumogata](https://x.com/jay_kumogata)<br>A traditional roguelike game | <img src="https://github.com/user-attachments/assets/028e60bc-ee36-4576-80dd-0a3b19308aa6" width="320"> |
 | [Gamaguchi's Munch Panic](https://github.com/naoto714714/pyxel-mogumogu-panic) by [naoto](https://github.com/naoto714714)<br>Simple action game | <img src="https://github.com/user-attachments/assets/d8d7afb4-a06b-44d9-ad4c-241d4f0280f6" width="320"> |
 | [Pyxel2D](https://github.com/jay-kumogata/Pyxel2D) by [Jay Kumogata](https://x.com/jay_kumogata)<br>Simple physics engine | <img src="https://github.com/user-attachments/assets/b08846e2-14b7-49e2-a59f-f7f97e2bdc55" width="320"> |
 | [Columsme](https://kitao.github.io/pyxel/wasm/launcher/?play=qzk4078.columusume_public.columusume&gamepad=enabled&packages=numpy) by [QZK](https://x.com/qzakusega)<br>Falling block puzzle game | <img src="https://github.com/user-attachments/assets/96f94c6f-18a6-423a-b2d9-efd71393d540" width="320"> |
