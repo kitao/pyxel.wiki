@@ -9,10 +9,6 @@
 
 121-&emsp;[101-120](Pyxel-User-Examples-(101%E2%80%90120))&emsp;[081-100](Pyxel-User-Examples-(081%E2%80%90100))&emsp;[061-080](Pyxel-User-Examples-(061%E2%80%90080))&emsp;[041-060](Pyxel-User-Examples-(041%E2%80%90060))&emsp;[021-040](Pyxel-User-Examples-(021%E2%80%90040))&emsp;[001-020](Pyxel-User-Examples-(001%E2%80%90020))
 
-![402430954-a0d0548c-5964-4fad-b81d-867d5fd972ad]()
-
-
-
 | Description | Screen Image |
 | --- | --- |
 | [minesweeper](https://github.com/tiquer17/pyxel/tree/main/minesweeper) by [tiquer17](https://github.com/tiquer17)<br>Mine sweeper | <img src="https://github.com/user-attachments/assets/30b63ac0-63bc-41b9-967f-f7761f4ee06d" width="320"> |
