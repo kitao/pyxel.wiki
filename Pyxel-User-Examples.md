@@ -11,6 +11,7 @@
 
 | Description | Screen Image |
 | --- | --- |
+| [pymunk_de_smartball](https://sanbunno-ichi.github.io/pymunk_de_smartball/) by [sanbunnoichi](mailto:sanbunnoichi1962@gmail.com)<br>Smartball simulator with pymunk library | <img src="https://github.com/user-attachments/assets/a0ef341c-77d7-4315-a806-fce2629fb368" width="320"> |
 | [minesweeper](https://github.com/tiquer17/pyxel/tree/main/minesweeper) by [tiquer17](https://github.com/tiquer17)<br>Mine sweeper | <img src="https://github.com/user-attachments/assets/30b63ac0-63bc-41b9-967f-f7761f4ee06d" width="320"> |
 | [PyxelRogue](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/pyxelrogue) by [Jay Kumogata](https://x.com/jay_kumogata)<br>A traditional roguelike game | <img src="https://github.com/user-attachments/assets/028e60bc-ee36-4576-80dd-0a3b19308aa6" width="320"> |
 | [Gamaguchi's Munch Panic](https://github.com/naoto714714/pyxel-mogumogu-panic) by [naoto](https://github.com/naoto714714)<br>Simple action game | <img src="https://github.com/user-attachments/assets/d8d7afb4-a06b-44d9-ad4c-241d4f0280f6" width="320"> |
