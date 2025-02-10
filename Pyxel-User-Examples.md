@@ -11,6 +11,7 @@
 
 | Description | Screen Image |
 | --- | --- |
+| [PyxelChip8](https://github.com/jay-kumogata/PyxelChip8) by [Jay Kumogata](https://twitter.com/jay_kumogata)<br>CHIP-8/SUPER-CHIP emulator | <img src="https://github.com/user-attachments/assets/bb304eb3-1248-4bfd-bab0-abf2f743a303" width="320"> |
 | [pymunk_de_smartball](https://sanbunno-ichi.github.io/pymunk_de_smartball/) by [sanbunnoichi](mailto:sanbunnoichi1962@gmail.com)<br>Smartball simulator with pymunk library | <img src="https://github.com/user-attachments/assets/a0ef341c-77d7-4315-a806-fce2629fb368" width="320"> |
 | [minesweeper](https://github.com/tiquer17/pyxel/tree/main/minesweeper) by [tiquer17](https://github.com/tiquer17)<br>Mine sweeper | <img src="https://github.com/user-attachments/assets/30b63ac0-63bc-41b9-967f-f7761f4ee06d" width="320"> |
 | [PyxelRogue](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/pyxelrogue) by [Jay Kumogata](https://x.com/jay_kumogata)<br>A traditional roguelike game | <img src="https://github.com/user-attachments/assets/028e60bc-ee36-4576-80dd-0a3b19308aa6" width="320"> |
