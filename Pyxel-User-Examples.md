@@ -9,10 +9,6 @@
 
 121-&emsp;[101-120](Pyxel-User-Examples-(101%E2%80%90120))&emsp;[081-100](Pyxel-User-Examples-(081%E2%80%90100))&emsp;[061-080](Pyxel-User-Examples-(061%E2%80%90080))&emsp;[041-060](Pyxel-User-Examples-(041%E2%80%90060))&emsp;[021-040](Pyxel-User-Examples-(021%E2%80%90040))&emsp;[001-020](Pyxel-User-Examples-(001%E2%80%90020))
 
-
-![404990378-c675727d-3a7c-4a5d-ba80-307e61f3356e]()
-
-
 | Description | Screen Image |
 | --- | --- |
 | [3D Maze](https://github.com/Sanzentyo/3D_Maze) by [Sanzentyo](https://github.com/Sanzentyo)<br>A first-person 3D maze escape game | <img src="https://github.com/user-attachments/assets/b9b45d4f-bc57-4ecd-be11-226b90ee8b97" width="320"> |
