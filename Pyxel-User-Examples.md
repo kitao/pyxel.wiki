@@ -9,8 +9,13 @@
 
 121-&emsp;[101-120](Pyxel-User-Examples-(101%E2%80%90120))&emsp;[081-100](Pyxel-User-Examples-(081%E2%80%90100))&emsp;[061-080](Pyxel-User-Examples-(061%E2%80%90080))&emsp;[041-060](Pyxel-User-Examples-(041%E2%80%90060))&emsp;[021-040](Pyxel-User-Examples-(021%E2%80%90040))&emsp;[001-020](Pyxel-User-Examples-(001%E2%80%90020))
 
+
+![404990378-c675727d-3a7c-4a5d-ba80-307e61f3356e]()
+
+
 | Description | Screen Image |
 | --- | --- |
+| [3D Maze](https://github.com/Sanzentyo/3D_Maze) by [Sanzentyo](https://github.com/Sanzentyo)<br>A first-person 3D maze escape game | <img src="https://github.com/user-attachments/assets/b9b45d4f-bc57-4ecd-be11-226b90ee8b97" width="320"> |
 | [PyxelChip8](https://github.com/jay-kumogata/PyxelChip8) by [Jay Kumogata](https://twitter.com/jay_kumogata)<br>CHIP-8/SUPER-CHIP emulator | <img src="https://github.com/user-attachments/assets/bb304eb3-1248-4bfd-bab0-abf2f743a303" width="320"> |
 | [pymunk_de_smartball](https://sanbunno-ichi.github.io/pymunk_de_smartball/) by [sanbunnoichi](mailto:sanbunnoichi1962@gmail.com)<br>Smartball simulator with pymunk library | <img src="https://github.com/user-attachments/assets/a0ef341c-77d7-4315-a806-fce2629fb368" width="320"> |
 | [minesweeper](https://github.com/tiquer17/pyxel/tree/main/minesweeper) by [tiquer17](https://github.com/tiquer17)<br>Mine sweeper | <img src="https://github.com/user-attachments/assets/30b63ac0-63bc-41b9-967f-f7761f4ee06d" width="320"> |
