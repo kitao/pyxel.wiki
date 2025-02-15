@@ -7,6 +7,7 @@
 
 [Pyxel](https://github.com/kitao/pyxel), a retro game engine for Python, is collecting user examples. If you have created a project with Pyxel, please post it [here](https://github.com/kitao/pyxel/issues/592).
 
+
 [121-](Pyxel-User-Examples)&emsp;[101-120](Pyxel-User-Examples-(101%E2%80%90120))&emsp;[081-100](Pyxel-User-Examples-(081%E2%80%90100))&emsp;[061-080](Pyxel-User-Examples-(061%E2%80%90080))&emsp;[041-060](Pyxel-User-Examples-(041%E2%80%90060))&emsp;[021-040](Pyxel-User-Examples-(021%E2%80%90040))&emsp;001-020
 
 | Description | Screen Image |
@@ -25,11 +26,11 @@
 | [Umeroose](http://blog.livedoor.jp/cobinee/archives/2000540.html) by [CoBinee](https://twitter.com/cobinee)<br>A game that keeps filling holes | <img src="https://github.com/user-attachments/assets/f746072a-9d20-48c2-acda-7334e04a0105" width="320"> |
 | [Pyxel Lander](https://humrochagf.itch.io/pyxel-lander) by [Humberto Rocha](https://twitter.com/humrochagf)<br>Lunar Lander game tribute | <img src="https://github.com/user-attachments/assets/da90692c-e90a-437c-be64-20408a0bcfc6" width="320"> |
 | Numonis by [Sakuramochi](https://twitter.com/mochitetris)<br>A falling block puzzle that stacks numbers | <img src="https://github.com/user-attachments/assets/bfc1471a-d502-4e0c-be48-f1fb4f6b88f4" width="320"> |
-| THE TOWER OF DRUAGA by [二天一流ore](https://twitter.com/ore57436902?lang=vi)<br>Port of THE TOWER OF DRUAGA | <img src="https://github.com/user-attachments/assets/2444e54d-1933-4228-956a-4357df47db78" width="320"> |
+| THE TOWER OF DRUAGA by [二天一流 ore](https://twitter.com/ore57436902?lang=vi)<br>Port of THE TOWER OF DRUAGA | <img src="https://github.com/user-attachments/assets/2444e54d-1933-4228-956a-4357df47db78" width="320"> |
 | [Diddi and the Bugs](https://diddileija.itch.io/diddi-and-the-bugs) by [Diego Ramirez](https://github.com/DiddiLeija)<br>A simple shooter game | <img src="https://github.com/user-attachments/assets/419d5bdb-7ee2-415b-9252-679aa0b17b7e" width="320"> |
 | [Lovely Composer](https://1oogames.itch.io/lovely-composer) by [doc1oo (1oo_Games)](https://twitter.com/1oo_games)<br>Chiptune music editor | <img src="https://github.com/user-attachments/assets/f93896df-99eb-4f82-98a1-8fb4a89a4c31" width="320"> |
 | [GRASLAY](https://www.freem.ne.jp/win/game/25159) by [Ontake44](https://twitter.com/Ontake441)<br>Side-Scrolling Shoot 'Em Up | <img src="https://github.com/user-attachments/assets/1851685e-30ee-446d-a3f0-5096ba1f646a" width="320"> |
 | [Dungeon Witches](https://1oogames.itch.io/dungeon-witches) by [doc1oo (1oo_Games)](https://twitter.com/1oo_games)<br>Rogue-"Lite" Game | <img src="https://github.com/user-attachments/assets/05b63acc-345b-4184-82e5-1bd75714b157" width="320"> |
-| [30 Seconds of Daylight](https://github.com/kitao/30SecondsOfDaylight) by [Adam](https://twitter.com/helpcomputer0)<br>Roguelike game, and 1st Pyxel Jam winner | <img src="https://github.com/user-attachments/assets/281136e6-7da0-4a47-9603-a4a73607a417" > |
+| [30 Seconds of Daylight](https://github.com/kitao/30SecondsOfDaylight) by [Adam](https://twitter.com/helpcomputer0)<br>Roguelike game, and 1st Pyxel Jam winner | <img src="https://github.com/user-attachments/assets/281136e6-7da0-4a47-9603-a4a73607a417" width="320"> |
 
 [121-](Pyxel-User-Examples)&emsp;[101-120](Pyxel-User-Examples-(101%E2%80%90120))&emsp;[081-100](Pyxel-User-Examples-(081%E2%80%90100))&emsp;[061-080](Pyxel-User-Examples-(061%E2%80%90080))&emsp;[041-060](Pyxel-User-Examples-(041%E2%80%90060))&emsp;[021-040](Pyxel-User-Examples-(021%E2%80%90040))&emsp;001-020
