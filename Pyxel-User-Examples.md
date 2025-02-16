@@ -12,6 +12,7 @@
 
 | Description | Screen Image |
 | --- | --- |
+| [Tapping Freecell](https://tiquer17.github.io/pyxel/freecell/) by [tiquer17](https://github.com/tiquer17)<br>FreeCell with touch controls | <img src="https://github.com/user-attachments/assets/f1d1d4b9-2652-46fc-9ee8-3632a1d1b144" width="320"> |
 | [AutoRace](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/autorace) by [Jay Kumogata](https://twitter.com/jay_kumogata)<br>Early car racing game | <img src="https://github.com/user-attachments/assets/91485717-9d09-4307-805b-de8ebe4d61b0" width="320"> |
 | [HadeGame](https://github.com/hnsol/pyxel-hadegame/) by [hann-solo](https://x.com/_hnsol)<br>A first-person 3D maze escape game | <img src="https://github.com/user-attachments/assets/22dc8f73-7433-42e2-a336-187f9ff4c616" width="320"> |
 | [3D Maze](https://github.com/Sanzentyo/3D_Maze) by [Sanzentyo](https://github.com/Sanzentyo)<br>A first-person 3D maze escape game | <img src="https://github.com/user-attachments/assets/b9b45d4f-bc57-4ecd-be11-226b90ee8b97" width="320"> |
