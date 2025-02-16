@@ -7,6 +7,7 @@
 
 [Pyxel](https://github.com/kitao/pyxel), a retro game engine for Python, is collecting user examples. If you have created a project with Pyxel, please post it [here](https://github.com/kitao/pyxel/issues/592).
 
+
 [121-](Pyxel-User-Examples)&emsp;[101-120](Pyxel-User-Examples-(101%E2%80%90120))&emsp;081-100&emsp;[061-080](Pyxel-User-Examples-(061%E2%80%90080))&emsp;[041-060](Pyxel-User-Examples-(041%E2%80%90060))&emsp;[021-040](Pyxel-User-Examples-(021%E2%80%90040))&emsp;[001-020](Pyxel-User-Examples-(001%E2%80%90020))
 
 | Description | Screen Image |
@@ -24,7 +25,7 @@
 | [CheaperDepth](https://github.com/Hiekichi/CheeperDepth) by Hiekichi<br>Depth charge game | <img src="https://github.com/kitao/pyxel/assets/678802/8cd77528-ab74-486f-af7a-9ac8146f143c" width="320"> |
 | [Kanixian](https://github.com/Hiekichi/Kanixian) by Hiekichi<br>Shooting game | <img src="https://github.com/kitao/pyxel/assets/678802/ee8e9774-e1a9-4a08-85ac-26127a211ae3" width="320"> |
 | [BakudanKun](https://github.com/Hiekichi/BakudanKunPy) by Hiekichi<br>Bomber game | <img src="https://github.com/kitao/pyxel/assets/678802/297989a0-4cae-4499-8882-d2a0958d6c91" width="320"> |
-| [LF3DP](https://github.com/sichaozhang1112/LF3DP) by [GANAH](https://github.com/sichaozhang1112/PEANUX)<br>Draw a closed-loop sketch of dream | <img src="https://github.com/kitao/pyxel/assets/678802/89eb3802-0425-4aa4-9ff8-ab2f9b3bc1cd" width="320"> |
+| [LF3DP](https://github.com/sichaozhang1112/LF3DP) by [GANAH](https://github.com/sichaozhang1112/PEANUX)<br>Draw a closed-loop sketch of dream | <img src="https://github.com/user-attachments/assets/baab685e-227c-41e5-916b-67637e52bf31" width="320"> |
 | [MazeWalkGame](https://github.com/Hiekichi/MazeWalkGame) by Hiekichi<br>Dot eat game | <img src="https://github.com/kitao/pyxel/assets/678802/4a0012a1-c8ea-48dc-ae69-f0832c87c95a" width="320"> |
 | [obakeHunt](https://sirococoa.github.io/obakeHunt/) by [sirococoa](https://twitter.com/sirococoa1)<br>Shooting game with a finger gun | <img src="https://github.com/kitao/pyxel/assets/678802/1702bff2-b08a-46a9-a47b-5683b14f6ed9" width="320"> |
 | [Ostle](https://aged99oow.github.io/ostle/) by [aged99oow](https://twitter.com/aged99)<br>Abstract strategy game on 5x5 square grid | <img src="https://github.com/kitao/pyxel/assets/678802/5645713c-364d-4e19-a679-c26f0fbdbc9a" width="320"> |
