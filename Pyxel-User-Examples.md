@@ -8,7 +8,7 @@
 [Pyxel](https://github.com/kitao/pyxel), a retro game engine for Python, is collecting user examples. If you have created a project with Pyxel, please post it [here](https://github.com/kitao/pyxel/issues/609).
 
 
-121-&emsp;[101-120](Pyxel-User-Examples-(101%E2%80%90120))&emsp;[081-100](Pyxel-User-Examples-(081%E2%80%90100))&emsp;[061-080](Pyxel-User-Examples-(061%E2%80%90080))&emsp;[041-060](Pyxel-User-Examples-(041%E2%80%90060))&emsp;[021-040](Pyxel-User-Examples-(021%E2%80%90040))&emsp;[001-020](Pyxel-User-Examples-(001%E2%80%90020))
+-121&emsp;[120-101](Pyxel-User-Examples-(120%E2%80%90101))&emsp;[100-081](Pyxel-User-Examples-(100%E2%80%90081))&emsp;[080-061](Pyxel-User-Examples-(080%E2%80%90061))&emsp;[060-041](Pyxel-User-Examples-(060%E2%80%90041))&emsp;[040-021](Pyxel-User-Examples-(040%E2%80%90021))&emsp;[020-001](Pyxel-User-Examples-(020%E2%80%90001))
 
 | Description | Screen Image |
 | --- | --- |
@@ -26,4 +26,4 @@
 | [pymunk_de_pinball](https://sanbunno-ichi.github.io/pymunk_de_pinball/) by [sanbunnoichi](mailto:sanbunnoichi1962@gmail.com)<br>Pinball simulator with pymunk library | <img src="https://github.com/user-attachments/assets/1fa943ec-7152-48c0-b9d6-ed829a22d98a" width="320"> |
 | [Falling is learning](https://sqddy.itch.io/falling-is-learning) by [squiddy](https://github.com/squiddy)<br>Memory puzzle | <img src="https://github.com/user-attachments/assets/649c2167-74be-4a26-a044-e11f540a77aa" width="320"> |
 
-121-&emsp;[101-120](Pyxel-User-Examples-(101%E2%80%90120))&emsp;[081-100](Pyxel-User-Examples-(081%E2%80%90100))&emsp;[061-080](Pyxel-User-Examples-(061%E2%80%90080))&emsp;[041-060](Pyxel-User-Examples-(041%E2%80%90060))&emsp;[021-040](Pyxel-User-Examples-(021%E2%80%90040))&emsp;[001-020](Pyxel-User-Examples-(001%E2%80%90020))
+-121&emsp;[120-101](Pyxel-User-Examples-(120%E2%80%90101))&emsp;[100-081](Pyxel-User-Examples-(100%E2%80%90081))&emsp;[080-061](Pyxel-User-Examples-(080%E2%80%90061))&emsp;[060-041](Pyxel-User-Examples-(060%E2%80%90041))&emsp;[040-021](Pyxel-User-Examples-(040%E2%80%90021))&emsp;[020-001](Pyxel-User-Examples-(020%E2%80%90001))
