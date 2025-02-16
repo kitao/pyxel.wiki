@@ -7,6 +7,7 @@
 
 [Pyxel](https://github.com/kitao/pyxel), a retro game engine for Python, is collecting user examples. If you have created a project with Pyxel, please post it [here](https://github.com/kitao/pyxel/issues/592).
 
+
 [121-](Pyxel-User-Examples)&emsp;[101-120](Pyxel-User-Examples-(101%E2%80%90120))&emsp;[081-100](Pyxel-User-Examples-(081%E2%80%90100))&emsp;[061-080](Pyxel-User-Examples-(061%E2%80%90080))&emsp;041-060&emsp;[021-040](Pyxel-User-Examples-(021%E2%80%90040))&emsp;[001-020](Pyxel-User-Examples-(001%E2%80%90020))
 
 | Description | Screen Image |
@@ -24,7 +25,7 @@
 | [Bit Maze](https://github.com/takaneichinose/pyxel_bit_maze) by [Takane](https://twitter.com/takane_ichi)<br>A puzzle-platformer game | <img src="https://github.com/user-attachments/assets/85ad22ea-2f85-47ba-90c8-6b3fe056a2fb" width="320"> |
 | Interceptor by [Adam](https://twitter.com/helpcomputer0)<br>Action side-scroller | <img src="https://github.com/user-attachments/assets/81da1a94-7a42-4d0c-ad71-26d38e3ce6e3" width="320"> |
 | [The last space fighter](https://github.com/yuiio/last-space-fighter) by [Yuiio](mailto:yuiio@sotodesign.org)<br>A space shooter game | <img src="https://github.com/user-attachments/assets/e465b9f8-c0d4-4b50-82b2-69d5f467380a" width="320"> |
-| [pytouch](https://github.com/kra53n/pytouch) by [kra53n](https://github.com/kra53n)<br>Hyper-casual game | <img src="https://github.com/user-attachments/assets/2b4eb4e5-fd8b-4f1e-ae12-777dab7c9820" width="320"> |
+| [pytouch](https://github.com/kra53n/pytouch) by [kra53n](https://github.com/kra53n)<br>Hyper-casual game | <img src="https://github.com/user-attachments/assets/7b863ea9-f14b-4a0f-b3ea-2b569b1f20a2" width="320"> |
 | [GrowyGardens](https://github.com/SuperZooper3/GrowyGardens) by [SuperZooper3](https://github.com/SuperZooper3)<br>High speed chaotic farming simulator | <img src="https://github.com/user-attachments/assets/8fd7d107-5349-4e65-a3b9-f6da64b0fb49" width="320"> |
 | [platformer: prototype](https://github.com/lemon24/platformer/blob/master/test.py) by [lemon24](https://github.com/lemon24)<br>2d platformer prototype with two layers | <img src="https://github.com/user-attachments/assets/e15d0224-1ab6-47ef-88aa-17f08a93a4ff" width="320"> |
 | [PyxelChip8](https://github.com/jay-kumogata/RetroGames) by [Jay Kumogata](https://twitter.com/jay_kumogata)<br>CHIP-8 emulator | <img src="https://github.com/user-attachments/assets/6c5dfa69-7af0-47ef-9723-c7e3c1a9f338" width="320"> |
