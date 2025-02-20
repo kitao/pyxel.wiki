@@ -12,6 +12,7 @@
 
 | Description | Screen Image |
 | --- | --- |
+| #136<br>[Laser Jetman](https://github.com/helpcomputer/laser-jetman) by [Adam](https://x.com/badcomputer0)<br>Arcade shoot-em-up | <img src="https://github.com/user-attachments/assets/a8ac96e9-a5ab-4b0d-981c-94f8cf8a7b7a" width="320"> |
 | #135<br>[Rocket Flight](https://github.com/nadi726/Rocket-Flight) by [nadi726](https://github.com/nadi726)<br>A side-scrolling endless runner | <img src="https://github.com/user-attachments/assets/dceccba5-431b-4066-8f95-1426f390be30" width="320"> |
 | #134<br>[EntroPipes](https://codeberg.org/son_link/EntroPipes) by [Son Link](https://x.com/sonlink)<br>A puzzle of rotating and connecting all pipes | <img src="https://github.com/user-attachments/assets/f932b8f8-deaf-4453-b480-c329dd2d918e" width="320"> |
 | #133<br>[Tapping Freecell](https://tiquer17.github.io/pyxel/freecell/) by [tiquer17](https://github.com/tiquer17)<br>FreeCell with touch controls | <img src="https://github.com/user-attachments/assets/f1d1d4b9-2652-46fc-9ee8-3632a1d1b144" width="320"> |
