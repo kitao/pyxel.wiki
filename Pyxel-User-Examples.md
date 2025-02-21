@@ -12,6 +12,7 @@
 
 | Description | Screen Image |
 | --- | --- |
+| #138<br>[Seagull's Fishing](https://stone-dot.itch.io/seagulls-fishing) by [こいし](https://x.com/koishi_dot)<br>Easy 60 seconds score attack | <img src="https://github.com/user-attachments/assets/944be73a-8f9d-46f9-ba19-d6bb95fa9e1e" width="320"> |
 | #137<br>[Typing Practice](https://github.com/samurai-apps/pyxel-games/blob/main/src/91_typing_practice.py) by [SamuraiApps](https://x.com/samuraiapps)<br>Typing practice using words from Python and Pyxel | <img src="https://github.com/user-attachments/assets/4d1bc96b-96bf-41ae-989f-aec8b6a4e31d" width="320"> |
 | #136<br>[Laser Jetman](https://github.com/helpcomputer/laser-jetman) by [Adam](https://x.com/badcomputer0)<br>Arcade shoot-em-up | <img src="https://github.com/user-attachments/assets/a8ac96e9-a5ab-4b0d-981c-94f8cf8a7b7a" width="320"> |
 | #135<br>[Rocket Flight](https://github.com/nadi726/Rocket-Flight) by [nadi726](https://github.com/nadi726)<br>A side-scrolling endless runner | <img src="https://github.com/user-attachments/assets/dceccba5-431b-4066-8f95-1426f390be30" width="320"> |
