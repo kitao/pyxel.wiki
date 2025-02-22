@@ -12,6 +12,7 @@
 
 | Description | Screen Image |
 | --- | --- |
+| #139<br>[Asteroids](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/asteroids) by [Jay Kumogata](https://x.com/jay_kumogata)<br>A multidirectional shooter video game | <img src="https://github.com/user-attachments/assets/03fcc7af-e634-4d15-b2b3-d03d4bd2eae0" width="320"> |
 | #138<br>[Seagull's Fishing](https://stone-dot.itch.io/seagulls-fishing) by [こいし](https://x.com/koishi_dot)<br>Easy 60 seconds score attack | <img src="https://github.com/user-attachments/assets/944be73a-8f9d-46f9-ba19-d6bb95fa9e1e" width="320"> |
 | #137<br>[Typing Practice](https://github.com/samurai-apps/pyxel-games/blob/main/src/91_typing_practice.py) by [SamuraiApps](https://x.com/samuraiapps)<br>Typing practice using words from Python and Pyxel | <img src="https://github.com/user-attachments/assets/4d1bc96b-96bf-41ae-989f-aec8b6a4e31d" width="320"> |
 | #136<br>[Laser Jetman](https://github.com/helpcomputer/laser-jetman) by [Adam](https://x.com/badcomputer0)<br>Arcade shoot-em-up | <img src="https://github.com/user-attachments/assets/a8ac96e9-a5ab-4b0d-981c-94f8cf8a7b7a" width="320"> |
