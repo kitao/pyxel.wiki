@@ -8,7 +8,7 @@
 [Pyxel](https://github.com/kitao/pyxel), a retro game engine for Python, is collecting user examples. If you have created a project with Pyxel, please post it [here](https://github.com/kitao/pyxel/issues/609).
 
 
-[-121](Pyxel-User-Examples)&emsp;[120-101](Pyxel-User-Examples-(120%E2%80%90101))&emsp;[100-081](Pyxel-User-Examples-(100%E2%80%90081))&emsp;080-061&emsp;[060-041](Pyxel-User-Examples-(060%E2%80%90041))&emsp;[040-021](Pyxel-User-Examples-(040%E2%80%90021))&emsp;[020-001](Pyxel-User-Examples-(020%E2%80%90001))
+[-141](Pyxel-User-Examples)&emsp;[140-121](Pyxel-User-Examples-(140%E2%80%90121))&emsp;[120-101](Pyxel-User-Examples-(120%E2%80%90101))&emsp;[100-081](Pyxel-User-Examples-(100%E2%80%90081))&emsp;080-061&emsp;[060-041](Pyxel-User-Examples-(060%E2%80%90041))&emsp;[040-021](Pyxel-User-Examples-(040%E2%80%90021))&emsp;[020-001](Pyxel-User-Examples-(020%E2%80%90001))
 
 | Description | Screen Image |
 | --- | --- |
@@ -33,4 +33,4 @@
 | #62<br>[Hopping Hiyoko](https://github.com/rococomico/Pyxel_games) by [rococomico](https://twitter.com/rococomico)<br>A game that takes chicks to higher places | <img src="https://github.com/user-attachments/assets/b0f6e2d6-4279-4cf9-bbf8-23004b680708" width="320"> |
 | #61<br>[Baba Is You](https://github.com/Fraser-Greenlee/baba-is-you) by [Fraser Greenlee](https://twitter.com/FraserGreenlee)<br>Baba Is You demake | <img src="https://github.com/user-attachments/assets/f7116ab8-09b0-4968-8267-02b81f3d2d1a" width="320"> |
 
-[-121](Pyxel-User-Examples)&emsp;[120-101](Pyxel-User-Examples-(120%E2%80%90101))&emsp;[100-081](Pyxel-User-Examples-(100%E2%80%90081))&emsp;080-061&emsp;[060-041](Pyxel-User-Examples-(060%E2%80%90041))&emsp;[040-021](Pyxel-User-Examples-(040%E2%80%90021))&emsp;[020-001](Pyxel-User-Examples-(020%E2%80%90001))
+[-141](Pyxel-User-Examples)&emsp;[140-121](Pyxel-User-Examples-(140%E2%80%90121))&emsp;[120-101](Pyxel-User-Examples-(120%E2%80%90101))&emsp;[100-081](Pyxel-User-Examples-(100%E2%80%90081))&emsp;080-061&emsp;[060-041](Pyxel-User-Examples-(060%E2%80%90041))&emsp;[040-021](Pyxel-User-Examples-(040%E2%80%90021))&emsp;[020-001](Pyxel-User-Examples-(020%E2%80%90001))
