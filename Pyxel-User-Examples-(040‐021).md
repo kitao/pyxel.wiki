@@ -8,7 +8,7 @@
 [Pyxel](https://github.com/kitao/pyxel), a retro game engine for Python, is collecting user examples. If you have created a project with Pyxel, please post it [here](https://github.com/kitao/pyxel/issues/609).
 
 
-[-121](Pyxel-User-Examples)&emsp;[120-101](Pyxel-User-Examples-(120%E2%80%90101))&emsp;[100-081](Pyxel-User-Examples-(100%E2%80%90081))&emsp;[080-061](Pyxel-User-Examples-(080%E2%80%90061))&emsp;[060-041](Pyxel-User-Examples-(060%E2%80%90041))&emsp;040-021&emsp;[020-001](Pyxel-User-Examples-(020%E2%80%90001))
+[-141](Pyxel-User-Examples)&emsp;[140-121](Pyxel-User-Examples-(140%E2%80%90121))&emsp;[120-101](Pyxel-User-Examples-(120%E2%80%90101))&emsp;[100-081](Pyxel-User-Examples-(100%E2%80%90081))&emsp;[080-061](Pyxel-User-Examples-(080%E2%80%90061))&emsp;[060-041](Pyxel-User-Examples-(060%E2%80%90041))&emsp;040-021&emsp;[020-001](Pyxel-User-Examples-(020%E2%80%90001))
 
 | Description | Screen Image |
 | --- | --- |
@@ -33,4 +33,4 @@
 | #22<br>[Bansoko](https://github.com/kfurtak1024/bansoko) by [Krzysztof Furtak](https://github.com/kfurtak1024)<br>Space-themed Soko-Ban clone | <img src="https://github.com/user-attachments/assets/0fa0a0a9-31fb-4269-a695-3d3061def18c" width="320"> |
 | #21<br>[Keikogyugo](https://koidemizu.itch.io/keikogyugo) by [koidemizu](https://github.com/koidemizu)<br>Simulation game based on Japan's "Sengoku Jidai" | <img src="https://github.com/user-attachments/assets/e26fc67b-385e-44ba-a9f6-339821f14d8d" width="320"> |
 
-[-121](Pyxel-User-Examples)&emsp;[120-101](Pyxel-User-Examples-(120%E2%80%90101))&emsp;[100-081](Pyxel-User-Examples-(100%E2%80%90081))&emsp;[080-061](Pyxel-User-Examples-(080%E2%80%90061))&emsp;[060-041](Pyxel-User-Examples-(060%E2%80%90041))&emsp;040-021&emsp;[020-001](Pyxel-User-Examples-(020%E2%80%90001))
+[-141](Pyxel-User-Examples)&emsp;[140-121](Pyxel-User-Examples-(140%E2%80%90121))&emsp;[120-101](Pyxel-User-Examples-(120%E2%80%90101))&emsp;[100-081](Pyxel-User-Examples-(100%E2%80%90081))&emsp;[080-061](Pyxel-User-Examples-(080%E2%80%90061))&emsp;[060-041](Pyxel-User-Examples-(060%E2%80%90041))&emsp;040-021&emsp;[020-001](Pyxel-User-Examples-(020%E2%80%90001))
