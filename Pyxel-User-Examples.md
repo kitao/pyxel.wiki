@@ -12,6 +12,7 @@
 
 | Description | Screen Image |
 | --- | --- |
+| #144<br>[Number Link](https://github.com/ku-ron/pyxel_minigames/blob/main/main/numberlink/readme.md) by [ku-ron](https://github.com/ku-ron)<br>Puzzle game, connecting matching numbers with a line | <img src="https://github.com/user-attachments/assets/5b6ab5f0-7bb7-4a9e-b791-5344486c8a15" width="320"> |
 | #143<br>[Gem'X Pyxel Clone](https://sanbunnoichi1962.web.fc2.com/pyxel_contents.html#gemx) by [sanbunnoichi](mailto:sanbunnoichi1962@gmail.com)<br>Amiga's puzzle game clone | <img src="https://github.com/user-attachments/assets/748c96c9-cfa3-4302-bc4f-0f8d9e19876b" width="320"> |
 | #142<br>[L'Épopée Pixellisée](https://www.pyxelstudio.net/cf2apb4z) by [Lamorkitu93](https://github.com/Lamorkitu93)<br>Platformer game | <img src="https://github.com/user-attachments/assets/9cc84780-1e72-4484-b71b-ee8669cb8904" width="320"> |
 | #141<br>[Stalker Bar](https://sitf.itch.io/stalkerbar) by [s1tf](https://github.com/s1tf)<br>An adventure game | <img src="https://github.com/user-attachments/assets/4271b6b7-8f3b-4126-8e1d-61087375e9b8" width="320"> |
