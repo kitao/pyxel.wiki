@@ -12,6 +12,7 @@
 
 | Description | Screen Image |
 | --- | --- |
+| #147<br>[popstar](https://github.com/c-hui/popstar) by [shichunhui](matilto:mrshich@foxmail.com)<br>A same game | <img src="https://github.com/user-attachments/assets/adaa621d-c78a-4691-aad9-b02180a8b9f4" width="320"> |
 | #146<br>[Pyxel Mandelbrot](https://github.com/gomatama5/Pyxel_Mandelbrot) by [gomatama5](https://github.com/gomatama5)<br>Draw the Mandelbrot set | <img src="https://github.com/user-attachments/assets/46c80c6b-fb2c-4772-a5d6-c829a06f6366" width="320"> |
 | #145<br>[Jump Jump Bouncing Ball](https://github.com/gomatama5/Jump_Jump_Bouncing_Ball) by [gomatama5](https://github.com/gomatama5)<br>Jump action game with pysics engine | <img src="https://github.com/user-attachments/assets/4fd09862-644e-4a92-88a8-2df11aa8b6c1" width="320"> |
 | #144<br>[Number Link](https://github.com/ku-ron/pyxel_minigames/blob/main/main/numberlink/readme.md) by [ku-ron](https://github.com/ku-ron)<br>Puzzle game, connecting matching numbers with a line | <img src="https://github.com/user-attachments/assets/5b6ab5f0-7bb7-4a9e-b791-5344486c8a15" width="320"> |
