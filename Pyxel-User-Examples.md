@@ -12,6 +12,7 @@
 
 | Description | Screen Image |
 | --- | --- |
+| #149<br>[Graffiti Cleanup Rush](https://github.com/LeoI52/graffiti-cleanup-rush) by [Léo Imbert](https://github.com/LeoI52)<br>Score based arcade clicking game | <img src="https://github.com/user-attachments/assets/df95722f-5ea0-4cff-9031-4b9cea090705" width="320"> |
 | #148<br>[Mastermind](https://github.com/jay-kumogata/PyxelChip8/tree/main/pyxel/mastermind) by [Jay Kumogata](https://x.com/jay_kumogata)<br>Guess the numbers using hints | <img src="https://github.com/user-attachments/assets/ede0d22f-c5b9-4958-8591-166f96404153" width="320"> |
 | #147<br>[popstar](https://github.com/c-hui/popstar) by [shichunhui](matilto:mrshich@foxmail.com)<br>A same game | <img src="https://github.com/user-attachments/assets/adaa621d-c78a-4691-aad9-b02180a8b9f4" width="320"> |
 | #146<br>[Pyxel Mandelbrot](https://github.com/gomatama5/Pyxel_Mandelbrot) by [gomatama5](https://github.com/gomatama5)<br>Draw the Mandelbrot set | <img src="https://github.com/user-attachments/assets/46c80c6b-fb2c-4772-a5d6-c829a06f6366" width="320"> |
