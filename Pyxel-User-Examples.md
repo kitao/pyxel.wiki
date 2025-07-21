@@ -12,6 +12,8 @@
 
 | Description | Screen Image |
 | --- | --- |
+| #152<br>[Hanafuda Tetris](https://github.com/ninja-cop/hanafuda_tetris/blob/main/hanafuda_tetris_web.html) by [saizo](https://github.com/ninja-cop)<br>Match three Hanafuda cards of the same month | <img src="https://github.com/user-attachments/assets/814c960e-914c-45f9-9179-bc654789d6fe" width="320"> |
+| #151<br>[FAKE DOGMENTARY "Q"](https://hotatecurry.github.io/fakedogmentaryq/fakedog.html) by [hotate_curry](https://x.com/hotate__curry)<br>Souls-like animal welfare action game | <img src="https://github.com/user-attachments/assets/3c373c07-8461-4db5-bcfe-5318ff7386c4" width="320"> |
 | #150<br>[Breakout](https://github.com/jay-kumogata/PyxelChip8/tree/main/pyxel/breakout) by [Jay Kumogata](https://x.com/jay_kumogata)<br>Breakout game originally made for Chip8 | <img src="https://github.com/user-attachments/assets/2db6e4d8-03fc-4fc8-9804-69ed43266b05" width="320"> |
 | #149<br>[Graffiti Cleanup Rush](https://github.com/LeoI52/graffiti-cleanup-rush) by [Léo Imbert](https://github.com/LeoI52)<br>Score based arcade clicking game | <img src="https://github.com/user-attachments/assets/df95722f-5ea0-4cff-9031-4b9cea090705" width="320"> |
 | #148<br>[Mastermind](https://github.com/jay-kumogata/PyxelChip8/tree/main/pyxel/mastermind) by [Jay Kumogata](https://x.com/jay_kumogata)<br>Guess the numbers using hints | <img src="https://github.com/user-attachments/assets/ede0d22f-c5b9-4958-8591-166f96404153" width="320"> |
