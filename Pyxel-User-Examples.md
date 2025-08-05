@@ -12,6 +12,7 @@
 
 | Description | Screen Image |
 | --- | --- |
+| #153<br>[Old JRPG like](https://moq.dojin.com/pyxelgames.html) by [MoQ(もっQ)](https://x.com/ronegray)<br>A game like an RPG from the early NES era | <img src="https://github.com/user-attachments/assets/cf2490e1-8576-4032-bc30-69410b56612b" width="320"> |
 | #152<br>[Hanafuda Tetris](https://github.com/ninja-cop/hanafuda_tetris/blob/main/hanafuda_tetris_web.html) by [saizo](https://github.com/ninja-cop)<br>Match three Hanafuda cards of the same month | <img src="https://github.com/user-attachments/assets/814c960e-914c-45f9-9179-bc654789d6fe" width="320"> |
 | #151<br>[FAKE DOGMENTARY "Q"](https://hotatecurry.github.io/fakedogmentaryq/fakedog.html) by [hotate_curry](https://x.com/hotate__curry)<br>Souls-like animal welfare action game | <img src="https://github.com/user-attachments/assets/3c373c07-8461-4db5-bcfe-5318ff7386c4" width="320"> |
 | #150<br>[Breakout](https://github.com/jay-kumogata/PyxelChip8/tree/main/pyxel/breakout) by [Jay Kumogata](https://x.com/jay_kumogata)<br>Breakout game originally made for Chip8 | <img src="https://github.com/user-attachments/assets/2db6e4d8-03fc-4fc8-9804-69ed43266b05" width="320"> |
