@@ -12,6 +12,7 @@
 
 | Description | Screen Image |
 | --- | --- |
+| #154<br>[Towercraft](https://codeberg.org/son_link/Towercraft) by [Son Link](https://x.com/sonlink)<br>A game to build the tallest tower by stacking floors | <img src="https://github.com/user-attachments/assets/4a5d612a-b1f3-48ee-833e-a523f57322ce" width="320"> |
 | #153<br>[Old JRPG like](https://moq.dojin.com/pyxelgames.html) by [MoQ(もっQ)](https://x.com/ronegray)<br>A game like an RPG from the early NES era | <img src="https://github.com/user-attachments/assets/cf2490e1-8576-4032-bc30-69410b56612b" width="320"> |
 | #152<br>[Hanafuda Tetris](https://github.com/ninja-cop/hanafuda_tetris/blob/main/hanafuda_tetris_web.html) by [saizo](https://github.com/ninja-cop)<br>Match three Hanafuda cards of the same month | <img src="https://github.com/user-attachments/assets/814c960e-914c-45f9-9179-bc654789d6fe" width="320"> |
 | #151<br>[FAKE DOGMENTARY "Q"](https://hotatecurry.github.io/fakedogmentaryq/fakedog.html) by [hotate_curry](https://x.com/hotate__curry)<br>Souls-like animal welfare action game | <img src="https://github.com/user-attachments/assets/3c373c07-8461-4db5-bcfe-5318ff7386c4" width="320"> |
