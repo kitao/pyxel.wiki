@@ -12,6 +12,7 @@
 
 | Description | Screen Image |
 | --- | --- |
+| #156<br>[Loop Shot](https://leo-imbert.itch.io/loop-shot) by [Léo Imbert](https://github.com/LeoI52)<br>A top-down shooter about a looping arena | <img src="https://github.com/user-attachments/assets/4ad0c88f-9f17-415f-997c-cb4d1f70292a" width="320"> |
 | #155<br>[Hanafuda Pon](https://kitao.github.io/pyxel/wasm/launcher/?play=ninja-cop.hanafudaPon.hanafudaPon) by [saizo](https://github.com/ninja-cop)<br>A game of clearing sets of three matching Hanafuda cards | <img src="https://github.com/user-attachments/assets/932b5840-88de-4fe2-914d-cd09a52747d0" width="320"> |
 | #154<br>[Towercraft](https://codeberg.org/son_link/Towercraft) by [Son Link](https://x.com/sonlink)<br>A game to build the tallest tower by stacking floors | <img src="https://github.com/user-attachments/assets/4a5d612a-b1f3-48ee-833e-a523f57322ce" width="320"> |
 | #153<br>[Old JRPG like](https://moq.dojin.com/pyxelgames.html) by [MoQ(もっQ)](https://x.com/ronegray)<br>A game like an RPG from the early NES era | <img src="https://github.com/user-attachments/assets/cf2490e1-8576-4032-bc30-69410b56612b" width="320"> |
