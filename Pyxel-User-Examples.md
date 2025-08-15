@@ -12,7 +12,7 @@
 
 | Description | Screen Image |
 | --- | --- |
-| #158<br>[PyxelTD](https://leo-imbert.itch.io/queue-it) by [Léo Imbert](https://github.com/LeoI52)<br>A fast-paced puzzle-platformer | <img src="https://github.com/user-attachments/assets/9dd794d3-f68f-4400-8ff5-ab01f8cbd02a" width="320"> |
+| #158<br>[Queue It !](https://leo-imbert.itch.io/queue-it) by [Léo Imbert](https://github.com/LeoI52)<br>A fast-paced puzzle-platformer | <img src="https://github.com/user-attachments/assets/9dd794d3-f68f-4400-8ff5-ab01f8cbd02a" width="320"> |
 | #157<br>[PyxelTD](https://kitao.github.io/pyxel/wasm/launcher/?play=5h00t.PyxelTD.app.pyxeltd) by [shoot.er](https://x.com/m4_sd)<br>Simple tower defense | <img src="https://github.com/user-attachments/assets/1220acad-ea05-4728-9dcc-b91ab81ba1b9" width="320"> |
 | #156<br>[Loop Shot](https://leo-imbert.itch.io/loop-shot) by [Léo Imbert](https://github.com/LeoI52)<br>A top-down shooter about a looping arena | <img src="https://github.com/user-attachments/assets/4ad0c88f-9f17-415f-997c-cb4d1f70292a" width="320"> |
 | #155<br>[Hanafuda Pon](https://kitao.github.io/pyxel/wasm/launcher/?play=ninja-cop.hanafudaPon.hanafudaPon) by [saizo](https://github.com/ninja-cop)<br>A game of clearing sets of three matching Hanafuda cards | <img src="https://github.com/user-attachments/assets/932b5840-88de-4fe2-914d-cd09a52747d0" width="320"> |
