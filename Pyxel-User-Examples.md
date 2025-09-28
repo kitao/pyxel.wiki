@@ -12,6 +12,7 @@
 
 | Description | Screen Image |
 | --- | --- |
+| #159<br>[Game of Pyxels](https://leo-imbert.itch.io/game-of-pyxels) by [Léo Imbert](https://github.com/LeoI52)<br>A retro-style remake of Conway’s Game of Life | <img src="https://github.com/user-attachments/assets/0b10319a-c648-4876-904a-5bfae82059f7" width="320"> |
 | #158<br>[Queue It !](https://leo-imbert.itch.io/queue-it) by [Léo Imbert](https://github.com/LeoI52)<br>A fast-paced puzzle-platformer | <img src="https://github.com/user-attachments/assets/9dd794d3-f68f-4400-8ff5-ab01f8cbd02a" width="320"> |
 | #157<br>[PyxelTD](https://kitao.github.io/pyxel/wasm/launcher/?play=5h00t.PyxelTD.app.pyxeltd) by [shoot.er](https://x.com/m4_sd)<br>Simple tower defense | <img src="https://github.com/user-attachments/assets/1220acad-ea05-4728-9dcc-b91ab81ba1b9" width="320"> |
 | #156<br>[Loop Shot](https://leo-imbert.itch.io/loop-shot) by [Léo Imbert](https://github.com/LeoI52)<br>A top-down shooter about a looping arena | <img src="https://github.com/user-attachments/assets/4ad0c88f-9f17-415f-997c-cb4d1f70292a" width="320"> |
