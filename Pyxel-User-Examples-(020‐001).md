@@ -8,7 +8,7 @@
 [Pyxel](https://github.com/kitao/pyxel), a retro game engine for Python, is collecting user examples. If you have created a project with Pyxel, please post it [here](https://github.com/kitao/pyxel/issues/639).
 
 
-[-141](Pyxel-User-Examples)&emsp;[140-121](Pyxel-User-Examples-(140%E2%80%90121))&emsp;[120-101](Pyxel-User-Examples-(120%E2%80%90101))&emsp;[100-081](Pyxel-User-Examples-(100%E2%80%90081))&emsp;[080-061](Pyxel-User-Examples-(080%E2%80%90061))&emsp;[060-041](Pyxel-User-Examples-(060%E2%80%90041))&emsp;[040-021](Pyxel-User-Examples-(040%E2%80%90021))&emsp;020-001
+[-161](Pyxel-User-Examples)&emsp;[160-141](Pyxel-User-Examples-(160%E2%80%90141))&emsp;[140-121](Pyxel-User-Examples-(140%E2%80%90121))&emsp;[120-101](Pyxel-User-Examples-(120%E2%80%90101))&emsp;[100-081](Pyxel-User-Examples-(100%E2%80%90081))&emsp;[080-061](Pyxel-User-Examples-(080%E2%80%90061))&emsp;[060-041](Pyxel-User-Examples-(060%E2%80%90041))&emsp;[040-021](Pyxel-User-Examples-(040%E2%80%90021))&emsp;020-001
 
 | Description | Screen Image |
 | --- | --- |
@@ -33,4 +33,4 @@
 | #2<br>[Dungeon Witches](https://1oogames.itch.io/dungeon-witches) by [doc1oo (1oo_Games)](https://twitter.com/1oo_games)<br>Rogue-"Lite" Game | <img src="https://github.com/user-attachments/assets/05b63acc-345b-4184-82e5-1bd75714b157" width="320"> |
 | #1<br>[30 Seconds of Daylight](https://github.com/kitao/30SecondsOfDaylight) by [Adam](https://twitter.com/helpcomputer0)<br>Roguelike game, and 1st Pyxel Jam winner | <img src="https://github.com/user-attachments/assets/281136e6-7da0-4a47-9603-a4a73607a417" width="320"> |
 
-[-141](Pyxel-User-Examples)&emsp;[140-121](Pyxel-User-Examples-(140%E2%80%90121))&emsp;[120-101](Pyxel-User-Examples-(120%E2%80%90101))&emsp;[100-081](Pyxel-User-Examples-(100%E2%80%90081))&emsp;[080-061](Pyxel-User-Examples-(080%E2%80%90061))&emsp;[060-041](Pyxel-User-Examples-(060%E2%80%90041))&emsp;[040-021](Pyxel-User-Examples-(040%E2%80%90021))&emsp;020-001
+[-161](Pyxel-User-Examples)&emsp;[160-141](Pyxel-User-Examples-(160%E2%80%90141))&emsp;[140-121](Pyxel-User-Examples-(140%E2%80%90121))&emsp;[120-101](Pyxel-User-Examples-(120%E2%80%90101))&emsp;[100-081](Pyxel-User-Examples-(100%E2%80%90081))&emsp;[080-061](Pyxel-User-Examples-(080%E2%80%90061))&emsp;[060-041](Pyxel-User-Examples-(060%E2%80%90041))&emsp;[040-021](Pyxel-User-Examples-(040%E2%80%90021))&emsp;020-001
