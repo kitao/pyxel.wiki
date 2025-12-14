@@ -8,7 +8,7 @@
 [Pyxel](https://github.com/kitao/pyxel), a retro game engine for Python, is collecting user examples. If you have created a project with Pyxel, please post it [here](https://github.com/kitao/pyxel/issues/639).
 
 
-[-141](Pyxel-User-Examples)&emsp;[140-121](Pyxel-User-Examples-(140%E2%80%90121))&emsp;[120-101](Pyxel-User-Examples-(120%E2%80%90101))&emsp;[100-081](Pyxel-User-Examples-(100%E2%80%90081))&emsp;[080-061](Pyxel-User-Examples-(080%E2%80%90061))&emsp;060-041&emsp;[040-021](Pyxel-User-Examples-(040%E2%80%90021))&emsp;[020-001](Pyxel-User-Examples-(020%E2%80%90001))
+[-161](Pyxel-User-Examples)&emsp;[160-141](Pyxel-User-Examples-(160%E2%80%90141))&emsp;[140-121](Pyxel-User-Examples-(140%E2%80%90121))&emsp;[120-101](Pyxel-User-Examples-(120%E2%80%90101))&emsp;[100-081](Pyxel-User-Examples-(100%E2%80%90081))&emsp;[080-061](Pyxel-User-Examples-(080%E2%80%90061))&emsp;060-041&emsp;[040-021](Pyxel-User-Examples-(040%E2%80%90021))&emsp;[020-001](Pyxel-User-Examples-(020%E2%80%90001))
 
 | Description | Screen Image |
 | --- | --- |
@@ -33,4 +33,4 @@
 | #42<br>[Screen Melt](https://github.com/ameuret/screenMeltDoom) by [ameuret](https://github.com/ameuret)<br>Screen melting effect | <img src="https://github.com/user-attachments/assets/38bfb5be-01fa-48fd-bcd1-24b6ada98e09" width="320"> |
 | #41<br>[Tetris](https://github.com/3w36zj6/Tetris) by [3w36zj6](https://github.com/3w36zj6)<br>Tetris | <img src="https://github.com/user-attachments/assets/57098963-3684-43d4-87c6-e7d41dd71fcb" width="320"> |
 
-[-141](Pyxel-User-Examples)&emsp;[140-121](Pyxel-User-Examples-(140%E2%80%90121))&emsp;[120-101](Pyxel-User-Examples-(120%E2%80%90101))&emsp;[100-081](Pyxel-User-Examples-(100%E2%80%90081))&emsp;[080-061](Pyxel-User-Examples-(080%E2%80%90061))&emsp;060-041&emsp;[040-021](Pyxel-User-Examples-(040%E2%80%90021))&emsp;[020-001](Pyxel-User-Examples-(020%E2%80%90001))
+[-161](Pyxel-User-Examples)&emsp;[160-141](Pyxel-User-Examples-(160%E2%80%90141))&emsp;[140-121](Pyxel-User-Examples-(140%E2%80%90121))&emsp;[120-101](Pyxel-User-Examples-(120%E2%80%90101))&emsp;[100-081](Pyxel-User-Examples-(100%E2%80%90081))&emsp;[080-061](Pyxel-User-Examples-(080%E2%80%90061))&emsp;060-041&emsp;[040-021](Pyxel-User-Examples-(040%E2%80%90021))&emsp;[020-001](Pyxel-User-Examples-(020%E2%80%90001))
