@@ -12,6 +12,7 @@
 
 | Description | Screen Image |
 | --- | --- |
+| #163<br>[Gekka no jin (Moonlit Formation)](https://kogakure-saizo.itch.io/moonlit-formation) by [saizo](https://x.com/Saizo_KOGAKURE)<br>A new Hanafuda experience in retro pixel art | <img src="https://github.com/user-attachments/assets/f73acd14-0bd0-47b4-8ae2-81b64b0b92ef" width="320"> |
 | #162<br>[Old ARPG like](https://github.com/ronegray/OldARPGlike/tree/main) by [MoQ](https://github.com/ronegray)<br>Oldschool ARPG(like PC88 era) | <img src="https://github.com/user-attachments/assets/e5d4ef7f-f814-48a4-85ec-cf6353594708" width="320"> |
 | #161<br>[Pyxel Fighter jet Game](https://github.com/life-is-plastic/pyxel-fighter-jet-game) by [life-is-plastic](https://github.com/life-is-plastic)<br>Top-down airplane flying and shooting game | <img src="https://github.com/user-attachments/assets/f363100b-d5b9-4e87-bcbe-24bd95a7a23a" width="320"> |
 
