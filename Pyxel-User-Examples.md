@@ -12,6 +12,7 @@
 
 | Description | Screen Image |
 | --- | --- |
+| #165<br>[Mini Metroid](https://aged99oow.github.io/metroid/) by [aged99oow](https://x.com/aged99)<br>Reduced version of NES Metroid | <img src="https://github.com/user-attachments/assets/3a9a3ff6-d8e7-4a41-a0b1-d7be66f4a4c9" width="320"> |
 | #164<br>[Lama](https://aged99oow.github.io/lama/) by [aged99oow](https://x.com/aged99)<br>Shedding game to shed or fold for minimum points | <img src="https://github.com/user-attachments/assets/a2ab4617-0864-4982-acfc-5a99235a955a" width="320"> |
 | #163<br>[Gekka no jin (Moonlit Formation)](https://kogakure-saizo.itch.io/moonlit-formation) by [saizo](https://x.com/Saizo_KOGAKURE)<br>A new Hanafuda experience in retro pixel art | <img src="https://github.com/user-attachments/assets/f73acd14-0bd0-47b4-8ae2-81b64b0b92ef" width="320"> |
 | #162<br>[Old ARPG like](https://github.com/ronegray/OldARPGlike/tree/main) by [MoQ](https://github.com/ronegray)<br>Oldschool ARPG(like PC88 era) | <img src="https://github.com/user-attachments/assets/e5d4ef7f-f814-48a4-85ec-cf6353594708" width="320"> |
