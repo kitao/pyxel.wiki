@@ -12,7 +12,7 @@
 
 | Description | Screen Image |
 | --- | --- |
-| #167<br>[Mega Wings](https://kitao.github.io/pyxel/wasm/launcher/?play=kitao.pyxel.python.pyxel.examples.apps.mega_wings&gamepad=enabled) by [Takashi Kitao](https://x.com/kitao)<br>Shoot-em-up game for the Pyxel Official Book | <img src="https://github.com/user-attachments/assets/0c40d162-9a75-42cc-ad9c-30c6772f1085" width="320"> |
+| #167<br>[Mega Wing](https://kitao.github.io/pyxel/wasm/launcher/?play=kitao.pyxel.python.pyxel.examples.apps.mega_wings&gamepad=enabled) by [Takashi Kitao](https://x.com/kitao)<br>Shoot-em-up game for the Pyxel Official Book | <img src="https://github.com/user-attachments/assets/0c40d162-9a75-42cc-ad9c-30c6772f1085" width="320"> |
 | #166<br>[Space Rescue](https://kitao.github.io/pyxel/wasm/launcher/?play=kitao.pyxel.python.pyxel.examples.apps.space_rescue&gamepad=enabled) by [Takashi Kitao](https://x.com/kitao)<br>One-key rescue game for the Pyxel Official Book | <img src="https://github.com/user-attachments/assets/a9d3ccfe-cf2b-436f-8bd7-cf2003c2d4e0" width="320"> |
 | #165<br>[Mini Metroid](https://aged99oow.github.io/metroid/) by [aged99oow](https://x.com/aged99)<br>Reduced version of NES Metroid | <img src="https://github.com/user-attachments/assets/3a9a3ff6-d8e7-4a41-a0b1-d7be66f4a4c9" width="320"> |
 | #164<br>[Lama](https://aged99oow.github.io/lama/) by [aged99oow](https://x.com/aged99)<br>Shedding game to shed or fold for minimum points | <img src="https://github.com/user-attachments/assets/a2ab4617-0864-4982-acfc-5a99235a955a" width="320"> |
