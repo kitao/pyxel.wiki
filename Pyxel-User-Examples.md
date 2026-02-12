@@ -12,6 +12,7 @@
 
 | Description | Screen Image |
 | --- | --- |
+| #169<br>[THE COLORS](https://github.com/Python-yarouze/the-colors) by [FulLine](https://x.com/ful_line)<br>A color-changing puzzle action game. | <img src="https://github.com/user-attachments/assets/6a5df3a7-ba4c-4a86-9bad-7fe5512bada95" width="320"> |
 | #168<br>[Cursed Caverns](https://kitao.github.io/pyxel/wasm/launcher/?play=kitao.pyxel.python.pyxel.examples.apps.cursed_caverns&gamepad=enabled) by [Takashi Kitao](https://x.com/kitao)<br>A platformer from the Pyxel Official Book | <img src="https://github.com/user-attachments/assets/ce8e9c31-4dfe-46d2-ab31-375aebc447e75" width="320"> |
 | #167<br>[Mega Wing](https://kitao.github.io/pyxel/wasm/launcher/?play=kitao.pyxel.python.pyxel.examples.apps.mega_wing&gamepad=enabled) by [Takashi Kitao](https://x.com/kitao)<br>A shoot-em-up from the Pyxel Official Book | <img src="https://github.com/user-attachments/assets/0c40d162-9a75-42cc-ad9c-30c6772f1085" width="320"> |
 | #166<br>[Space Rescue](https://kitao.github.io/pyxel/wasm/launcher/?play=kitao.pyxel.python.pyxel.examples.apps.space_rescue&gamepad=enabled) by [Takashi Kitao](https://x.com/kitao)<br>A one-button rescue game from the Pyxel Official Book | <img src="https://github.com/user-attachments/assets/a9d3ccfe-cf2b-436f-8bd7-cf2003c2d4e0" width="320"> |
