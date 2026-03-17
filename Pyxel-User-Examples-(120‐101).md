@@ -5,14 +5,14 @@
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/H2H27VDKD)
 
-[Pyxel](https://github.com/kitao/pyxel), a retro game engine for Python, is collecting user examples. If you have created a project with Pyxel, please post it [here](https://github.com/kitao/pyxel/issues/639).
+[Pyxel](https://github.com/kitao/pyxel), a retro game engine for Python, is collecting user examples. If you have created a project with Pyxel, please post it [here](https://github.com/kitao/pyxel/issues/671).
 
 
 [-161](Pyxel-User-Examples)&emsp;[160-141](Pyxel-User-Examples-(160%E2%80%90141))&emsp;[140-121](Pyxel-User-Examples-(140%E2%80%90121))&emsp;120-101&emsp;[100-081](Pyxel-User-Examples-(100%E2%80%90081))&emsp;[080-061](Pyxel-User-Examples-(080%E2%80%90061))&emsp;[060-041](Pyxel-User-Examples-(060%E2%80%90041))&emsp;[040-021](Pyxel-User-Examples-(040%E2%80%90021))&emsp;[020-001](Pyxel-User-Examples-(020%E2%80%90001))
 
 | Description | Screen Image |
 | --- | --- |
-| #120<br>[pyxelvania](https://kitao.github.io/pyxel/wasm/launcher/?play=hulk89.pyxelvania.pyxelvania) by [hulk89](https://github.com/Hulk89)<br>A simple metroidvania | <img src="https://github.com/user-attachments/assets/29997b0a-0417-4de6-83d6-6645c92893ed" width="320"> |
+| #120<br>[pyxelvania](https://kitao.github.io/pyxel/web/launcher/?play=hulk89.pyxelvania.pyxelvania) by [hulk89](https://github.com/Hulk89)<br>A simple metroidvania | <img src="https://github.com/user-attachments/assets/29997b0a-0417-4de6-83d6-6645c92893ed" width="320"> |
 | #119<br>[Tower of Ashura](https://ashura.tsapps.net/) by [Goldics](https://x.com/tsapps_goldics)<br>A simple dungeon-crawling RPG | <img src="https://github.com/user-attachments/assets/62b6e7ff-d133-4d35-9d66-29bc89b36f2a" width="320"> |
 | #118<br>LLM Action (TBD) by [Kyukkyu](https://x.com/Synoyan)<br>An action game with a chatty LLM | <img src="https://github.com/user-attachments/assets/7ff9c8e8-9fbe-488a-bd5a-8194e724421e" width="320"> |
 | #117<br>OMEGA CHRONICLE by [ToraMaru](https://x.com/7diY7MaRRUChIFE)<br>An RPG | <img src="https://github.com/user-attachments/assets/b5a34b01-4f7f-4294-b6b0-4d121f6ecb1e" width="320"> |
