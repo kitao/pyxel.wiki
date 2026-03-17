@@ -5,7 +5,7 @@
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/H2H27VDKD)
 
-[Pyxel](https://github.com/kitao/pyxel), a retro game engine for Python, is collecting user examples. If you have created a project with Pyxel, please post it [here](https://github.com/kitao/pyxel/issues/639).
+[Pyxel](https://github.com/kitao/pyxel), a retro game engine for Python, is collecting user examples. If you have created a project with Pyxel, please post it [here](https://github.com/kitao/pyxel/issues/671).
 
 
 [-161](Pyxel-User-Examples)&emsp;[160-141](Pyxel-User-Examples-(160%E2%80%90141))&emsp;[140-121](Pyxel-User-Examples-(140%E2%80%90121))&emsp;[120-101](Pyxel-User-Examples-(120%E2%80%90101))&emsp;[100-081](Pyxel-User-Examples-(100%E2%80%90081))&emsp;[080-061](Pyxel-User-Examples-(080%E2%80%90061))&emsp;060-041&emsp;[040-021](Pyxel-User-Examples-(040%E2%80%90021))&emsp;[020-001](Pyxel-User-Examples-(020%E2%80%90001))
@@ -14,7 +14,7 @@
 | --- | --- |
 | #60<br>[Dragon Quest 1 for Pyxel](https://pyxel-dq1.web.app/?gamepad=enabled) by [frenchbread](https://x.com/frenchbread1222)<br>A port of the NES game of the same name | <img src="https://github.com/user-attachments/assets/1a175d78-1a41-421e-8225-68fb667c597a" width="320"> |
 | #59<br>[Emergency Button](https://emergency-button.com/) by [Tokoroteen](https://x.com/Tokoroteen__)<br>A clone of the emergency stop button at a train station | <img src="https://github.com/user-attachments/assets/986ec558-9c2a-4e78-9568-eb9df361ca97" width="320"> |
-| #58<br>[SUSHI SHOOTER](https://kitao.github.io/pyxel/wasm/launcher/?play=sejiseji.pyxel-sushi.sushishooter&gamepad=enabled&packages=numpy) by [sejiseji](https://x.com/sejiijes)<br>A sushi shooting game | <img src="https://github.com/user-attachments/assets/1dc6b7b4-c831-48ea-815a-ee2f0f8b3555" width="320"> |
+| #58<br>[SUSHI SHOOTER](https://kitao.github.io/pyxel/web/launcher/?play=sejiseji.pyxel-sushi.sushishooter&gamepad=enabled&packages=numpy) by [sejiseji](https://x.com/sejiijes)<br>A sushi shooting game | <img src="https://github.com/user-attachments/assets/1dc6b7b4-c831-48ea-815a-ee2f0f8b3555" width="320"> |
 | #57<br>[Floppy Dog](https://github.com/badrain-games/fancon/) by [JosephFerano](https://github.com/JosephFerano)<br>A Flappy Bird clone | <img src="https://github.com/user-attachments/assets/18230362-cfb3-4696-abbf-ece564ac03b7" width="320"> |
 | #56<br>[Pie, Robot](https://github.com/jonnyroutley/robot-game) by [Jonathan Routley](https://github.com/jonnyroutley)<br>A pizza-ingredient stacking game | <img src="https://github.com/user-attachments/assets/537a069b-0a5a-4c78-85a7-9f56e6b44d5e" width="320"> |
 | #55<br>[Moscow Nights](https://aliskda.itch.io/moscownights) by [s1tf](https://github.com/s1tf)<br>A tower defense game | <img src="https://github.com/user-attachments/assets/526f4bbb-8b1e-4ac5-9283-5526a6b8822c" width="320"> |
