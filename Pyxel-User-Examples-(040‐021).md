@@ -18,7 +18,7 @@
 | #37<br>[Hybrid](https://github.com/gediminasz/games) by [gediminasz](https://github.com/gediminasz)<br>A game about splicing DNA | <img src="https://github.com/user-attachments/assets/6cd45388-0af3-4ea5-a308-57801b1e3212" width="320"> |
 | #36<br>[Onset](https://github.com/gediminasz/games) by [gediminasz](https://github.com/gediminasz)<br>A Guitar Hero-style game where you can play any song | <img src="https://github.com/user-attachments/assets/16bedf38-5aa8-4c67-8429-d4d60d36a104" width="320"> |
 | #35<br>[Typo](https://github.com/gediminasz/games) by [gediminasz](https://github.com/gediminasz)<br>A typing game | <img src="https://github.com/user-attachments/assets/351e3fa5-201d-4b00-b035-ce89710bb728" width="320"> |
-| #34<br>[pyLodeRunner](https://github.com/tako2/pyLodeRunner) by [tako2](https://x.com/tako2)<br>A classic Lode Runner clone | <img src="https://github.com/user-attachments/assets/a297e573-3728-4f04-b2ab-a52276134757" width="320"> |
+| #34<br>pyLodeRunner by [tako2](https://x.com/tako2)<br>A classic Lode Runner clone | <img src="https://github.com/user-attachments/assets/a297e573-3728-4f04-b2ab-a52276134757" width="320"> |
 | #33<br>[Censor](https://gamedev.ru/flame/forum/?id=252482) by aliskda<br>Papers, Please alike | <img src="https://github.com/user-attachments/assets/1696408e-da00-47d1-8773-f784fc5ac8e9" width="320"> |
 | #32<br>[Ostrov](https://gamedev.ru/flame/forum/?id=245207) by aliskda<br>A survival game | <img src="https://github.com/user-attachments/assets/3f18a7da-e533-4b66-96cd-cc33b4d8336a" width="320"> |
 | #31<br>[Snow Planet](https://gamedev.ru/flame/forum/?id=248258) by aliskda<br>A tower defense / RTS game | <img src="https://github.com/user-attachments/assets/88dc0cf1-6243-4f8a-80dc-6b41015f388e" width="320"> |
