@@ -5,7 +5,7 @@
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/H2H27VDKD)
 
-[Pyxel](https://github.com/kitao/pyxel), a retro game engine for Python, is collecting user examples. If you have created a project with Pyxel, please post it [here](https://github.com/kitao/pyxel/issues/639).
+[Pyxel](https://github.com/kitao/pyxel), a retro game engine for Python, is collecting user examples. If you have created a project with Pyxel, please post it [here](https://github.com/kitao/pyxel/issues/671).
 
 
 [-161](Pyxel-User-Examples)&emsp;[160-141](Pyxel-User-Examples-(160%E2%80%90141))&emsp;140-121&emsp;[120-101](Pyxel-User-Examples-(120%E2%80%90101))&emsp;[100-081](Pyxel-User-Examples-(100%E2%80%90081))&emsp;[080-061](Pyxel-User-Examples-(080%E2%80%90061))&emsp;[060-041](Pyxel-User-Examples-(060%E2%80%90041))&emsp;[040-021](Pyxel-User-Examples-(040%E2%80%90021))&emsp;[020-001](Pyxel-User-Examples-(020%E2%80%90001))
@@ -29,7 +29,7 @@
 | #126<br>[PyxelRogue](https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/pyxelrogue) by [Jay Kumogata](https://x.com/jay_kumogata)<br>A traditional roguelike game | <img src="https://github.com/user-attachments/assets/028e60bc-ee36-4576-80dd-0a3b19308aa6" width="320"> |
 | #125<br>[Gamaguchi's Munch Panic](https://github.com/naoto714714/pyxel-mogumogu-panic) by [naoto](https://github.com/naoto714714)<br>A simple action game | <img src="https://github.com/user-attachments/assets/772560f0-e813-4c9c-9144-2924ed3b4bfe" width="320"> |
 | #124<br>[Pyxel2D](https://github.com/jay-kumogata/Pyxel2D) by [Jay Kumogata](https://x.com/jay_kumogata)<br>A simple physics engine | <img src="https://github.com/user-attachments/assets/b08846e2-14b7-49e2-a59f-f7f97e2bdc55" width="320"> |
-| #123<br>[Columsme](https://kitao.github.io/pyxel/wasm/launcher/?play=qzk4078.columusume_public.columusume&gamepad=enabled&packages=numpy) by [QZK](https://x.com/qzakusega)<br>A falling-block puzzle game | <img src="https://github.com/user-attachments/assets/96f94c6f-18a6-423a-b2d9-efd71393d540" width="320"> |
+| #123<br>[Columsme](https://kitao.github.io/pyxel/web/launcher/?play=qzk4078.columusume_public.columusume&gamepad=enabled&packages=numpy) by [QZK](https://x.com/qzakusega)<br>A falling-block puzzle game | <img src="https://github.com/user-attachments/assets/96f94c6f-18a6-423a-b2d9-efd71393d540" width="320"> |
 | #122<br>[pymunk_de_pinball](https://sanbunno-ichi.github.io/pymunk_de_pinball/) by [sanbunnoichi](mailto:sanbunnoichi1962@gmail.com)<br>A pinball simulator using the pymunk library | <img src="https://github.com/user-attachments/assets/1fa943ec-7152-48c0-b9d6-ed829a22d98a" width="320"> |
 | #121<br>[Falling is learning](https://sqddy.itch.io/falling-is-learning) by [squiddy](https://github.com/squiddy)<br>A memory puzzle | <img src="https://github.com/user-attachments/assets/649c2167-74be-4a26-a044-e11f540a77aa" width="320"> |
 
